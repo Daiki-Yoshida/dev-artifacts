@@ -14,13 +14,13 @@
 
 ### この指示を作業に適用する際の理解
 
-- **問いの立て方。** ユーザーが何を一つの全体として実現したいのかを基点に、SERA自身の定義から考える。哲学に明示されたこと、既存の定義から導けること、ユーザーに属する新しい価値判断、方法論で選べる具体的手段を区別する。[SCB「本体系の前提と読み方」](../../documents/knowledge/subjects/dev-philosophy/scb/READING.md)
-- **境界と分割。** 独立した責務に契約と内部自由を与えられること自体に価値がある。その階層の責務について契約による分割をまず検討し、一体で担うならその意味・構造上の理由を示す。クラス、インターフェイス、フォルダは具体的な表現の候補。どれを設けるかは、その境界で何を引き受け、内側の何を自由にできるかから判断する。[SCB「境界面理論」](../../documents/knowledge/subjects/dev-philosophy/scb/BOUNDARIES.md)・[契約と内部自由](../../documents/knowledge/subjects/dev-philosophy/scb/CONTRACTS.md)
-- **必要性と先行設計。** AJFのAONは、同じ目的と責務に照らして「必要なものはすべて。必要なものだけ」を求める。高コストな保証も、引き受けた以上は必要性が残る。ある機構を加えるならどの必要を満たすか、外すなら残る保証を何が支えるかを示す。費用・期限そのものを引き受けた場合はそれも条件に含める。将来の要否が未確定な基盤をどこまで先に設計・実装するかは、利用実態や後から変更する負担などに即して方法論で判断する。[AJF「必要と選択」](../../documents/knowledge/subjects/dev-philosophy/ajf/NECESSITY_AND_CHOICE.md)・[AON採用時のユーザー原文](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01/files/USER_MESSAGES.md)・[YAGNIについての先行発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01/DIALOGUE.md)・[先行設計を方法論で検討するとした記録](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03/files/RECORD.md)
+- **問いの立て方。** ユーザーが何を一つの全体として実現したいのかを基点に、SERA自身の定義から考える。哲学に明示されたこと、既存の定義から導けること、ユーザーに属する新しい価値判断、方法論で選べる具体的手段を区別する。[SCB「本体系の前提と読み方」](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-0)
+- **境界と分割。** 独立した責務に契約と内部自由を与えられること自体に価値がある。その階層の責務について契約による分割をまず検討し、一体で担うならその意味・構造上の理由を示す。クラス、インターフェイス、フォルダは具体的な表現の候補。どれを設けるかは、その境界で何を引き受け、内側の何を自由にできるかから判断する。[SCB「境界面理論」](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-5)・[契約と内部自由](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-3)
+- **必要性と先行設計。** AJFのAONは、同じ目的と責務に照らして「必要なものはすべて。必要なものだけ」を求める。高コストな保証も、引き受けた以上は必要性が残る。ある機構を加えるならどの必要を満たすか、外すなら残る保証を何が支えるかを示す。費用・期限そのものを引き受けた場合はそれも条件に含める。将来の要否が未確定な基盤をどこまで先に設計・実装するかは、利用実態や後から変更する負担などに即して方法論で判断する。[AJF「必要と選択」](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)・[AON採用時のユーザー原文](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01/files/USER_MESSAGES.md)・[YAGNIについての先行発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01/DIALOGUE.md)・[先行設計を方法論で検討するとした記録](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03/files/RECORD.md)
 
 ## ユーザーと確認したこと
 
-今取り組みたいのは、開発哲学・開発方法論を扱うリポジトリの仕様と構成を決めること。どの哲学の章を書くか、どの方法論から執筆するかを選ぶ段階ではない。
+再構成の仕様を決める段階では、開発哲学・開発方法論の本文に先立って、リポジトリの各層が何を担うかを整理した。
 
 | 場所 | 引き継ぐ役割 |
 | --- | --- |
@@ -58,3 +58,28 @@
 上位は開発哲学と開発方法論に分け、哲学はSERA四体系、方法論は個々の方法論を樹立した時点で名前と配置を定める。各体系の内部では、主題と問いを基点に独立して読める本文を執筆する。全文を書き起こせる一方、意味の省略は重複と主題からの完全な逸脱に限る。採否・理由・条件・例外・主張の強さを保ち、参照や引用で説明を代用しない。完成時は本文単独での理解と、編集者による原記録との照合の両側から確かめる。
 
 **ユーザーが示した方針（subjects → artifacts）。** ここでは利用先のAIへの伝達を目的とした取捨選択と変形が主になる。AIが一つの作業で読み込むコンテキストを絞り、可読性とトークン消費を考慮して言語・表現・構造・ファイル分割や読み順を選ぶ。NALへの対処として、現在使う判断を直接示し、不要な不採用案を否定のために持ち込まない。判断を変える前提・条件・例外や、具体的な誤解を解くために必要な対比は、配布パック内で理解できる形で残す。具体的にどの言語やファイル配置を採るかは今後の設計事項。
+
+**開発哲学の subjects に着手。** 四哲学が共有する基礎から読むため、初回はSERAの入口とSCB第0・1章を対象にした。入口では既存の指針をどの基準で採るか、第0章では外部理論との語義の比較と体系内部の矛盾の検討、第1章ではAとその外側を区別することと境界の成立を扱った。照合には[SCB草案の第0・1章](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01/files/A3_PHILOSOPHY_DRAFT.md)、[匿名レビューへの応答](../../documents/knowledge/records/dev-philosophy-anonymous-contract-review/2026-11-28-01/files/USER_MESSAGES.md)、[命名と境界に関する発言](../../documents/knowledge/records/dev-philosophy-naming-contract-boundary-equivalence/2026-11-28-01/files/USER_MESSAGES.md)、[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01/files/USER_MESSAGES.md)を用いた。
+
+### 当初の進め方と改稿の経過
+
+既存の subjects を生かし、[11月26日の四草案](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01/RECORD.md)の各章が答える問いを基準にする進め方で合意した。SCB第0〜6章、EIC第1〜5章、RTC第1〜6章、AJF第1〜3章の照合を踏まえ、今回は次の箇所を改稿した。
+
+- SCB第2・4章では、歯車を自作する場合と市販品を使う場合で、製造の担い手と時計設計者に残る判断を確かめた。日時計と目印の例では、個人の定義との乖離、各当事者間で成立した二つの契約の履行、両用途を守るための共通契約を区別した。元の対話には個別の二契約が成立しているという前提も、欲求自体のフラクタル性への言及もある。[歯車の製造](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-01/files/USER_MESSAGES.md)・[棒の共用と欲求](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-02/files/USER_MESSAGES.md)
+- EIC第3章では、保存領域を共有して干渉が起きる場合に、各環境の責務から分離を検討し、共用が必要な状態とその条件を定める過程を補った。RTC第5章では、誤りという評価と、案の内容が受け手の内で情報Pとして成立することを区別した。AJF第2章ではAONが扱う追加の容易さに、費用と手間の両方を含めた。[EICの清潔さと内部自由](../../documents/knowledge/records/dev-philosophy-environment-and-independence/2026-11-28-03/files/USER_MESSAGES.md)・[誤情報の重さと鍵](../../documents/knowledge/records/dev-philosophy-truth-source-and-interpretation/2026-11-28-01/files/USER_MESSAGES.md)・[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01/files/USER_MESSAGES.md)
+- SERA全体では、11月20日に「信頼と検証」の責務を四体系の内側で扱うと決めたことと、11月26日に投票の例でその区別を試したことを、時系列に沿って書き分けた。[構成判断](../../documents/knowledge/records/dev-philosophy-system-naming/2026-11-28-02/files/RECORD.md)・[投票例を含む草案の検討](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-02/files/sera-philosophy-draft-audit-2026-11-26.md)
+
+
+### 現在の方針と開発哲学の基盤
+
+ユーザーは、既存の章別本文に修正を重ねる方針を改め、四哲学を草案から作り直すことを選んだ。基準は[草案スレッドの四本文と付属二資料](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01/RECORD.md)。補足は現在管理しているスレッドから取り、レガシー管理の記録は照合対象から外す。各体系の本文では、草案の語彙、記述の強さ、条件・反例・順序を維持する。編集経緯や出典管理は本文から除き、採否の違いは保つ。
+
+[哲学の入口](../../documents/knowledge/subjects/dev-philosophy/INDEX.md)から四つの本文に進める。各体系に一つの本文と章索引があり、SCBのD番号と用語参照表を維持した。[四本文の仮決定](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03/files/RECORD.md)の対象は当時の本文である。補足した例や他の思想との比較を一括で正式採用した意味にはしない。
+
+| 補足の照合先 | subjects での扱い |
+| --- | --- |
+| [歯車の製造と材質の選定](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-01/files/USER_MESSAGES.md)、[日時計と目印の当事者間の契約](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-02/files/USER_MESSAGES.md) | SCBのD2.3・D4.3に、具体例の当事者と引き受けた範囲を補足。 |
+| [本質・仮想的存在に関する対話](../../documents/knowledge/records/dev-philosophy-essence-and-virtual-entities/2026-11-28-01/files/SOURCE.md) | マグカップと植木鉢の例、意味・機能・本質をめぐる他の思想との接点をSCBの比較文書に整理。 |
+| [四哲学の草案を具体例で吟味した記録](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-02/files/sera-philosophy-draft-audit-2026-11-26.md) | SERAに陶工と無記名投票、EICに境界外に残した物と届けなかった物、AJFに期限までに原本を閲覧できない場合を補足。 |
+| [NALの当初の定義](../../documents/knowledge/records/dev-philosophy-nal-definition/2026-11-28-01/files/ISSUE_190_BODY.md)、[一般化した提案と採用範囲](../../documents/knowledge/records/dev-philosophy-nal-generalization/2026-11-28-01/RECORD.md) | RTC第6節につながる文書に、配布物から目的別の伝達への一般化、Positive-first、禁止・対比を残す条件を整理。 |
+| [AONの命名・定義](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01/files/USER_MESSAGES.md)、[AONの位置づけの訂正](../../documents/knowledge/records/dev-philosophy-realization-and-judgment/2026-11-28-01/files/USER_MESSAGES.md) | AJF第2節でNiNからAONを選んだ理由と、AONを実現の哲学に含めた判断の範囲を説明。先行設計の留保は四本文の仮決定時の判断に従う。 |
