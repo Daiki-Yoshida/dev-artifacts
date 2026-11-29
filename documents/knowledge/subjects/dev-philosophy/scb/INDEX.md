@@ -23,7 +23,7 @@
 | まとまり・認識（認識の撮影）・情報P・仮想・外部記録 | 一つの存在を捉える行為、そこで主体内に成立するもの、紙などの外部に残る表現。 [第1章](UNITS_AND_DEFINITIONS.md#d1-1) |
 | 定義・命名・本質・抽象・契約・境界 | 名前が何を意味し、どこまでをその存在とするか。一つの定義に現れる各側面。 [第1章](UNITS_AND_DEFINITIONS.md#d1-2) |
 | 抽象の高さ・意味の方向・フラクタル性 | 部分と全体の間で高さを変えることと、同じ実体を別の意味に捉えること。 [第1章](UNITS_AND_DEFINITIONS.md#d1-3) |
-| 主体・欲求・責務 | 対象を捉える立場と、求める意味を主体の側、まとまりの側から捉えたときの関係。 [主体](SUBJECTS_AND_RESPONSIBILITIES.md#d2-1) ／ [欲求と責務](SUBJECTS_AND_RESPONSIBILITIES.md#d2-2) |
+| 主体・欲求・責務 | どの立場で対象を捉えるか。その主体が対象に何を求め、その求めに応えてまとまりが何を引き受けるか。 [主体](SUBJECTS_AND_RESPONSIBILITIES.md#d2-1) ／ [欲求と責務](SUBJECTS_AND_RESPONSIBILITIES.md#d2-2) |
 | 責務の内包と収束・委譲 | 上位が引き受けた全体、下位責務を適切に分ける条件、その判断を担う主体。 [第2章](SUBJECTS_AND_RESPONSIBILITIES.md#d2-3) |
 | 担い手・基点主体・開発対象 | 今のコンテキストで誰の直接の欲求を基点とし、何を成立させようとしているか。 [第2章](SUBJECTS_AND_RESPONSIBILITIES.md#d2-4) |
 | 契約・契約の成立・契約の履行 | 定義した責務、別の存在との合意、合意の対象となる実態の対応。 [契約内容](CONTRACTS.md#d3-1) ／ [成立](CONTRACTS.md#d3-2) ／ [履行](CONTRACTS.md#d3-3) |
