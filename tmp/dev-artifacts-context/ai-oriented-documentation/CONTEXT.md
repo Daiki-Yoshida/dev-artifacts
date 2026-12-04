@@ -4,9 +4,9 @@
 
 ## ラベルの位置づけ
 
-ラベルはAOD方法論の独立した主題である。本文を開く前に対象の範囲を知って選ぶという共通の働きはラベルの文書で定義し、階層索引と records はそれぞれの用途で適用する。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。[ラベル](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
+ラベルはAOD方法論の独立した仕組みで、階層索引とRECORDSがそれぞれの用途で適用する。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。[ラベルの定義](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
 
-**採用した定義。** ラベルは、参照先から「何について、どんな性質の情報を、どの範囲まで取得できるか」を、開く前に判断できるようにする案内である。ユーザーが重視しているのは、候補の本文を読んで比較する段階でAIのコンテキストが飽和するのを防ぐことである。たとえば同じ「Work Issue」でも、今の手順を知りたいAIと、採用経緯を知りたいAIが、ラベルを見た時点でそれぞれ必要な範囲を選べるようにする。
+2026-12-05に整理した定義では、ラベルは主体が対象の内容を知る前に、その存在と、それが何であるかを伝える。名前を初めて見た場所でこれが分かれば、AIも人間も、正体を確かめるために全候補の本文を取り込まずに済む。何を詳しく知るかは読み手が決める。従来の「何について、どんな性質の情報を、どの範囲まで得られるか」は、文書・記録でその対象の実態を伝えるための観点である。[定義を整理した対話](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-05-01-label-definition/INDEX.md)
 
 MCPのResourcesでは、一覧で名前・URI・説明などを提示し、選んだURIで内容を取得する。AODでは、同じ主題で「今どうするか」「なぜそう決めたか」という問いを用意し、ラベルだけから異なる参照先を選べるか、選んだ範囲に判断に必要な情報が実際にあるかを照合する。[MCPのResources仕様](https://modelcontextprotocol.io/specification/2025-11-25/server/resources)・[Workの現行手順](../../../documents/knowledge/subjects/dev-methodology/work/LIFECYCLE.md#仕事の入口を用意する)
 

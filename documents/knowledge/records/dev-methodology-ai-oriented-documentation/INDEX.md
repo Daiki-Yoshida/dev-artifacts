@@ -5,3 +5,4 @@
 - [記録を始めるきっかけと取り込み手順](2026-12-04-01-record-intake-protocol/INDEX.md) — RECORDSとthreadの再確認から、ユーザーの保存依頼やAI自身の判断に基づく記録手順の採用まで。対話と反映前の資料を収める。
 - [RECORDSでLabelを使う範囲](2026-12-04-02-thread-label-scope/INDEX.md) — AOD共通のLabelをthreadとその配下のフォルダにどう用いるかを再確認した対話。ユーザーによる適用範囲の訂正を含む。
 - [RECORDSの階層例と取り込みフォルダの命名](2026-12-04-03-intake-folder-naming/INDEX.md) — 旧セーブの互換性を追うthreadのTreeと各索引の例をもとに、日付と収録内容をフォルダ名に含めると決めた対話。
+- [AODにおけるLabelの定義](2026-12-05-01-label-definition/INDEX.md) — 対象の内容を知る前に、その存在と、それが何であるかを伝える理由を、ユーザーが具体例とともに説明した対話。
