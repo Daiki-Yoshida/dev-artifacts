@@ -4,7 +4,7 @@
 
 ## ラベルの位置づけ
 
-ラベルはAOD方法論の独立した主題である。本文を開く前に対象の範囲を知って選ぶという共通の働きはラベルの文書で定義し、階層索引と records はそれぞれの用途で適用する。records 固有の論点は、thread が追う経過、取り込みで扱った論点、原文を保ったまま該当箇所へ案内する方法である。[ラベル](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
+ラベルはAOD方法論の独立した主題である。本文を開く前に対象の範囲を知って選ぶという共通の働きはラベルの文書で定義し、階層索引と records はそれぞれの用途で適用する。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。[ラベル](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
 
 **採用した定義。** ラベルは、参照先から「何について、どんな性質の情報を、どの範囲まで取得できるか」を、開く前に判断できるようにする案内である。ユーザーが重視しているのは、候補の本文を読んで比較する段階でAIのコンテキストが飽和するのを防ぐことである。たとえば同じ「Work Issue」でも、今の手順を知りたいAIと、採用経緯を知りたいAIが、ラベルを見た時点でそれぞれ必要な範囲を選べるようにする。
 
@@ -18,7 +18,7 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 
 - [Work Issueの作成](../../../documents/knowledge/subjects/dev-methodology/work/LIFECYCLE.md#仕事の入口を用意する) — 現行の手順。報告Issueを受けてWorkを立てる際の専用Issueの用意と、作業文書への接続。
 - [Work Issueの更新](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#work-issueの本文を更新する) — 現行の手順。達成条件が変わったときに書き換える本文と、旧版の保存先。
-- [Work Issueの必須化をめぐる草案レビュー](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03/files/DIALOGUE.md#a1) — 当時のAIの回答。専用Issueの利用例は確認できたが、全Workに必須とするかは未決だった時点の説明。
+- [Work Issueの必須化をめぐる草案レビュー](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/files/DIALOGUE.md#a1) — 当時のAIの回答。専用Issueの利用例は確認できたが、全Workに必須とするかは未決だった時点の説明。
 
 「既存の報告Issueを使ってよいか」「達成条件を変えたら旧本文はどこに残すか」「草案段階ですでに必須だったか」の三つの問いで読み先を比較できる。節を指すときは、読み手が見出しを見つけ、その節の終わりまでを取得できることを確かめる。Markdownのアンカーは位置を示す。節の前後を含めて全文を読むツールでは、見出しの位置と範囲を指定できる読み方が別途必要になる。
 
@@ -26,27 +26,27 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 
 各 `INDEX.md` が列挙するのは直下の文書と子フォルダだけである。子のラベルには配下の知識の範囲を示し、個々の読み先は子の索引に載せる。子に文書を追加したとき、親が示す範囲も変わる場合に親のラベルを更新する。直下自体が混み合えば、SERAに従って主題のまとまりを見直す。[AODの索引の規則](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NAVIGATION.md)
 
-Workの再開なら入口で `STATE.md` を選べる。一方、「Work Issueを一件必須とした経緯」は草案レビューと後の決定が別々のthreadにある。こうした階層をまたぐ問いには、専用の一覧を一つの文書として案内できる。一覧の各項目から原文へ直接辿れる。recordsで逆引きをどう実装するかは引き続き検討する。
+Workの再開なら入口で `STATE.md` を選べる。AOD共通のナビゲーションでは、複数のフォルダを別の観点から探す用途があるとき、その用途の一覧を一つの文書として案内できる。
 
 ## records について決めたこと
 
-2026-12-03、AOD方法論に、純粋な原記録を保管する場所として records を取り入れた。保存時にはコンテキスト量やトークン効率を理由に収録範囲の内容を削らず、利用時に必要な箇所を選ぶ。AODのラベルを原文の外に置き、threadの追跡対象、一回の取り込みの収録範囲、個別の発言や資料で確認できる論点を案内する。[records の保存と逆引き](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md)
+2026-12-03、AOD方法論に、純粋な原記録を保管する場所として records を取り入れた。保存時にはコンテキスト量やトークン効率を理由に収録範囲の内容を削らず、利用時に必要な箇所を選ぶ。AOD共通のラベルを原文の外に置く。recordsの入口ではthreadの追跡対象を、threadの入口では直下の各取り込みフォルダの収録範囲を案内する。[records の保存と参照](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md)
 
-実際の適用例は次のthreadにある。取り込み回の索引で、発言21のAIの提案、発言22のユーザーによる説明、発言24のAIの応答を個別に選べる。
+次のthreadの索引では、方法論の事前調査を扱った回と、方法論の適用範囲を扱った回をフォルダのラベルで選び分けられる。
 
 - [開発方法論の共通規則](../../../documents/knowledge/records/dev-methodology-common-rules/INDEX.md) — 方法論ごとの前提と共通の基盤、実践手順の位置づけをめぐる議論の経過。
 
+2026-12-04、AODのRECORDSでは、thread名に「継続して追う経過」、その直下の取り込みフォルダ名に「取り込み日と、その回に実際に収めた内容」を示すと決めた。このリポジトリでは新規分に `YYYY-MM-DD-NN-<short-name>/` を使う。親の索引のLabelには、フォルダ名で識別した回から具体的に何を取得できるかを書く。[旧セーブ互換性のTreeと各索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#旧セーブの互換性を追うthreadの例)・[命名を決めた対話](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-04-03-intake-folder-naming/INDEX.md)
+
+2026-12-05、RECORDSの存在理由と汎用性を明文化し、dev-artifacts自身の記録にも適用した。過去のセッションや当時の版の資料をリポジトリで保全し、後の自分や別の人・AIが新しい問いから立ち返れる。既存の取り込み回も内容名で識別できる。保存版の資料に元から含まれる索引は原資料として扱う。[原記録の入口](../../../documents/knowledge/records/INDEX.md)・[このリポジトリの記録規則](../../../documents/repository/models/RECORD_MODEL.md)
+
 ### 記録を始める判断と取り込み手順
 
-2026-12-04、記録のきっかけと取り込み手順を採用した。記録する意思が生まれた時点、原文を確保する時点、収録範囲の始点を区別する。依頼を受けたAIはその場で取り込み、AI自身が必要を認めたときは、上書き前や議論の区切りで原文を確保する。[採用した手順](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)・[採用に至る対話と当時の資料](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-04-01/INDEX.md)
+2026-12-04、記録のきっかけと取り込み手順を採用した。記録する意思が生まれた時点、原文を確保する時点、収録範囲の始点を区別する。依頼を受けたAIはその場で取り込み、AI自身が必要を認めたときは、上書き前や議論の区切りで原文を確保する。[採用した手順](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)・[採用に至る対話と当時の資料](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-04-01-record-intake-protocol/INDEX.md)
 
 ## AOD方法論の議論の起点（整理案）
 
-thread に「何の経過を継続して辿るか」という意味を持たせ、Workで検討したラベルを用いて、実際の論点から原記録を逆引きできるようにした。thread 全体が追う対象と、一回の取り込みや特定箇所で扱った論点を区別して示す。[thread と逆引き](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#thread-と論点からの逆引き)
-
-**論点ラベルの横断検索。** 各回の `INDEX.md` に個別の論点ラベルを置く構成を、上記のthreadで試した。各回のラベルを検索する方法と、用途を絞った横断一覧を用意する方法がある。全threadに共通する逆引き専用ファイルの配置は未決である。
-
-既存の原記録で試すと、「Work Issueの必須化」から、専用Issueの要否が未決と述べた[草案レビューの回答](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03/files/DIALOGUE.md#a1)と、一つのWorkに一つのIssueを対応させる判断を収めた[Work方法論の取り込み](../../../documents/knowledge/records/dev-methodology-work/2026-12-02-01/DIALOGUE.md)を別々に指せる。後から有用な呼び名が分かったら索引のラベルを補い、原文・収録時の説明・当時の採否を保つ。検索結果が空なら、別の表記や原文でも確かめる余地がある。
+2026-12-04、AODのRECORDSに会話を取り込むたびに個々の論点や発言にもラベルを付ける案は、ユーザーが却下した。採用したのは、threadとその配下の各フォルダがラベルを持ち、読み手が親の索引で次の読み先を選ぶ構成である。[現在のRECORDSの仕様](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#threadと配下のフォルダを選ぶ)・[訂正に至った対話](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-04-02-thread-label-scope/INDEX.md)
 
 最初の問いは、**後から来たAIに何を渡せれば、情報を記録し、管理し、利用できたと言えるか**。たとえば「各フォルダに索引を置く」と決めた場面には、当時の発言、現在有効な規則、その規則を見つけるためのラベルがある。これらは同じMarkdownで書けるが、役割も、方針変更時に書き換える箇所も異なる。SERAのRTCが扱う、原本の保持と現在の読者への提示の関係を、この場面で具体化できる。[記録と真実と伝達](../../../documents/knowledge/subjects/dev-philosophy/SERA.md#record)
 
@@ -79,4 +79,4 @@ Gitの改称マージ `c59e474` の第一親 `9ba7a43`（2026-11-26）で、配�
 
 旧版では、一件の進行中の変更、Work文書の所有・配置・寿命はWork側にあり、プロジェクトの現行文書の構造・更新は文書管理側が担った。完了時は、将来にも効く確定事項を該当するプロジェクト文書へ反映する。改称直前のWork Recordsは開発過程の軽量な記録で、完了時に `documents/archive/works/` へ移管した。現行のWork Recordsは会話や資料の原文を当該Workの `records/` に保持する。この違いは新しい文書管理方法論からWorkを参照する際にも考慮する。[当時のWork文書と記録](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_IDENTITY.md#work-documents)・[当時の完了時の処理](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/documentation/WORKFLOW_AND_MAINTENANCE.md#work-documents-reconciliation-and-historical-records)
 
-土台となるのは、情報の正確さを保つこと、主題の正本を明確にすること、必要な範囲へ段階的に到達できること、実体と案内を一緒に保守すること。旧版で必須だった索引は利用先プロジェクトの `documents/INDEX.md`。各階層の直下を知識の範囲付きラベルで示す仕様は現行Workで具体化した。一般化する際には、SERAを判断の基盤に、どの文書群にこのプロトコルを適用するかを決める。別途recordsに収録された「文書と記録の方法論」は、その後の草案として照合できる。[後続の草案](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03/reviewed-drafts/documentation-records/INDEX.md)
+土台となるのは、情報の正確さを保つこと、主題の正本を明確にすること、必要な範囲へ段階的に到達できること、実体と案内を一緒に保守すること。旧版で必須だった索引は利用先プロジェクトの `documents/INDEX.md`。各階層の直下を知識の範囲付きラベルで示す仕様は現行Workで具体化した。一般化する際には、SERAを判断の基盤に、どの文書群にこのプロトコルを適用するかを決める。別途recordsに収録された「文書と記録の方法論」は、その後の草案として照合できる。[後続の草案](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/reviewed-drafts/documentation-records/INDEX.md)
