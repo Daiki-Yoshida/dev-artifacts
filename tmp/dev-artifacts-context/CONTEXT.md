@@ -108,6 +108,8 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 2. **判断の所在。** SERAは必要性や責務を考える基盤となる。個別の方法論を定める主体は適用条件や優先方針を選び、現場の実践者にはその条件のもとでなお選べることと判断の基準を伝える。ユーザーがWorkで前提にしたいGit・GitHubは、実践する環境の条件に当たる。Linux開発でのDockerファーストは手段を選ぶ際の優先方針であり、Dockerを使えない現場まで適用範囲に含めるかは別途決める問い。両者を「前提」とだけ書くと、読者は適用できるかと、適用時に何を選ぶべきかを取り違え得る。[契約に相対する内部自由](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d3-4)・[必要と選択](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)
 3. **方法論どうしの関係。** 他の方法論に委ねる責務と、返された結果を受けて全体を引き受けた主体に残る判断を捉える。たとえば引継ぎでは、記録から後任が判断の意味と根拠を辿れるか（RTC）、その版と必要な環境を今も使えるか（EIC）、それらが結びついて実際に続きを担えるか（AJF）は別々に確かめられる。全体に必要な接続も、責務の分担に含める。[記録が担う引継ぎ](../../documents/knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md#keeping-and-handing-on)・[環境の独立と依存](../../documents/knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md#environment-independence)・[部分の履行と全体の充足](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
 
+2026-12-05、各方法論がその責務の範囲で定めるひとまとまりの実践方法を「開発技法」と呼ぶことを採用した。ユーザーが示した用例は「AOD方法論のRECORDS技法」。技法は他の技法を利用できる。[共通定義](../../documents/knowledge/subjects/dev-methodology/INDEX.md#開発技法)・[命名の対話](../../documents/knowledge/records/dev-methodology-common-rules/2026-12-05-01-development-technique-naming/INDEX.md)
+
 **再開時の問い。** 共通規則案では、方法論の責務と他との接続、適用条件と依存先、実践者に委ねる判断、戦略と実行手順、目的を果たしたかの確認を取り上げた。共通の適用原則は方法論の入口に置いた。各方法論については、その責務に照らしてどの手順や依存先を定めるかを詰める。
 
 ## 開発方法論に移るための事前調査（2026-11-29）
