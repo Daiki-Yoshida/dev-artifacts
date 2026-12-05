@@ -1,28 +1,30 @@
-# subjects の定義と構成
+# Subject model
 
-`documents/knowledge/subjects/` は、原記録に蓄積された知識を、開発哲学と開発方法論の体系として整理し、主題ごとに独立して理解できる文書を置く場所である。`records/` が当時の発言・資料とその経過を保存し、`subjects/` が、そこで何が語られ、何を根拠に、どの条件でどこまで言えるかを保持する。
+- updated_at: 2026-12-06-08-12-35
 
-第一の目的は、知識を主題に沿って整理することである。表現の変形と情報の取捨選択は、その整理を助ける範囲で行う。主題の理解に必要なら、本文は十分な長さを取ってよい。利用先のAIが読む量やトークン消費に合わせた圧縮は、`subjects/` から配布用の `artifacts/` を作る段階で行う。開発方法論を配布するときも、AIが配布物の入口とラベルから適用の要否を判断し、該当する本文を配布物内で開ける構成にする。
+A subject organizes knowledge from records into a standalone Japanese Markdown document about one topic in development philosophy or methodology. Preserve what was said, why, under which conditions and with what force. The record preserves the original exchange and its history.
 
-## 体系と配置
+Organization is the primary purpose. Rephrase, reorder or select material to the extent needed to organize it. Give a topic the space needed to explain it. Select context for a consuming AI and reduce token cost when deriving `artifacts/`. A distributed methodology must let an AI judge applicability at its entry point and labels, then reach the relevant instructions within the pack.
 
-| 場所 | 担う内容 |
-| --- | --- |
-| `subjects/INDEX.md` | 開発哲学・開発方法論の入口。開発哲学が開発の上位の価値観・判断基準を与え、開発方法論がそれを各領域で具体化するという関係を示す。 |
-| `subjects/dev-philosophy/` | 直下にSERA全体の索引、四哲学の意味と責務の関係、命名を置く。索引は `scb/`・`eic/`・`rtc/`・`ajf/` の順に各哲学へ案内する。各哲学は自身のフォルダと索引を持つ。 |
-| `subjects/dev-methodology/` | 直下の索引に、開発方法論の位置づけと共通の適用原則を置く。個々の方法論は、何を実現し、どの条件で使い、どこまでを担うかに即して命名し、この配下にフォルダを設ける。各方法論へのラベルには「対象となる行為」と「そこで何を規定するか」を書き、入口だけで適用の要否を判断できるようにする。 |
+## Structure
 
-個々の哲学・方法論の内側では、その主題で答える問いに応じて章やファイル、下位区分を定める。続けて読むことで関係を理解できる内容は一緒に置き、独立した問いとして扱う意味があるところで分ける。索引は、どの問いをどの本文が扱うかを案内する。
+Under `documents/knowledge/subjects/`:
 
-## 文書として書き起こすときに保つもの
+- `INDEX.md` introduces development philosophy as the governing values and judgment criteria, and methodology as their practical application to a specific responsibility.
+- `dev-philosophy/` holds SERA's index, the meanings and relationships of its four philosophies, and their naming. The index routes in order to `scb/`, `eic/`, `rtc/`, `ajf/`. Each has its own folder and index.
+- `dev-methodology/` introduces methodologies and their common application principles. Name each methodology folder by what it achieves, its conditions of use and its responsibility. Its entry label identifies the activity it applies to and what it governs so a reader can decide whether to open it.
 
-編集者は、元の議論を知らない人が主題を理解できるよう、原記録から本文を書き起こす。記録スレッドと主題の対応は一対一とは限らない。複数の発言にまたがる定義と理由を一つにまとめたり、議論の終盤で明らかになった前提を冒頭に置いたりできる。必要なら全文を新たな文章で書いてよい。
+Within a philosophy or methodology, group material needed to answer the same question. Separate topics that can usefully be understood independently. The index identifies which questions each document addresses.
 
-保つのは、主張の対象・理由・適用条件・例外・強さ・採否である。同意の対象や、どの反例を受けて何が訂正されたかなど、前後関係が意味を持つ箇所ではその関係を保つ。反例で主張が限定されたなら、限定後の結論とその理由を説明する。事例を普遍的な要件にしたり、提案・保留を採用済みにしたり、原記録から定まらない条件や因果関係を推測で補ったりしない。
+## Meaning and evidence
 
-**当該subjectから情報を省く理由は、意味の重複と、主題の文脈からの完全な逸脱に限る。**
+Write for a reader unfamiliar with the originating discussion. A record thread can cover several subjects, and a subject can draw on several threads. Definitions, objections and corrections from different points in the discussion may be organized into a newly written explanation.
 
-- 同じ説明は一つにまとめてよい。ただし、二度目の発言が提案への同意であったり、条件や反例を加えていたりすれば、その差分を残す。
-- 完全な余談は当該subjectから省ける。別の主題に属する知識はそちらで整理する。一見すると脱線でも、用語の意味や結論が変わる条件を明らかにするなら、その主題に残す。
+Preserve each claim's object, rationale, conditions, exceptions, strength and adoption status. Establish what an approval covered and which earlier statement a correction qualified. Keep examples scoped to their cases, proposals and deferred decisions identifiable as such, and causal claims within what the evidence supports.
 
-原記録の照合は編集者が引き受ける。`subjects/` の本文・索引には `records/` への参照・引用を置かない。パス、リンク、記録ID、発言番号、原文の抜粋を出典として添えることもこれに含む。別の subject を典拠にして説明を代用せず、主題の理解に必要な関係は本文で説明する。[subjects を作る手順](../operations/SUBJECT_ORGANIZATION.md)
+Omission within a subject has two grounds:
+
+1. **Duplicate meaning.** Merge repeated explanations. Keep any new agreement, condition or counterexample conveyed by a repetition.
+2. **Material wholly outside the topic.** Omit a genuine digression. Place knowledge belonging to another subject there. Retain an apparent aside that clarifies the meaning or limits of a claim.
+
+The editor checks the account against the records. Explain all relationships necessary to understand the subject within its text. Keep references and quotations from records out of subject bodies and indexes, including source paths, links, record IDs and message numbers. [Subject organization procedure](../operations/SUBJECT_ORGANIZATION.md)

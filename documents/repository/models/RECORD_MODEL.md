@@ -1,28 +1,15 @@
-# records の定義と管理規則
+# Records in DevArtifacts
 
-dev-artifactsは、開発に関する議論・判断・調査の原文に後の自分や他の主体が立ち返れるよう、`documents/knowledge/records/` にAOD方法論のRECORDSを適用する。実際に交わされた発言や当時の版の資料をリポジトリで保全し、提案、反論、誤解、訂正、未決の論点もその時点の経緯として残す。[AODにおけるRECORDSの役割](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md)
+- updated_at: 2026-12-06-08-43-50
 
-[原記録の入口](../../knowledge/records/INDEX.md)には、直下のスレッドごとに、何の経過を辿れるかを示すラベルを置く。各スレッドの索引には取り込み回ごとの収録範囲を、各回の索引には対話・出典・資料の読み先を示す。旧形式の保存領域は `legacy-format/` である。
+Use AOD to select the thread and scope, capture and verify the sources, and report the intake. For a new intake, open the records index and use the repository conventions below. [AOD intake procedure](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む) · [DevArtifacts records index](../../knowledge/records/INDEX.md)
 
-## 記録スレッドと一回の記録
+## Threads and intakes
 
-`documents/knowledge/records/<thread-name>/YYYY-MM-DD-NN-<short-name>/` を各回の配置とする。過去の原文に日付と連番までの旧パスが現れた場合は、同じスレッドで、その日付・連番で始まる回を参照する。
+Use the thread specified by the requester. For philosophy and methodology threads, prefix the English thread name with `dev-philosophy-` or `dev-methodology-` according to the subject of the thread as a whole. For example, a methodology example in `dev-philosophy-environment-and-independence` stays in that philosophy thread.
 
-- **記録スレッド（record thread）** は、ひと続きの議論や調査について、複数回に分けて保存する原記録のまとまりである。親フォルダには、どの議論・調査かが分かる英語名を付ける。
-- **一回の記録** は、一度に取り込む範囲を収めた子フォルダである。`YYYY-MM-DD` は取り込み日、`NN` は同じスレッド・同じ取り込み日で `01` から始まる連番とする。`<short-name>` はその回に実際に収めた内容を表す短い英語名とし、単語をハイフンでつなぐ。たとえば提案を収めた回は `support-scope-proposal`、v1の採否を決めた回は `v1-support-decision` と呼び分けられる。
+Create the intake under `documents/knowledge/records/<thread-name>/YYYY-MM-DD-NN-<short-name>/`. Use the intake date and a short, hyphenated English name for the material captured. For each thread and date, start at `01` and use the next number after the largest existing sequence. A historical path ending at the sequence number identifies the intake with that prefix in the same thread. Earlier-format records are in `legacy-format/` under the records root.
 
-開発哲学を扱うスレッド名には `dev-philosophy-`、開発方法論を扱うスレッド名には `dev-methodology-` を付ける。続けて、どの議論かを示す英語名を書く（例：`dev-philosophy-environment-and-independence`）。接頭辞はスレッド全体の主題で決める。哲学の説明に方法論の例が出ても、その往復は同じスレッドに収める。
+## Captured folders and editorial notes
 
-追記先の指定があるときは、その指定に従う。指定がないときは、前回の提案、問い、調査結果などを直接引き継いでいるかで判断する。日をまたいだり、数週間後に別のチャットで再開したりしても、文脈が続けば同じスレッドに追記する。同じ日に同じ主題を扱っていても、独立して始まった議論には新しいスレッドを作る。
-
-## 保存する内容
-
-会話は、指定された開始発言から終了発言まで、両端を含めて収める。その範囲にあるユーザーとAIの全発言について、発言者、順序、本文を保つ。途中の脱線や誤った返答も含め、個々の発言を省略・要約・言い換えしない。
-
-文書や添付が保存対象なら、対象となった版の実ファイルを収める。フォルダを取り込む場合は、そのフォルダ自身の索引も含めて元の構成を保つ。保存したフォルダ内の各資料に新たな案内が必要なら、原本の外に目録を置き、記録側の索引から案内する。原文に含まれるリンクはそのまま保存する。記録者が別の record や subject への参照を付け足したり、参照で本文や資料を代用したりしない。
-
-出典と収録範囲は、原文の外に記す。元の発言・資料の日時を記す場合は、取り込み日と区別する。取得できなかった発言や資料、転記時に変わった書式があれば、分かる範囲で明示する。欠落を推測で埋めない。注記の書式は資料に合わせて選べる。
-
-## 追記と訂正
-
-後日の採用・撤回・訂正は、その発言や資料を新しい子フォルダに収める。既に保存した本文を訂正するのは、元資料と照合して転記の誤りを確認できた場合に限る。発言者自身の誤字や当時の誤認は原文の一部として残す。
+Preserve each captured folder with its original structure, indexes and links. Keep editorial links and new catalogs outside the captured material and link catalogs from the intake index. In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. Correct a transcription error in captured text only after checking the original.

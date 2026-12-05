@@ -39,11 +39,9 @@ Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適
 
 ## Work Recordsに原記録を保存する
 
-**Work Recordsは、そのWorkに関して実際に交わした発言や、その時点の資料を原文のまま保存する場所である。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/records/` に置き、Workの終了後も同じ場所で保管する。
+**Work Recordsには、一件のWorkの発言・資料・検証出力を保存するために、AOD方法論のRECORDS技法を適用する。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/records/` に置き、Workの終了後も同じ場所で保管する。取り込む範囲の決定、原記録の保存と照合には、[AODの取り込み手順](../ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)を用いる。
 
-一続きの議論や作業の原記録を `records/<thread-name>/` にまとめ、一回の取り込みを `YYYY-MM-DD-NN-<short-name>/` に置く。日付は取り込み日、連番はそのスレッドの同日分を `01` から数える。末尾の短い英語名は、その回に実際に収めた内容を表す。各回の `RECORD.md` に出典と収録範囲を記し、対話があれば `DIALOGUE.md`、資料があれば `files/` に収める。[AODのRECORDSの階層例](../ai-oriented-documentation/RECORDS.md#旧セーブの互換性を追うthreadの例)
-
-取り込む会話は開始発言と終了発言を定め、その間の全発言を発言者・順序・本文ごと保存する。文書・添付・検証出力は対象となった版の実物を収める。出典、収録範囲、取得できなかった部分は原文の外に記す。後から訂正や方針変更があれば、その発言や資料を新しい記録として追加する。転記誤りを直すときは元資料と照合する。
+Work方法論は、取り込み回の配置に `records/<thread-name>/YYYY-MM-DD-NN-<short-name>/` を採用する。日付は取り込み日、連番はそのスレッドの同日分を `01` から数え、末尾にその回の内容を表す短い英語名を付ける。各回はAODの階層例に従い、出典と範囲に `RECORD.md`、対話に `DIALOGUE.md`、資料に `files/` を使う。[採用したAODの階層例](../ai-oriented-documentation/RECORDS.md#旧セーブの互換性を追うthreadの例)
 
 たとえば検証対象を広げた場合、当時の提案から合意までの対話と変更前のIssue本文を原記録として残せる。現在の達成条件と変更理由を整理した説明は作業文書に書き、必要な原記録をそこから辿れるようにする。
 

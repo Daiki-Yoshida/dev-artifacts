@@ -86,7 +86,7 @@ Workから引き継いだのは、問いが生まれる前に知識の範囲を�
 
 ## Translation技法
 
-対象はAODで管理するAI向けの開発文書（仕様書、設計文書、運用手順書など）。人間の可読性は翻訳側が引き受ける。元の文書の意味を保って人間向けの文書に訳し、別の場所に配置することが契約である。他の技法と同じく契約・手順・例を個別の本文に置き、AODの入口では一行のラベルで案内する。翻訳の標準パスと更新のタイミングの詳細は未決。[Translation技法の初稿](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TRANSLATION.md)
+日本語版は対象文書群の `ja/` 以下に、正本と同じ階層・ファイル名で配置する。各階層の `INDEX.md` を含め、各文と例を同じ順序・記法で訳し、正本の変更に対応させる。正本の入口は人間専用の訳文であることを明示し、AIによる開発時の閲覧・検索を禁じる。翻訳作業では正本を根拠に訳文を作成・照合する。[Translation技法](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TRANSLATION.md)
 
 ## 参照する版
 

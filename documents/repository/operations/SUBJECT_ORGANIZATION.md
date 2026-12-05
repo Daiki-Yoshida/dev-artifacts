@@ -1,7 +1,9 @@
-# subjects を作る手順
+# Write or revise a subject
 
-1. **主題と問いを定める。** [subjects の定義と構成](../models/SUBJECT_MODEL.md)に従い、体系のどこで何を扱い、読み手が何に答えられればよいかを定める。
-2. **関係する発言・資料を読み合わせる。** 一つのスレッドに複数の主題があれば該当する内容を見定め、主題が複数の記録にまたがればそれらを照合する。「それでよい」という発言なら、何を指し、どこまでを了承したかを確かめる。
-3. **主題に沿って本文を書く。** 続けて読むべき定義・理由・条件・事例をまとめ、必要な前提から説明を組み立てる。同じ意味の説明は統合し、主題から完全に逸脱する話題は外す。具体例や反例は、どの条件でなぜ結論が変わるのかと結び付ける。索引から、本文が答える問いと配置が分かるようにする。
-4. **本文だけで理解できるかを検証する。** 元の対話を知らない読み手の立場で、主題の問いに答えられるかを確かめる。条件の違いによって結論が変わった事例では、どちらの結論になるか、その理由まで本文から説明できるか試す。索引が現物に対応し、本文・索引に原記録への参照や引用が入り込んでいないことも確かめる。
-5. **原記録に戻って忠実さを検証する。** 本文が述べた関係に根拠があるかを照合する。逆に、原記録で意味を持った条件・例外・反例が執筆や統合で抜けていないか、断定が強まっていないか、提案と採用、訂正の前後を取り違えていないかを確かめる。
+- updated_at: 2026-12-06-08-43-50
+
+1. **Set the topic.** Identify the question the reader should be able to answer. Choose its place in the subject hierarchy. [Subject structure](../models/SUBJECT_MODEL.md#structure)
+2. **Read the relevant exchanges together.** Find the material bearing on that question across threads. For an approval such as “that looks good,” read the proposal it answers and establish what was accepted.
+3. **Draft the account.** Put the necessary premises first, then arrange the reasoning and examples in the order a new reader needs. Apply the subject model when combining or omitting material. [Meaning and evidence](../models/SUBJECT_MODEL.md#meaning-and-evidence)
+4. **Test the explanation.** Read it from the perspective of someone unfamiliar with the exchange. For two cases with different outcomes, can that reader tell which condition accounts for the difference?
+5. **Check the text and its index.** Compare the claims with the original exchanges using the model's criteria. Restore any lost qualifications, then verify that the index label leads to the question the text actually answers.
