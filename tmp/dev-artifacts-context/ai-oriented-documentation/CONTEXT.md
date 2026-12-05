@@ -2,6 +2,12 @@
 
 2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立したsubjectを置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
+## AI向けの正本を書くNotation技法
+
+2026-12-06、Notation技法の名称・定義と標準書式を採用した。旧版の英語＋Markdown＋YAMLを土台に、英語を本文の既定言語、Markdownを既定のファイル形式とした。実物と照合する名前は原表記を保つ。各節でAIが行う判断に応じて、短い英文・番号付きリスト・YAML・列名付きCSV・疑似コードを選ぶ。[Notation技法の標準書式とセーブ互換仕様の例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NOTATION.md)
+
+同じ構造のデータが繰り返される場面でのTOONの採否は未決で、追加候補として残した。書式選定の参考にした公開ベンチマークは構造化データの読み取り、疑似コードを検討した研究は条件推論を扱う。SQLスキーマをファイルから調べる研究では、格納時に短い形式でも、検索の仕方によって実行時の消費が増えた。AODでも、AIが答えに届くまでに読み込む範囲を考慮する。[TOONの公開ベンチマーク](https://github.com/toon-format/toon/blob/main/docs/guide/benchmarks.md)・[条件推論におけるコード表現の比較](https://aclanthology.org/2024.emnlp-main.629/)・[ファイルを参照してSQLを生成する比較研究](https://arxiv.org/abs/2602.05447)
+
 ## Gitへの依存とVersioning技法
 
 AOD方法論の共通前提はGit。GitHubはその機能を利用する場面で依存する。[AODの入口](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)
