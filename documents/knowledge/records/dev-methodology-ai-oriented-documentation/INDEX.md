@@ -11,3 +11,4 @@
 - [Labelの定義の反映と保存依頼](2026-12-05-04-label-definition-application/INDEX.md) — AOD本文・入口とRECORDSでの説明を更新した報告と、ユーザーによるコミット・会話記録の依頼。
 - [旧版のハッシュ記録とAODのGit依存](2026-12-05-05-git-dependency-and-versioning/INDEX.md) — 確認対象のコミットを記録する旧版の手順を調べ、Gitの必須依存とGitHubの条件付き利用を定め、新しい技法の検討に至った対話。
 - [Versioning技法の定義と表示場所](2026-12-05-06-versioning-document-and-label/INDEX.md) — セーブ管理システムの刷新を例に、本文を読むだけで乖離に気づけるようにする目的、文書先頭を版情報の正本とする合意、Labelを併用する条件を辿れる。
+- [Versioningの最終編集時刻とGlossary・Translationの制定](2026-12-06-01-versioning-glossary-translation/INDEX.md) — 版表示を文書先頭の `updated_at` に一本化した経緯と、用語集の推奨配置・適用範囲、人間向けに訳す開発文書の範囲を定めた議論。
