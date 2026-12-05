@@ -29,7 +29,7 @@ dev-artifactsの議論や資料について、後から当時の原文・原資�
 
 ## 開発方法論
 
-- [AI指向文書運用方法論の制定](dev-methodology-ai-oriented-documentation/INDEX.md) — Git・GitHubへの依存、LabelとRECORDSの運用、Versioningによる版管理、Glossaryによる用語の共有、Translationによる人間向け翻訳、NotationによるAI向け文書の標準書式をめぐる対話と当時の資料。
+- [AI指向文書運用方法論の制定](dev-methodology-ai-oriented-documentation/INDEX.md) — Git・GitHubへの依存、NAVIGATIONとLabelによる階層索引、RECORDSによる原記録の管理、Versioningによる版管理、Glossaryによる用語の共有、Translationによる人間向け翻訳、NotationによるAI向け文書の標準書式をめぐる対話と当時の資料。
 - [開発方法論の共通規則](dev-methodology-common-rules/INDEX.md) — 個別方法論の依存先、実践手順を定める責務、入口での適用範囲の示し方、「開発技法」の命名をめぐる議論。
 - [契約と要求達成の確認](dev-methodology-contract-and-outcome-verification/INDEX.md) — 設計原則を採用する際に、契約への適合と要求の達成をどう確かめるかを扱った記録。
 - [Project Rootへの書き込み](dev-methodology-project-root-write-boundary/INDEX.md) — 書き込みを認める範囲と、その境界内に置ける代替案を検討した設計提案。

@@ -13,3 +13,4 @@
 - [Versioning技法の定義と表示場所](2026-12-05-06-versioning-document-and-label/INDEX.md) — セーブ管理システムの刷新を例に、本文を読むだけで乖離に気づけるようにする目的、文書先頭を版情報の正本とする合意、Labelを併用する条件を辿れる。
 - [Versioningの最終編集時刻とGlossary・Translationの制定](2026-12-06-01-versioning-glossary-translation/INDEX.md) — 版表示を文書先頭の `updated_at` に一本化した経緯と、用語集の推奨配置・適用範囲、人間向けに訳す開発文書の範囲を定めた議論。
 - [Notation技法の命名・定義と標準書式](2026-12-06-02-notation-standard/INDEX.md) — AIのコンテキスト利用・トークン消費・推論を選定基準とした理由と、旧版や公開研究を参考に、正本の言語・ファイル形式・各節の記法を決めた対話。
+- [NAVIGATION技法とLabel技法の関係、階層索引の書式](2026-12-06-03-navigation-index-and-label/INDEX.md) — 索引の配置・記述・利用をNAVIGATION技法、個々の参照先の案内を子技法のLabelと定め、親子の索引例を用いて範囲説明を置く条件を決めた対話。
