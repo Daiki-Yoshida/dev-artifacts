@@ -9,3 +9,5 @@
 - [見直し前のLabelの現状確認](2026-12-05-03-label-status/INDEX.md) — ユーザーが現状を尋ね、AIが当時の定義・書式とRECORDSでの適用例を示した対話。
 - [AODにおけるLabelの定義](2026-12-05-01-label-definition/INDEX.md) — 対象の内容を知る前に、その存在と、それが何であるかを伝える理由を、ユーザーが具体例とともに説明した対話。
 - [Labelの定義の反映と保存依頼](2026-12-05-04-label-definition-application/INDEX.md) — AOD本文・入口とRECORDSでの説明を更新した報告と、ユーザーによるコミット・会話記録の依頼。
+- [旧版のハッシュ記録とAODのGit依存](2026-12-05-05-git-dependency-and-versioning/INDEX.md) — 確認対象のコミットを記録する旧版の手順を調べ、Gitの必須依存とGitHubの条件付き利用を定め、新しい技法の検討に至った対話。
+- [Versioning技法の定義と表示場所](2026-12-05-06-versioning-document-and-label/INDEX.md) — セーブ管理システムの刷新を例に、本文を読むだけで乖離に気づけるようにする目的、文書先頭を版情報の正本とする合意、Labelを併用する条件を辿れる。

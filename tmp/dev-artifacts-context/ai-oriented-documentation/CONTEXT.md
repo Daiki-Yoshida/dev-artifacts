@@ -2,6 +2,18 @@
 
 2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立したsubjectを置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
+## Gitへの依存とVersioning技法
+
+AOD方法論の共通前提はGit。GitHubはその機能を利用する場面で依存する。[AODの入口](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)
+
+2026-12-06、現行版の最終編集時刻を置く場所は、そのファイルのタイトル直後の `updated_at` に統一した。誤字修正も含め、編集した時点の日本標準時（JST、UTC+09:00）を `YYYY-MM-DD-HH-mm-ss` で記録する。Versioning技法とLabel技法は、それぞれ独立して適用できる。検索や直接リンクから来た読み手にも、本文を開いた時点で版が分かる。[Versioning技法の仕様と例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/VERSIONING.md)
+
+判断記録では参照時のタイムスタンプを保持し、文言そのものが必要ならRECORDSで当時の資料を保全する。
+
+## ユビキタス言語の制定と用語集
+
+ユーザーが重視しているのは、言葉を制定した場にいなかった別の主体も、その文脈で何をその名で呼ぶかを把握できること。作業名をGlossary技法として初稿を置いた。推奨配置は文書置き場直下の `documents/glossary/`（文書置き場が `docs/` なら `docs/glossary/`）。用途や共有範囲を明示的に分けたい場合は、その境界を担う階層に用語集を置ける。各用語集の `INDEX.md` から文脈別のファイルを引き、正式な用語を見出し、定義を本文として記す。別名や他言語表記は必要に応じて添える。[Glossary技法の配置と記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/GLOSSARY.md)
+
 ## ラベルの位置づけ
 
 ラベルはAOD方法論の独立した仕組みで、階層索引とRECORDSがそれぞれの用途で適用する。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。[ラベルの定義](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
@@ -62,7 +74,11 @@ Workから引き継いだのは、問いが生まれる前に知識の範囲を�
 
 ## 命名の前提（2026-12-03）
 
-ユーザーは、開発で得た情報の**記録・管理・利用**を方法論の責務に含めたいと述べた。AIを第一の利用者とし、AIが必要な情報を見つけ、必要な範囲を読んで開発上の判断や作業に使えることを優先する。人間も利用者に含める。人間向けの文書を別の場所に用意する案があり、具体的な配置は未決である。
+ユーザーは、開発で得た情報の**記録・管理・利用**を方法論の責務に含めたいと述べた。AI向け正本の言語・記述形式・構造は、トークン消費効率とAIが正確に適用できるかを基準に選び、人間の可読性は考慮しない。
+
+## Translation技法
+
+対象はAODで管理するAI向けの開発文書（仕様書、設計文書、運用手順書など）。人間の可読性は翻訳側が引き受ける。元の文書の意味を保って人間向けの文書に訳し、別の場所に配置することが契約である。他の技法と同じく契約・手順・例を個別の本文に置き、AODの入口では一行のラベルで案内する。翻訳の標準パスと更新のタイミングの詳細は未決。[Translation技法の初稿](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TRANSLATION.md)
 
 ## 参照する版
 
