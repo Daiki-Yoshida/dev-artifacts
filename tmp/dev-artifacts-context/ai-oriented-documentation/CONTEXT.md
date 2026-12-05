@@ -20,9 +20,9 @@ AOD方法論の共通前提はGit。GitHubはその機能を利用する場面�
 
 ユーザーが重視しているのは、言葉を制定した場にいなかった別の主体も、その文脈で何をその名で呼ぶかを把握できること。作業名をGlossary技法として初稿を置いた。推奨配置は文書置き場直下の `documents/glossary/`（文書置き場が `docs/` なら `docs/glossary/`）。用途や共有範囲を明示的に分けたい場合は、その境界を担う階層に用語集を置ける。各用語集の `INDEX.md` から文脈別のファイルを引き、正式な用語を見出し、定義を本文として記す。別名や他言語表記は必要に応じて添える。[Glossary技法の配置と記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/GLOSSARY.md)
 
-## ラベルの位置づけ
+## NAVIGATION技法と子技法であるLabel技法
 
-ラベルはAOD方法論の独立した仕組みで、階層索引とRECORDSがそれぞれの用途で適用する。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。[ラベルの定義](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
+NAVIGATION技法は `INDEX.md` の配置・記述・利用方法を定める。目的は、調査・修正・追記などで文書群の構造と各部分が扱う情報の範囲を把握できること。個々の参照先をどう案内するかは子技法のLabel技法が担う。AODのRECORDSでは、threadとその配下の各管理フォルダについて、親の索引にラベルを置く。Workの `context/` の索引にもこの親子の技法を適用する。[NAVIGATION技法](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NAVIGATION.md)・[Label技法](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/LABELS.md)
 
 2026-12-05に整理した定義では、ラベルは主体が対象の内容を知る前に、その存在と、それが何であるかを伝える。名前を初めて見た場所でこれが分かれば、AIも人間も、正体を確かめるために全候補の本文を取り込まずに済む。何を詳しく知るかは読み手が決める。従来の「何について、どんな性質の情報を、どの範囲まで得られるか」は、文書・記録でその対象の実態を伝えるための観点である。[定義を整理した対話](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-05-01-label-definition/INDEX.md)
 
@@ -41,6 +41,8 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 「既存の報告Issueを使ってよいか」「達成条件を変えたら旧本文はどこに残すか」「草案段階ですでに必須だったか」の三つの問いで読み先を比較できる。節を指すときは、読み手が見出しを見つけ、その節の終わりまでを取得できることを確かめる。Markdownのアンカーは位置を示す。節の前後を含めて全文を読むツールでは、見出しの位置と範囲を指定できる読み方が別途必要になる。
 
 ## 階層索引が案内する範囲（採用）
+
+索引は、その階層の主題を示す見出し、境界が曖昧な場合の範囲説明、直下の項目を選び分けられるラベルの順に書く。セーブ管理とUIの境界は親索引で示し、対応可否と移行手順は子索引のラベルで区別する例を採用した。[親索引と子索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NAVIGATION.md#セーブ管理の親索引と子索引の記入例)
 
 各 `INDEX.md` が列挙するのは直下の文書と子フォルダだけである。子のラベルには配下の知識の範囲を示し、個々の読み先は子の索引に載せる。子に文書を追加したとき、親が示す範囲も変わる場合に親のラベルを更新する。直下自体が混み合えば、SERAに従って主題のまとまりを見直す。[AODの索引の規則](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NAVIGATION.md)
 

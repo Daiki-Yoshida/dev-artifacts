@@ -35,7 +35,7 @@ Gitで共有する版を更新したら、後任にその版と次の作業を�
 
 ## コンテキストを構造化し、ラベルから読む
 
-Workごとの `context/` にAI指向文書運用方法論を適用する。作業文書の入口から `context/INDEX.md` へ案内し、各階層の索引から必要なWork固有の知識を辿れるようにする。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[索引とラベルによる文書の読み書き](../ai-oriented-documentation/NAVIGATION.md)
+Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適用する。作業文書の入口から `context/INDEX.md` へ案内し、各階層では子技法であるLabel技法を用いて、文書や子フォルダが扱うWork固有の知識の範囲を示す。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[NAVIGATION技法](../ai-oriented-documentation/NAVIGATION.md)
 
 ## Work Recordsに原記録を保存する
 
