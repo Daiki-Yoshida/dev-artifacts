@@ -1,4 +1,4 @@
-# 開発方法論の事前調査と共通規則
+# Preliminary methodology research and common rules
 
-- [出典と収録範囲](RECORD.md#出典と収録範囲) — 取り込み元、発言の開始・終了時刻、記録対象とした範囲。
-- [対話の全経過](DIALOGUE.md) — 事前調査の依頼から方法論の主目的を捉え直した回答まで、ユーザーとAIの全24発言。
+- [Provenance and scope](RECORD.md#provenance-and-scope) — Source, first and last message times and scope.
+- [Full dialogue](DIALOGUE.md) — All 24 messages from the research request through the revised account of the primary purpose of a methodology.

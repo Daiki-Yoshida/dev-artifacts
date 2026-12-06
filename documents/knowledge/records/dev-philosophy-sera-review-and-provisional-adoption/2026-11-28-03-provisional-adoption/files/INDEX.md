@@ -1,4 +1,4 @@
-# 収録資料 — SERA開発哲学の四本文の仮決定
+# Captured materials — Provisional adoption of the four SERA texts
 
-- [収録元の対話](DIALOGUE.md) — 収録元でまとめられた発言を順に辿れる。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source dialogue](DIALOGUE.md) — Follow the messages in the order preserved by the source.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

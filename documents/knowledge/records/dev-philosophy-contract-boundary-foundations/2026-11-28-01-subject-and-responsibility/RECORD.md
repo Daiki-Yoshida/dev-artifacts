@@ -1,13 +1,15 @@
-# 仮想的なまとまり・主体・責務・階層・運用と実態 — OwnerとAIの哲学対話
+# Virtual groupings, subjects, responsibilities, levels, operation and actuality — Philosophy dialogue between owner and AI
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-12
-- 収録元の Git ツリー　`aa2fbd39bb052923b2dfcfed28ca2cff53cac9fd`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-12"
+source_git_tree: "aa2fbd39bb052923b2dfcfed28ca2cff53cac9fd"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-仮想境界と責務について、既存の基準資料を踏まえて議論するU1から、ユーザーとAIの本文の保存を求めたU8まで。
+From U1 on virtual boundaries and responsibility in light of existing reference materials through U8 requesting preservation of both speakers' text.
 
-ユーザー8件・AI7件の可視発言を、当時の `TURN_SEQUENCE.md` の順に `DIALOGUE.md` に収めた。当時会話上で確認できたテキストを保存した資料であり、チャットサービスからの公式エクスポートとのバイト一致は未確認。
+`DIALOGUE.md` contains eight visible user messages and seven visible AI messages in the order given by the contemporary `TURN_SEQUENCE.md`. The source preserves text visible at the time. Byte identity with an official chat service export remains unverified.

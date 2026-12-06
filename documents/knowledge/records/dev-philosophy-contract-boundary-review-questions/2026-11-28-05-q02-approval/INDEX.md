@@ -1,5 +1,5 @@
-# Q02の検討結果のOwner承認と草案への接続指示
+# Owner approval of the Q02 findings and request to integrate them with the draft
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの提案、収録元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — AI proposal and source record.

@@ -1,5 +1,5 @@
-# 定義・相互作用・共有実態と契約・欲求への遡行と脱皮 — 哲学対話のSource Bundle
+# Definition, interaction, shared actuality and contracts, tracing back to desires and renewing a contract — Philosophy dialogue source bundle
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの応答、収録元の記録、発言の順序、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — AI replies, source record, message order and user statements.

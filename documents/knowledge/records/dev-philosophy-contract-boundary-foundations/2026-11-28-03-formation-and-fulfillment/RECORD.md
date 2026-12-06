@@ -1,13 +1,15 @@
-# 契約の定義・成立・履行、境界の双璧と再帰的分割幅 — 哲学対話Source Bundle
+# Contract definition, formation and fulfillment, the two boundary walls and the scope of recursive division — Philosophy dialogue source bundle
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-13
-- 収録元の Git ツリー　`def7f66e931bd829a5e37e385ed69052f4509227`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-13"
+source_git_tree: "def7f66e931bd829a5e37e385ed69052f4509227"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-基礎哲学を体系化する依頼、契約の成立・履行と境界の双璧に関する説明、両者の発言を保存する依頼まで。
+From the request to organize the foundational philosophy through explanations of contract formation, fulfillment and the two boundary walls to the request to preserve both speakers' messages.
 
-ユーザー3件・AI2件の可視発言を、当時の `TURN_SEQUENCE.md` の順に `DIALOGUE.md` に収めた。当時会話上で確認できたテキストを保存した資料であり、チャットサービスからの公式エクスポートとのバイト一致は未確認。
+`DIALOGUE.md` contains three visible user messages and two visible AI messages in the order given by the contemporary `TURN_SEQUENCE.md`. The source preserves text visible at the time. Byte identity with an official chat service export remains unverified.

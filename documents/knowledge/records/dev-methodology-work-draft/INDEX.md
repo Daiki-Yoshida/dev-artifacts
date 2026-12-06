@@ -1,8 +1,8 @@
-# Work方法論の初期草案
+# Early Work methodology drafts
 
-独立した方法論にする提案から、草案を初見で実践できる具体性と読者の前提知識の検討まで。
+From the proposal for an independent methodology to the detail and prior knowledge needed for a first-time reader to apply it.
 
-- [Workを独立した方法論として草案化する](2026-11-28-01-work-draft-request/INDEX.md) — Workを独立した方法論にする提案と、AIが整理した責務・未決事項。
-- [Workと文書・記録の草案の適用範囲と具体性](2026-11-28-02-draft-scope-review/INDEX.md) — Workと文書・記録の両草案を読んだユーザーの指摘と、その対象になった版。
-- [初見の読者が実践できるWork方法論](2026-11-28-03-first-reader-review/INDEX.md) — 初見でも実行できる記述をめぐる対話と、指摘対象の改稿版。
-- [Work方法論で前提とする一般知識](2026-11-28-04-reader-prerequisites/INDEX.md) — 読者に前提としてよい一般知識についてのユーザー発言と、読了したWork草案。
+- [Drafting Work as an independent methodology](2026-11-28-01-work-draft-request/INDEX.md) — Proposal for an independent Work methodology, with responsibilities and open questions identified by the AI.
+- [Scope and specificity of the Work and documentation drafts](2026-11-28-02-draft-scope-review/INDEX.md) — User feedback after reading both drafts and the versions discussed.
+- [A Work methodology usable by first-time readers](2026-11-28-03-first-reader-review/INDEX.md) — Discussion of instructions actionable on first reading and the revised draft reviewed.
+- [General knowledge assumed by Work](2026-11-28-04-reader-prerequisites/INDEX.md) — User message on assumed knowledge and the Work draft the user read.

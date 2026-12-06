@@ -1,13 +1,15 @@
-# 第3哲学の実現と判断をSCBから導く対話
+# Deriving actualization and judgment in the third philosophy from SCB
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-25
-- 収録元の Git ツリー　`ed33398be647a737ca0607a227c4d9a50a6a96c6`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-25"
+source_git_tree: "ed33398be647a737ca0607a227c4d9a50a6a96c6"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-実現・判断をSCBから導く問いの検討依頼、乗り継ぎを例とした応答、草案への反映指示の三発言は、それぞれ可視本文全体。U1が「上記」と呼ぶ直前の完成度評価はこの三発言より前にあり、その全文は収録されていない。
+Three complete visible messages: a request to consider deriving actualization and judgment from SCB, a reply using a transit connection as an example, and instructions to incorporate it into the draft. The maturity assessment referred to in U1 as "上記" precedes these three messages. Its full text is unavailable.
 
-収録順は U1 → A1 → U2。`DIALOGUE.md` にこの順で収めた。発言別の転記は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`、当時の注記は `files/RECORD.md` にある。
+Capture order: U1, A1, U2. `DIALOGUE.md` follows this order. Individual transcripts are in `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. Contemporary notes are in `files/RECORD.md`.

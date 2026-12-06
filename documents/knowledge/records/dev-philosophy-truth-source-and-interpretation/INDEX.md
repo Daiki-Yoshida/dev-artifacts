@@ -1,5 +1,5 @@
-# 真実・原本・解釈とNAL
+# Truth, source, interpretation and NAL
 
-原本と解釈、誤情報の質量、NALの関係を検討した対話と補足資料。
+Discussion and supplementary materials on sources, interpretation, the weight of misinformation and NAL.
 
-- [真実・原本・解釈・誤情報の質量とNAL](2026-11-28-01-original-truth-and-nal/INDEX.md) — 真実・原本・解釈・誤情報をめぐる発言、AIの整理と補足。
+- [Truth, sources, interpretation, the weight of misinformation and NAL](2026-11-28-01-original-truth-and-nal/INDEX.md) — Statements on truth, sources, interpretation and misinformation, with the AI's analysis and supplementary material.

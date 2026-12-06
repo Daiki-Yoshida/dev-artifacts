@@ -1,9 +1,11 @@
-# Workを独立した方法論として草案化する
+# Drafting Work as an independent methodology
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-26
-- 収録元の Git ツリー　`da87187f85252f6092a68ef8b26b16d6088c3751`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-26"
+source_git_tree: "da87187f85252f6092a68ef8b26b16d6088c3751"
+```
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-[対話本文](files/DIALOGUE.md)に、Workを文書・GitHub・環境・AIにまたがる作業単位として扱うユーザーの提案（U1）、AIによる責務と未決事項の検討（A1）、Workの具体化と文書・記録方法の検討を求めた発言（U2）がこの順で収録されている。ここで依頼されたのは草案の作成であり、AIが挙げた手順や分割案の採用は未決である。旧記録はこの3発言の可視本文を転記したもので、会話エクスポートとのバイト照合は記録されていない。
+[Dialogue](files/DIALOGUE.md) contains, in order, the user's proposal for Work as a unit spanning documents, GitHub, environments and AI (U1), the AI's consideration of responsibilities and open questions (A1), and the request to develop Work and consider documentation and recording practices (U2). The request was to prepare a draft. Adoption of the AI's procedures and proposed divisions remained open. The earlier record transcribed the three visible messages. It documents no byte comparison with a conversation export.

@@ -1,6 +1,6 @@
-# Work方法論の再構成
+# Rebuilding the Work methodology
 
-Work Identityと乖離への対応から、Issue・Work Records・AI向けの作業文書までの制定過程。
+Development of Work Identity and responses to divergence, followed by issues, Work Records and work documents for AI.
 
-- [Work方法論の再構成と乖離への判断後のプロトコル](2026-11-30-01-identity-and-divergence/INDEX.md) — Work Identityの境界と、乖離への対処を選んだ後のプロトコル案を検討した対話と資料。
-- [Work Issue、Work RecordsとAIが参照するWorkドキュメント](2026-12-02-01-issue-and-work-documents/INDEX.md) — WorkとIssueの対応、原記録の配置、AIが作業文書を選んで読む仕組みを検討した対話と草案。
+- [Rebuilding Work and defining protocols after a divergence decision](2026-11-30-01-identity-and-divergence/INDEX.md) — Dialogue and materials on the boundary of Work Identity and proposed protocols after choosing a response to divergence.
+- [Work Issue, Work Records and Work documents for AI](2026-12-02-01-issue-and-work-documents/INDEX.md) — Dialogue and drafts on Work and Issue correspondence, placement of records and selective reading of work documents by AI.

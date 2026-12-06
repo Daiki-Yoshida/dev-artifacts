@@ -1,3 +1,3 @@
-# 補足の取得資料 — 命名・意味・契約に関するOwner対話 — Source Event Bundle
+# Supplementary source material — Owner dialogue on naming, meaning and contracts — Source Event Bundle
 
-- [収録時の補足](CAPTURE_SUPPLEMENT.md) — 取得した本文を補うために保存された資料。
+- [Intake supplement](CAPTURE_SUPPLEMENT.md) — Material preserved to supplement the recovered text.

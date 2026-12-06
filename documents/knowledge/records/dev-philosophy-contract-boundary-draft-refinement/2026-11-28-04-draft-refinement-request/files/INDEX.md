@@ -1,3 +1,3 @@
-# 収録資料 — 契約境界哲学体系の完成度向上に向けたOwnerの継続依頼
+# Captured materials — Owner request to continue refining the contract and boundary philosophy
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

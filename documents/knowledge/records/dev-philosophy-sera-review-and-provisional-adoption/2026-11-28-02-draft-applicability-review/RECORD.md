@@ -1,11 +1,13 @@
-# 四哲学の草案の吟味と適用条件の推敲
+# Reviewing the four philosophy drafts and refining their applicability conditions
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-26
-- 収録元の Git ツリー　`18c7fdeb784035410dd8b4709dfa572b85c1b42a`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-26"
+source_git_tree: "18c7fdeb784035410dd8b4709dfa572b85c1b42a"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-[発言本文](DIALOGUE.md)には、四草案の前提と不備を調べるよう求めたユーザーの発言（U1）と、その報告を受けて進行を依頼した発言（U2）を収めた。U1とU2の間に渡された[調査報告書](files/sera-philosophy-draft-audit-2026-11-26.md)は改稿前の四草案（Gitコミット `74bc8c7`）を対象にしている。報告書の全体を収録した。報告書を紹介したAIのチャット回答本文は旧記録に含まれない。
+[Message text](DIALOGUE.md) contains the user's request to examine the premises and shortcomings of the four drafts (U1) and the request to proceed after the report (U2). Delivered between U1 and U2, the [investigation report](files/sera-philosophy-draft-audit-2026-11-26.md) covers the four drafts before revision (Git commit `74bc8c7`). The full report is preserved. The AI chat reply introducing the report is unavailable in the earlier record.

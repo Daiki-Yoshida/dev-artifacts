@@ -1,7 +1,7 @@
-# 開発方法論の共通規則
+# Common methodology rules
 
-個別の開発方法論に共通して何を定めるか、その判断にSERA開発哲学をどう適用するかをめぐる議論を辿る。
+This thread traces what methodologies should define in common and how SERA informs those decisions.
 
-- [2026-11-30の取り込み](2026-11-30-01-methodology-prerequisites/INDEX.md) — 方法論の事前調査から、固有の依存先と共通の基盤、具体的な実行手順を方法論の主目的とする議論までの対話。
-- [2026-12-04の取り込み](2026-12-04-01-methodology-scope/INDEX.md) — 開発方法論が規定する責務の範囲、範囲外でのAIの判断、入口から個別の方法論を選ぶ読み方についての対話。
-- [開発技法の命名と採用](2026-12-05-01-development-technique-naming/INDEX.md) — 個別の方法論が定める実践方法の共通名を検討し、「開発技法」を採用した対話。AOD方法論のRECORDS技法が用例として挙がる。
+- [Intake on 2026-11-30](2026-11-30-01-methodology-prerequisites/INDEX.md) — From preliminary research through discussion of methodology-specific dependencies, the common foundation and the primary purpose of specifying practical procedures.
+- [Intake on 2026-12-04](2026-12-04-01-methodology-scope/INDEX.md) — The responsibility a methodology governs, AI judgment outside that scope and selection of methodologies from the entry point.
+- [Naming and adopting the development technique](2026-12-05-01-development-technique-naming/INDEX.md) — Discussion of a common name for the practical methods defined by individual methodologies and adoption of "開発技法". The RECORDS technique of AOD is the example.

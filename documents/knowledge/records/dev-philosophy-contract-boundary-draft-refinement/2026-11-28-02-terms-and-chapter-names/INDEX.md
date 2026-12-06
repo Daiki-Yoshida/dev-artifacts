@@ -1,4 +1,4 @@
-# 契約境界哲学体系の用語・章名の採用と、原則名の再検討
+# Adoption of terms and chapter titles and reconsideration of principle names
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — この回で参照する発言や判断を収めた、取り込み元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source record containing the statements or decisions referenced in this intake.

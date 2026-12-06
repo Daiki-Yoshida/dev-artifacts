@@ -1,7 +1,10 @@
-# 開発技法の命名と採用
+# Naming and adopting the development technique
 
-取り込み日　2026-12-05（日本時間）
+```yaml
+intake_date: "2026-12-05"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-05 05:11:19 JST から 2026-12-05 05:14:00 JST までを収録した。各開発方法論の中の手法に共通する名前を求めた発言から、「開発技法」を採用し「AOD方法論のRECORDS技法」と用例を示した発言まで。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-05 05:11:19 JST through 2026-12-05 05:14:00 JST. From the request for a common name for methods within methodologies through adoption of "開発技法" and the example "AOD方法論のRECORDS技法".
 
-ユーザーの2発言とAIの2発言（進捗報告1件を含む）を送信順に保存した。番号、発言者表示、秒単位の日本時間、本文の区切りは取り込み時に付した。[対話本文](DIALOGUE.md)
+Two user messages and two AI messages, including one progress update, in sending order. Numbers, speaker labels, JST timestamps to the second and delimiters were added at intake. [Dialogue](DIALOGUE.md)

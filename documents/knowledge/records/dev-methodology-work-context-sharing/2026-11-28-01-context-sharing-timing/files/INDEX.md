@@ -1,3 +1,3 @@
-# 収録資料 — Workの文脈を手元に残し、共有先に反映するタイミング
+# Captured materials — When to retain Work context locally and share it
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

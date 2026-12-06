@@ -1,13 +1,15 @@
-# 定義・相互作用・共有実態と契約・欲求への遡行と脱皮 — 哲学対話のSource Bundle
+# Definition, interaction, shared actuality and contracts, tracing back to desires and renewing a contract — Philosophy dialogue source bundle
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-13
-- 収録元の Git ツリー　`4c4875c89a14f70ab5b36e0a83f170a86298f7f8`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-13"
+source_git_tree: "4c4875c89a14f70ab5b36e0a83f170a86298f7f8"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-定義・相互作用・相互確証・変容について、暫定統合を提案したU1からU10の保存指示まで。
+From U1 proposing a provisional synthesis on definition, interaction, mutual confirmation and transformation through U10 requesting preservation.
 
-ユーザー10件・AI9件の可視発言を、当時の `TURN_SEQUENCE.md` の順に `DIALOGUE.md` に収めた。当時会話上で確認できたテキストを保存した資料であり、チャットサービスからの公式エクスポートとのバイト一致は未確認。
+`DIALOGUE.md` contains ten visible user messages and nine visible AI messages in the order given by the contemporary `TURN_SEQUENCE.md`. The source preserves text visible at the time. Byte identity with an official chat service export remains unverified.

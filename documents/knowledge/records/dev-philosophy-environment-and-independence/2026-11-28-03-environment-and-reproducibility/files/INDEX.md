@@ -1,5 +1,5 @@
-# 収録資料 — 環境の清潔さ・行為の契約・再現環境と草案整備
+# Captured materials — Environmental cleanliness, action contracts, reproducible environments and draft revision
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant応答 — 精査、補足への回答、汚染の再考。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言 — 第4哲学の精査と補足。
+- [AI replies](ASSISTANT_MESSAGES.md) — Assistant response — Review, replies to additions and reconsideration of contamination.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Owner statement — Review and additions to the fourth philosophy.

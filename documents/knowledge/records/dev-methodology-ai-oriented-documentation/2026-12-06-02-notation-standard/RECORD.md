@@ -1,9 +1,12 @@
-# Notation技法の命名・定義と標準書式の記録
+# Record of the Notation name, definition and standard format
 
-取り込み日　2026-12-06（日本時間）
+```yaml
+intake_date: "2026-12-06"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-06 07:23:25 JST から 2026-12-06 07:42:20 JST まで。前回の収録末尾に続くAIの保存作業の報告から、ユーザーがAI向けの文書記述技法を提起し、その定義と標準書式がリポジトリに反映された後、コミットと記録を依頼した発言までを収めた。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-06 07:23:25 JST through 2026-12-06 07:42:20 JST. From the AI's save report following the previous capture through the user's proposal for an AI-document notation technique and request to commit and record its definition and standard format after implementation.
 
-ユーザー6発言、AI12発言（進捗報告6件を含む）の全文を送信順に収録した。発言番号・発言者表示・日本時間・本文の区切りは取り込み時に付した。調査結果を含む回答の出典リンクは発言時の表記である。[対話本文](DIALOGUE.md)
+Full text of six user messages and twelve AI messages, including six progress updates, in sending order. Message numbers, speaker labels, JST timestamps and delimiters were added at intake. Source links in the research response retain their original form. [Dialogue](DIALOGUE.md)
 
-この議論で定めたNotation技法の本文・索引・作業コンテキストはコミット `b938e8b` に収録されている。
+Commit `b938e8b` contains the resulting Notation text, index and working context.

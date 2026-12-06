@@ -1,5 +1,5 @@
-# 四哲学の草案の吟味と適用条件の推敲
+# Reviewing the four philosophy drafts and refining their applicability conditions
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — 収録元の記録、SERA四哲学の草案吟味。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — Source record and review of all four SERA drafts.

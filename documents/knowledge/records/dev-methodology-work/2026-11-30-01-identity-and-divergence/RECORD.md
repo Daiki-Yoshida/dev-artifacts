@@ -1,15 +1,18 @@
-# Work方法論の再構成と乖離への判断後のプロトコル
+# Rebuilding Work and defining protocols after a divergence decision
 
-取り込み日　2026-11-30（日本時間）
+```yaml
+intake_date: "2026-11-30"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-ブランチ `refactor/rebuild-dev-artifacts` の作業に用いたCodexセッション（`01a22657-3723-79a1-8ef7-663005c3b42c`）のメッセージ記録から取り込んだ。現ブランチでWork方法論を制定するにあたってAIの理解を尋ねたユーザー発言から、原記録の保存を依頼したユーザー発言まで。旧配布版の移植、作業コンテキストの分割、三つのプロトコルの提案・了承・本文への反映を含む。
+Messages from Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` used for work on branch `refactor/rebuild-dev-artifacts`. From the user's question about the AI's understanding of Work before defining it on this branch through the user's request to save the original record. Includes importing the earlier distribution, separating working context, and proposing, accepting and applying three protocols.
 
-2026-11-30 16:29:41 JST から 2026-11-30 18:47:50 JST までの全52発言（ユーザー20、AIの回答16、AIの進捗報告16）を、送信順に収録した。[対話本文](DIALOGUE.md)
+All 52 messages from 2026-11-30 16:29:41 JST through 2026-11-30 18:47:50 JST in sending order: 20 user messages, 16 AI replies and 16 AI progress updates. [Dialogue](DIALOGUE.md)
 
-発言の本文・改行・リンクは原文のまま。番号・発言者表示・日本時間の時刻・本文の区切りは取り込み時に付した。ツールの呼び出し・実行ログとアプリの通知は収録対象外。送信後に中断したユーザーの発言断片と言い直しも、それぞれ元の順序で収めた。
+Message text, line breaks and links retain their original form. Numbers, speaker labels, JST timestamps and delimiters were added at intake. Tool calls, execution logs and app notifications fall outside the capture. Interrupted fragments and restatements retain their original positions.
 
-## 収録資料
+## Captured materials
 
-三つのプロトコルを反映したと報告した後、保存依頼を受けた時点の作業ツリーから、Work初稿の全6ファイルを元の階層のまま取り込んだ。この版は未コミットである。収録対象はWork本文で、本文中の外部参照は当時の配置を前提とする。[初稿の目次](files/documents/knowledge/subjects/dev-methodology/work/INDEX.md)・[乖離が見えたとき](files/documents/knowledge/subjects/dev-methodology/work/DIVERGENCE.md)
+After reporting that the protocols had been applied, the AI captured all six files of the initial Work draft from the working tree at the time of the save request, preserving their layout. The captured version was uncommitted. The capture covers the Work text. Its external references assume the source directory layout. [Initial draft index](files/documents/knowledge/subjects/dev-methodology/work/INDEX.md) · [Responding to divergence](files/documents/knowledge/subjects/dev-methodology/work/DIVERGENCE.md)

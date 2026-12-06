@@ -1,4 +1,4 @@
-# 定義を見直す直前のLabelの現状確認
+# Status of Label immediately before review
 
-- [対話の原文](DIALOGUE.md) — Labelの現状を尋ねた二つの発言と、当時の定義・書式・RECORDSでの適用を確認した応答。
-- [出典と収録範囲](RECORD.md) — 元セッションと収録時刻、発言数、転記時の表記。
+- [Original dialogue](DIALOGUE.md) — Two questions about Label and the response describing its definition, format and application to RECORDS at the time.
+- [Provenance and scope](RECORD.md) — Source session, capture times, message counts and transcription conventions.

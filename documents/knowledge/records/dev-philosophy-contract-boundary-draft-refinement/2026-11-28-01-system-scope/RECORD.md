@@ -1,11 +1,13 @@
-# 契約境界哲学体系としての範囲と、他の思想を扱う順序
+# Scope of the contract and boundary philosophy and the order for addressing other schools of thought
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`3fba17d79f5bcae06977c60c4bee11ff75ed0204`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "3fba17d79f5bcae06977c60c4bee11ff75ed0204"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-六章の範囲を契約境界哲学体系とし、ほかの思想を扱う順序を述べたユーザー発言1件を、`files/RECORD.md` の「U1」に収録している。会話の前後やAIの返答はこの取り込みの対象に含まれない。
+"U1" in `files/RECORD.md` preserves one user message defining the six chapters as the contract and boundary philosophy and specifying the order for addressing other schools of thought. Surrounding conversation and AI replies fall outside this intake.

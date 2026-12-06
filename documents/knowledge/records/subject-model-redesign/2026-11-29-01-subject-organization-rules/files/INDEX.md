@@ -1,3 +1,3 @@
-# 収録資料 — subjects の役割・構成と執筆規則を定めた対話
+# Captured materials — Defining the role, structure and writing rules for subjects
 
-- [文書の保存版の目録](DOCUMENTS-CATALOG.md) — 元の配置を保って収録した文書を、資料名から選べる。
+- [Catalog of preserved documents](DOCUMENTS-CATALOG.md) — Select a document by name from the snapshot in its original layout.

@@ -1,4 +1,4 @@
-# 開発方法論の責務と入口
+# Responsibilities and entry points of development methodologies
 
-- [出典と収録範囲](RECORD.md) — 取り込み元のセッションと発言の両端。
-- [対話の全経過](DIALOGUE.md) — 開発方法論の位置づけをユーザーが提示してから、記録と反映を依頼するまでの3発言。
+- [Provenance and scope](RECORD.md) — Source session and dialogue boundaries.
+- [Full dialogue](DIALOGUE.md) — Three messages from the user's definition of a development methodology's role through the request to record and apply it.

@@ -1,8 +1,8 @@
-# 文書の保存版
+# Preserved documents
 
-- [乖離が見えたとき](documents/knowledge/subjects/dev-methodology/work/DIVERGENCE.md) — 保存版の `knowledge/subjects/dev-methodology/work/DIVERGENCE.md`。
-- [Work Identityを定める](documents/knowledge/subjects/dev-methodology/work/IDENTITY.md) — 保存版の `knowledge/subjects/dev-methodology/work/IDENTITY.md`。
-- [Work方法論（初稿）](documents/knowledge/subjects/dev-methodology/work/INDEX.md) — 保存版の `knowledge/subjects/dev-methodology/work/INDEX.md`。
-- [Workを進め、終える](documents/knowledge/subjects/dev-methodology/work/LIFECYCLE.md) — 保存版の `knowledge/subjects/dev-methodology/work/LIFECYCLE.md`。
-- [Workが使う実行資源](documents/knowledge/subjects/dev-methodology/work/RESOURCES.md) — 保存版の `knowledge/subjects/dev-methodology/work/RESOURCES.md`。
-- [作業場所とリポジトリ](documents/knowledge/subjects/dev-methodology/work/WORKSPACE.md) — 保存版の `knowledge/subjects/dev-methodology/work/WORKSPACE.md`。
+- [Responding to divergence](documents/knowledge/subjects/dev-methodology/work/DIVERGENCE.md) — Preserved version of `knowledge/subjects/dev-methodology/work/DIVERGENCE.md`.
+- [Defining Work Identity](documents/knowledge/subjects/dev-methodology/work/IDENTITY.md) — Preserved version of `knowledge/subjects/dev-methodology/work/IDENTITY.md`.
+- [Work methodology (initial draft)](documents/knowledge/subjects/dev-methodology/work/INDEX.md) — Preserved version of `knowledge/subjects/dev-methodology/work/INDEX.md`.
+- [Carrying out and closing Work](documents/knowledge/subjects/dev-methodology/work/LIFECYCLE.md) — Preserved version of `knowledge/subjects/dev-methodology/work/LIFECYCLE.md`.
+- [Execution resources used by Work](documents/knowledge/subjects/dev-methodology/work/RESOURCES.md) — Preserved version of `knowledge/subjects/dev-methodology/work/RESOURCES.md`.
+- [Workspaces and repositories](documents/knowledge/subjects/dev-methodology/work/WORKSPACE.md) — Preserved version of `knowledge/subjects/dev-methodology/work/WORKSPACE.md`.

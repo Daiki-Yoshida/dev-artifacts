@@ -1,4 +1,4 @@
-# Labelの定義の反映と会話の保存依頼
+# Applying the Label definition and requesting a record
 
-- [対話の原文](DIALOGUE.md) — 定義をAOD本文・入口とRECORDSの説明に反映した際の進捗、結果の報告、それを受けたコミット・記録依頼。
-- [出典と収録範囲](RECORD.md) — 元セッションと収録時刻、発言数、転記時の表記。
+- [Original dialogue](DIALOGUE.md) — Progress and completion reports on updating the AOD text, entry point and RECORDS explanation, followed by the request to commit and record the dialogue.
+- [Provenance and scope](RECORD.md) — Source session, capture times, message counts and transcription conventions.

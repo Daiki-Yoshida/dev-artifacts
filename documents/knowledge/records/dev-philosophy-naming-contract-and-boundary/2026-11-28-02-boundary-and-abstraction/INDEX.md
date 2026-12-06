@@ -1,5 +1,5 @@
-# 境界面理論：まとまり・主体・抽象・契約・変化の対話
+# Boundary surface theory: groupings, subjects, abstraction, contracts and change
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの応答、AIの提案・整理、収録元の記録、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — AI replies and proposals, source record and user statements.

@@ -1,4 +1,4 @@
-# 開発哲学の本質論・対象範囲等に関する外部対話記録の取り込み
+# Intake of an external dialogue on essence and the scope of development philosophy
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — 収録元の記録、外部対話の添付原文。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source record and original attachment from the external dialogue.

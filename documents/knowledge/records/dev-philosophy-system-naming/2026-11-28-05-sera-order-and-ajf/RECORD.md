@@ -1,11 +1,13 @@
-# SERA開発哲学の総称・各体系の番号とAJFの採用
+# Adopting SERA, the system numbers and AJF
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-26
-- 収録元の Git ツリー　`4dd34e695bc2fce04d380d9d97a5e62879394316`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-26"
+source_git_tree: "4dd34e695bc2fce04d380d9d97a5e62879394316"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-選定された5発言の本文を `DIALOGUE.md` に U0 → A0 → U1 → A1 → U2 の順で収めた。原文は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`。AIはA0で当時の番号維持を提案し、ユーザーの問いU1を受けてA1で改番案を提示した。最後のU2はA1のSERA順を採用する指示である。A0のWeb引用は当時取得できた記号をそのまま含む。対応するリンクの復元や会話エクスポートとの照合は旧記録で行われていない。
+`DIALOGUE.md` contains the text of the five selected messages in order: U0, A0, U1, A1, U2. Original texts: `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. In A0 the AI proposed keeping the existing numbers. Following the user's question in U1, it proposed renumbering in A1. In U2 the user instructed adoption of the SERA order from A1. Web citations in A0 retain the symbols available at capture. The earlier record documents neither recovery of the corresponding links nor verification against a conversation export.

@@ -1,5 +1,5 @@
-# 具象と契約の合意
+# Agreement and concrete formation
 
-契約上の合意が具象の成立とどう関わるかを検討した発言。
+How reaching agreement on a contract relates to the formation of a concrete entity.
 
-- [契約の合意が具象とともに成立すること](2026-11-28-01-agreement-formation/INDEX.md) — 契約と具象がともに成立することをめぐる対話とユーザー発言の収録元。
+- [Agreement on a contract and formation of a concrete entity](2026-11-28-01-agreement-formation/INDEX.md) — Dialogue on the joint formation of contract and concrete entity, and the source of the user's statement.

@@ -1,3 +1,3 @@
-# 開発環境の基本思想
+# Development environment principles
 
-- [開発環境の基本思想](docs-jp/development-environment-strategy/DEVELOPMENT_ENVIRONMENT_PHILOSOPHY.md) — 保存版の `development-environment-strategy/DEVELOPMENT_ENVIRONMENT_PHILOSOPHY.md`。
+- [Development environment principles](docs-jp/development-environment-strategy/DEVELOPMENT_ENVIRONMENT_PHILOSOPHY.md) — Preserved version of `development-environment-strategy/DEVELOPMENT_ENVIRONMENT_PHILOSOPHY.md`.

@@ -1,6 +1,6 @@
-# 収録資料 — 境界面理論 — 契約選定・分割圧・統合圧の対話記録
+# Captured materials — Boundary surface theory — Dialogue on contract selection and pressures to split or merge
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant発言テキスト追補 — 境界面理論：選定・分割圧・統合圧。
-- [AIの提案・整理](ASSISTANT_PROPOSALS.md) — Assistant解釈・提案・留保 — 再帰的な境界選定と分割圧・統合圧。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言原文 — 境界面理論の契約選定・分割圧・内部自由。
+- [AI replies](ASSISTANT_MESSAGES.md) — Supplement to the assistant transcript — Boundary surface theory: selection and pressures to split or merge.
+- [AI proposals and analysis](ASSISTANT_PROPOSALS.md) — Assistant interpretations, proposals and reservations — Recursive boundary selection and pressures to split or merge.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Original owner messages — Contract selection, pressure to split and internal freedom in boundary surface theory.

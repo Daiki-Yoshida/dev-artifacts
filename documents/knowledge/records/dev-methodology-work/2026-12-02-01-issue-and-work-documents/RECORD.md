@@ -1,18 +1,21 @@
-# Work Issue、Work RecordsとAIが参照するWorkドキュメント
+# Work Issue, Work Records and Work documents for AI
 
-取り込み日　2026-12-02（日本時間）
+```yaml
+intake_date: "2026-12-02"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-ブランチ `refactor/rebuild-dev-artifacts` の作業に用いたCodexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` のメッセージ記録から取り込んだ。前回の取り込みの終了発言（11月30日18時47分50秒の保存依頼）の直後にAIが送った進捗報告から、12月2日にユーザーがコンテキストとrecordsへの記録を依頼した発言までを収めた。
+Messages from Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` used for work on branch `refactor/rebuild-dev-artifacts`. From the AI's progress update immediately after the previous intake ended with the November 30 save request at 18:47:50 through the user's December 2 request to update the context and records.
 
-2026-11-30 18:47:58 JST から 2026-12-02 21:07:14 JST までの全93発言（ユーザー33、AIの回答32、AIの進捗報告28）を送信順に収録した。WorkとIssueの対応、通常のIssueとの区別、本文とコメントの責務、Work Recordsの配置、Workドキュメントの構造、AIがラベルから知識を選ぶ方法、各階層の `INDEX.md` の共通規則に至る議論を含む。[対話本文](DIALOGUE.md)
+All 93 messages from 2026-11-30 18:47:58 JST through 2026-12-02 21:07:14 JST in sending order: 33 user messages, 32 AI replies and 28 AI progress updates. Covers Work and Issue correspondence, ordinary issues, the respective roles of the body and comments, Work Records placement, Work document structure, selection by label and the common rule for `INDEX.md` at each level. [Dialogue](DIALOGUE.md)
 
-番号・発言者表示・日本時間の時刻・本文を囲む区切りは取り込み時に付した。誤字、言い直し、途中で送信された発言、提案を修正する前の説明、本文に含まれるリンクも原文どおりに収めた。ツールの呼び出し・実行ログ、中断や環境変更の自動通知は対話の収録対象外である。
+Numbers, speaker labels, JST timestamps and text delimiters were added at intake. Typos, restatements, messages sent mid-thought, explanations before proposal revisions and links retain their original form. Tool calls, execution logs and automatic interruption or environment notifications fall outside the dialogue.
 
-## 収録資料
+## Captured materials
 
-取り込み時点の作業ツリーから、Work方法論本文の全7ファイル、Workドキュメントの設計案、この保存依頼に従って整理したWork専用の作業コンテキストを、`files/` 以下に元の階層で保存した。作業コンテキストは対話の終了発言を受けて更新した版である。資料中のリンクは取得元での文書配置を前提としている。
+Under `files/` the intake preserves the original layout of all seven Work methodology files from the working tree, the Work document design proposal and the Work-specific context organized in response to the save request. The working context is the version updated in response to the last captured message. Links in the materials assume their original directory layout.
 
-- [Work方法論の目次](files/documents/knowledge/subjects/dev-methodology/work/INDEX.md)・[Workの連絡と作業文書](files/documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md)
-- [Workドキュメントの設計案](files/tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md)・[Work専用の作業コンテキスト](files/tmp/dev-artifacts-context/work/CONTEXT.md)
+- [Work methodology index](files/documents/knowledge/subjects/dev-methodology/work/INDEX.md) · [Work communications and documents](files/documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md)
+- [Work document design proposal](files/tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md) · [Work-specific working context](files/tmp/dev-artifacts-context/work/CONTEXT.md)

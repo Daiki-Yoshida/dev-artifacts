@@ -1,3 +1,3 @@
-# 収録資料 — Workと文書・記録の草案の適用範囲と具体性
+# Captured materials — Scope and specificity of the Work and documentation drafts
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

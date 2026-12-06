@@ -1,4 +1,4 @@
-# 旧版の文書管理手順とAODのGit依存
+# Earlier documentation procedures and AOD's Git dependency
 
-- [対話の原文](DIALOGUE.md) — 旧版の具体的な操作を求めた指摘、ハッシュ記録の調査結果、GitとGitHubの依存条件と技法の制定意向。
-- [出典と収録範囲](RECORD.md) — 元セッション、発言の両端と件数。
+- [Original dialogue](DIALOGUE.md) — Request for concrete operations from the earlier system, findings on hash records, dependencies on Git and GitHub, and the proposed technique.
+- [Provenance and scope](RECORD.md) — Source session, message boundaries and count.

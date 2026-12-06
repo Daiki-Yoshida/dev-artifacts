@@ -1,13 +1,15 @@
-# 環境の清潔さ・行為の契約・再現環境と草案整備
+# Environmental cleanliness, action contracts, reproducible environments and draft revision
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-24
-- 収録元の Git ツリー　`8d21bed5e77ef6f314b4903545aac6d94f8c55f9`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-24"
+source_git_tree: "8d21bed5e77ef6f314b4903545aac6d94f8c55f9"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-精査依頼から、清潔さと汚染、行為の契約、再現環境に関する補足を経て草案を整える指示まで。ユーザーの四発言は各可視本文全体で、U2末尾の「3.」もそのまま残る。A0は選定抜粋。A1とA2の図・キャプション、および途中の進捗報告は未収録。
+From the request for review through additions on cleanliness and contamination, action contracts and reproducible environments to the instruction to revise the draft. All four user messages contain their full visible text, including "3." at the end of U2. A0 consists of selected excerpts. Figures and captions from A1 and A2 and intervening progress updates are unavailable.
 
-収録順は U0 → A0 → U1 → A1 → U2 → A2 → U3。`DIALOGUE.md` にこの順で収めた。発言別の転記は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`、当時の注記は `files/RECORD.md` にある。
+Capture order: U0, A0, U1, A1, U2, A2, U3. `DIALOGUE.md` follows this order. Individual transcripts are in `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. Contemporary notes are in `files/RECORD.md`.

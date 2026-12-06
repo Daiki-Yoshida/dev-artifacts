@@ -1,3 +1,3 @@
-# 収録資料 — 記録の実体化・原本と解釈・時間に伴う主体の変化 — Owner発言
+# Captured materials — Records as concrete expressions, sources and interpretation, and subjects changing over time — Owner statement
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

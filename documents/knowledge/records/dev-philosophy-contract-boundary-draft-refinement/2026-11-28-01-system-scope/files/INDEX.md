@@ -1,3 +1,3 @@
-# 収録資料 — 契約境界哲学体系としての範囲と、他の思想を扱う順序
+# Captured materials — Scope of the contract and boundary philosophy and the order for addressing other schools of thought
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

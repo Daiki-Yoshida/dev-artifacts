@@ -1,5 +1,5 @@
-# 再定義を促す乖離・再定義の階層・境界の堅牢性 — 継続哲学対話
+# Divergence that prompts redefinition, levels of redefinition and boundary robustness — Continuing philosophy dialogue
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの第1応答、AIの第2応答、収録元の記録、発言の順序、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — First and second AI replies, source record, message order and user messages.

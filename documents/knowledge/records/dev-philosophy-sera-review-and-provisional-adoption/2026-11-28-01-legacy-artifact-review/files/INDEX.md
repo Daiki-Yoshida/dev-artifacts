@@ -1,4 +1,4 @@
-# 収録資料 — 旧artifactsの調査と三つの補筆候補の吟味
+# Captured materials — Review of earlier artifacts and three possible additions
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [旧artifactsからSERAへ引き継がれた思想の調査](sera-legacy-artifacts-audit-2026-11-26.md) — 取り込み時に保存した sera-legacy-artifacts-audit-2026-11-26.md の版。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [Review of ideas carried forward from earlier artifacts into SERA](sera-legacy-artifacts-audit-2026-11-26.md) — Version of sera-legacy-artifacts-audit-2026-11-26.md preserved at intake.

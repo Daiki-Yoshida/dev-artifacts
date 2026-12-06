@@ -1,46 +1,46 @@
-# dev-artifactsの原記録
+# DevArtifacts records
 
-dev-artifactsの議論や資料について、後から当時の原文・原資料に立ち返るための記録。辿りたい経過に対応するスレッドを選ぶ。
+Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
-## 開発哲学
+- [Legacy records](legacy-format/) — Records from the previous record management system. **Do not investigate, view, or perform any operation on this directory or its contents unless the user explicitly instructs you to do so.** This restriction also applies to repository-wide searches and bulk operations.
 
-- [具象と契約の合意](dev-philosophy-agreement-and-concrete-formation/INDEX.md) — 契約上の合意が具象の成立とどう関わるかを検討した発言。
-- [匿名レビューと体系の読み方](dev-philosophy-anonymous-contract-review/INDEX.md) — 匿名レビューを再評価し、哲学本文の第0章に前提と読み方を置くまでの対話。
-- [AON原則の命名と採用](dev-philosophy-aon-principle/INDEX.md) — All and Only Necessaryという名称と原則本文を検討し、採用した時点の発言。
-- [契約境界哲学の草案の推敲](dev-philosophy-contract-boundary-draft-refinement/INDEX.md) — 六章が引き受ける範囲、用語と章名、体系全体を原則とする判断を順に辿れるユーザー発言。
-- [契約と境界の基礎](dev-philosophy-contract-boundary-foundations/INDEX.md) — 仮想的なまとまりと主体から、契約の成立・履行、境界の堅牢性と再定義に至る対話。
-- [契約境界哲学のレビュー設問](dev-philosophy-contract-boundary-review-questions/INDEX.md) — Q01〜Q08を体系から導けるかを見直し、Q01・Q02の検討結果を草案に結びつけた経過。
-- [開発環境の基本思想](dev-philosophy-development-environment-principles/INDEX.md) — 開発環境についての考え方を記した日本語文書の保存版と出典。
-- [環境と独立の哲学](dev-philosophy-environment-and-independence/INDEX.md) — 環境と独立を定義する草案の改稿から、EICの真名・略名の採用までの対話。
-- [本質と仮想的存在](dev-philosophy-essence-and-virtual-entities/INDEX.md) — 開発哲学の本質論やその対象範囲を扱った外部チャットの添付原文。
-- [NALの初期定義](dev-philosophy-nal-definition/INDEX.md) — 配布時の説明を対象としてNegative Alternative Leakageを定義した当時のIssueと記録。
-- [NALの一般化](dev-philosophy-nal-generalization/INDEX.md) — 配布時の説明から適用範囲を広げるAIの提案と、それを受けたユーザーの採用発言。
-- [命名・意味・境界面](dev-philosophy-naming-contract-and-boundary/INDEX.md) — 命名が結ぶ意味と契約、境界面理論における契約の選び方と分割・統合をめぐる対話。
-- [命名・契約・境界の同一性](dev-philosophy-naming-contract-boundary-equivalence/INDEX.md) — 命名、契約、境界を同じものとして捉える理由を検討した対話。
-- [実現と判断の哲学](dev-philosophy-realization-and-judgment/INDEX.md) — AONの位置づけの訂正、実現の責務をSCBから導く議論、当時の略称RJFの採用まで。
-- [認識と仮想](dev-philosophy-recognition-and-virtuality/INDEX.md) — 認識・情報化・実体験から、認識の撮影、仮想、契約と実体の関係へ進んだ対話。
-- [記録と真実の哲学](dev-philosophy-recording-and-truth/INDEX.md) — 原本と解釈、変化する主体、記録による再開、哲学と説明用の方法論との境界を検討した経過。
-- [SERA四哲学の草案原本](dev-philosophy-sera-drafts/INDEX.md) — 四本文の仮決定の対象になった編集用草案と、四体系の名称・責務、SCBの用語を示す付属資料。
-- [SERA四本文の吟味と仮決定](dev-philosophy-sera-review-and-provisional-adoption/INDEX.md) — 旧artifactsとの比較、適用条件の推敲、四哲学を仮決定とした対話と対象の本文。
-- [SERA草案からのsubjects再構成](dev-philosophy-sera-subject-rebuild/INDEX.md) — 四哲学の草案を基盤に、開発哲学のsubjectsを作り直した対話と当時の本文。
-- [SERAと四体系の命名](dev-philosophy-system-naming/INDEX.md) — 哲学名の統一、各体系の真名・略名、SERAの総称と四体系の番号が決まるまで。
-- [真実・原本・解釈とNAL](dev-philosophy-truth-source-and-interpretation/INDEX.md) — 原本と解釈、誤情報の質量、NALの関係を検討した対話と補足資料。
-- [未実現のまとまりと集合的担い手](dev-philosophy-unrealized-units-and-collective-recognition/INDEX.md) — まだ実現していないまとまりを撮影することと、集合的な担い手の認識をめぐる対話。
+## Development philosophy
 
-## 開発方法論
+- [Agreement and concrete formation](dev-philosophy-agreement-and-concrete-formation/INDEX.md) — How reaching agreement on a contract relates to the formation of a concrete entity.
+- [Anonymous review and reading the philosophy](dev-philosophy-anonymous-contract-review/INDEX.md) — Reassessment of the anonymous review and the decision to add chapter 0 on premises and how to read the text.
+- [Naming and adopting AON](dev-philosophy-aon-principle/INDEX.md) — Discussion and adoption of the name All and Only Necessary and the wording of the principle.
+- [Refining the contract and boundary philosophy draft](dev-philosophy-contract-boundary-draft-refinement/INDEX.md) — User statements on the scope of the six chapters, terminology, chapter titles and the decision to treat the system as a whole as a principle.
+- [Foundations of contracts and boundaries](dev-philosophy-contract-boundary-foundations/INDEX.md) — Discussion from virtual groupings and subjects through contract formation and fulfillment to boundary robustness and redefinition.
+- [Review questions for the contract and boundary philosophy](dev-philosophy-contract-boundary-review-questions/INDEX.md) — Reassessment of whether Q01–Q08 follow from the system and how the findings on Q01 and Q02 informed the draft.
+- [Development environment principles](dev-philosophy-development-environment-principles/INDEX.md) — Preserved Japanese document on development environments and its provenance.
+- [Environment and independence](dev-philosophy-environment-and-independence/INDEX.md) — Draft revisions defining environment and independence, through adoption of the full name and abbreviation EIC.
+- [Essence and virtual entities](dev-philosophy-essence-and-virtual-entities/INDEX.md) — Original attachment from an external chat on essence in the development philosophy and the scope of that inquiry.
+- [Initial definition of NAL](dev-philosophy-nal-definition/INDEX.md) — Issue and contemporaneous record defining Negative Alternative Leakage for explanations distributed to other projects.
+- [Generalizing NAL](dev-philosophy-nal-generalization/INDEX.md) — AI proposal to extend the scope beyond distribution and the user's subsequent adoption.
+- [Naming, meaning and boundary surfaces](dev-philosophy-naming-contract-and-boundary/INDEX.md) — How naming binds meaning and contract, and how to choose, split or merge contracts in boundary surface theory.
+- [Equivalence of naming, contract and boundary](dev-philosophy-naming-contract-boundary-equivalence/INDEX.md) — Reasons for treating naming, contract and boundary as the same thing.
+- [Actualization and judgment](dev-philosophy-realization-and-judgment/INDEX.md) — Correction of AON's role, derivation of responsibility for actualization from SCB, and adoption of the abbreviation RJF used at the time.
+- [Recognition and virtuality](dev-philosophy-recognition-and-virtuality/INDEX.md) — Discussion from recognition, information and direct experience through snapshots of recognition to the relationship between virtuality, contracts and actual entities.
+- [Recording and truth](dev-philosophy-recording-and-truth/INDEX.md) — Sources and interpretation, changes in the subject, resuming from a record, and the boundary between philosophy and methodology for explanation.
+- [Source drafts of the four SERA philosophies](dev-philosophy-sera-drafts/INDEX.md) — Working drafts provisionally adopted for all four texts, plus materials on system names, responsibilities and SCB terminology.
+- [Review and provisional adoption of the four SERA texts](dev-philosophy-sera-review-and-provisional-adoption/INDEX.md) — Comparison with earlier artifacts, refinement of applicability conditions, and the provisional decision with the texts it covered.
+- [Rebuilding subjects from SERA drafts](dev-philosophy-sera-subject-rebuild/INDEX.md) — Discussion and contemporary texts from rebuilding the philosophy subjects on the four drafts.
+- [Naming SERA and its four systems](dev-philosophy-system-naming/INDEX.md) — Alignment of philosophy names, full and abbreviated names for each system, and adoption of the collective name and numbering.
+- [Truth, source, interpretation and NAL](dev-philosophy-truth-source-and-interpretation/INDEX.md) — Discussion and supplementary materials on sources, interpretation, the weight of misinformation and NAL.
+- [Unrealized groupings and collective bearers](dev-philosophy-unrealized-units-and-collective-recognition/INDEX.md) — Discussion on capturing a grouping before it exists in practice and recognizing a collective bearer.
 
-- [AI指向文書運用方法論の制定](dev-methodology-ai-oriented-documentation/INDEX.md) — Git・GitHubへの依存、NAVIGATIONとLabelによる階層索引、RECORDSによる原記録の管理、Versioningによる版管理、Glossaryによる用語の共有、Translationによる人間向け翻訳、NotationによるAI向け文書の標準書式をめぐる対話と当時の資料。
-- [開発方法論の共通規則](dev-methodology-common-rules/INDEX.md) — 個別方法論の依存先、実践手順を定める責務、入口での適用範囲の示し方、「開発技法」の命名をめぐる議論。
-- [契約と要求達成の確認](dev-methodology-contract-and-outcome-verification/INDEX.md) — 設計原則を採用する際に、契約への適合と要求の達成をどう確かめるかを扱った記録。
-- [Project Rootへの書き込み](dev-methodology-project-root-write-boundary/INDEX.md) — 書き込みを認める範囲と、その境界内に置ける代替案を検討した設計提案。
-- [Work方法論の再構成](dev-methodology-work/INDEX.md) — Work Identityと乖離への対応から、Issue・Work Records・AI向けの作業文書までの制定過程。
-- [Workの文脈の共有](dev-methodology-work-context-sharing/INDEX.md) — プロジェクトのAI間で文脈を共有するため、手元に記録し、いつGitHubに反映するかを述べた発言。
-- [Work方法論の初期草案](dev-methodology-work-draft/INDEX.md) — 独立した方法論にする提案から、草案を初見で実践できる具体性と読者の前提知識の検討まで。
-- [YAGNIとEncapsulation Horizon](dev-methodology-yagni-and-encapsulation-horizon/INDEX.md) — 二つの指針をどの範囲に適用するかをめぐる対話と当時の記録。
+## Development methodology
 
-## リポジトリの記録・整理
+- [Establishing AI-Oriented Documentation](dev-methodology-ai-oriented-documentation/INDEX.md) — Discussions and contemporary materials on AOD's Git and GitHub dependencies, hierarchical indexes and labels, record capture, versioning, shared vocabulary, translation, AI document notation and application in DevArtifacts.
+- [Common methodology rules](dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, and the choice of the term "開発技法".
+- [Verifying contracts and outcomes](dev-methodology-contract-and-outcome-verification/INDEX.md) — How to check both contract compliance and fulfillment of requirements when adopting a design principle.
+- [Project root writes](dev-methodology-project-root-write-boundary/INDEX.md) — Design proposal on the permitted write boundary and alternatives that fit within it.
+- [Rebuilding the Work methodology](dev-methodology-work/INDEX.md) — Development of Work Identity and responses to divergence, followed by issues, Work Records and work documents for AI.
+- [Sharing Work context](dev-methodology-work-context-sharing/INDEX.md) — When to keep context locally and when to publish it to GitHub for other AI agents on a project.
+- [Early Work methodology drafts](dev-methodology-work-draft/INDEX.md) — From the proposal for an independent methodology to the detail and prior knowledge needed for a first-time reader to apply it.
+- [YAGNI and Encapsulation Horizon](dev-methodology-yagni-and-encapsulation-horizon/INDEX.md) — Discussion and contemporary records on the scope of the two guidelines.
 
-- [dev-artifactsの原記録の設計](record-model-redesign/INDEX.md) — 記録スレッドと収録範囲を定めた対話、当時の記録モデルと取り込み手順。
-- [dev-artifactsのsubjectsの設計](subject-model-redesign/INDEX.md) — 原記録を主題別の本文に整理する役割・構成・執筆規則を定め、保存した経過。
+## Repository knowledge management
 
-旧形式で保管された記録は [legacy-format/](legacy-format/) にある。
+- [Designing DevArtifacts records](record-model-redesign/INDEX.md) — Discussion establishing threads and capture scope, with the record model and intake procedure from that time.
+- [Designing DevArtifacts subjects](subject-model-redesign/INDEX.md) — How the role, structure and writing rules for organizing records into subject texts were established and saved.

@@ -1,5 +1,5 @@
-# レビュー対象の草案
+# Reviewed drafts
 
-- [開発方法論](reviewed-drafts/INDEX.md) — 保存版の `INDEX.md`。
-- [文書と記録の方法論〈仮称・草案〉](reviewed-drafts/documentation-records/INDEX.md) — 保存版の `documentation-records/INDEX.md`。
-- [Work方法論（草案）](reviewed-drafts/work/INDEX.md) — 保存版の `work/INDEX.md`。
+- [Development methodology](reviewed-drafts/INDEX.md) — Preserved version of `INDEX.md`.
+- [Documentation and records methodology (working title and draft)](reviewed-drafts/documentation-records/INDEX.md) — Preserved version of `documentation-records/INDEX.md`.
+- [Work methodology draft](reviewed-drafts/work/INDEX.md) — Preserved version of `work/INDEX.md`.

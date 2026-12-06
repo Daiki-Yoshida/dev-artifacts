@@ -1,5 +1,5 @@
-# 契約の合意が具象とともに成立すること
+# Agreement on a contract and formation of a concrete entity
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — 収録元の記録、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — Source record and user statement.

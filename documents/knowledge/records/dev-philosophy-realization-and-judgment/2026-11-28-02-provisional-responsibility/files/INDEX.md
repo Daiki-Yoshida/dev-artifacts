@@ -1,3 +1,3 @@
-# 収録資料 — 第3哲学 — 判断と実現の暫定責務範囲
+# Captured materials — Third philosophy — Provisional responsibility for judgment and actualization
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

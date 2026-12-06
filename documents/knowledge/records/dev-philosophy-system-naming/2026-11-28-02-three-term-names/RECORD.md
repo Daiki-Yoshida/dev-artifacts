@@ -1,11 +1,13 @@
-# 四体系の境界・三語の命名の採用と草案整備
+# Adopting boundaries and three-word names for the four systems and revising the drafts
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-20
-- 収録元の Git ツリー　`69058e646f2a93d72ef56581cd65d39f75101b02`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-20"
+source_git_tree: "69058e646f2a93d72ef56581cd65d39f75101b02"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-確認できる発言順は U1 → U2 → U3 → U4 → A1 → U5 → A2 → U6。`DIALOGUE.md` は `files/USER_MESSAGES.md` のユーザー6発言と `files/ASSISTANT_MESSAGES.md` のAIの2発言をこの順に並べた。初期の提案や再検討への返答が途中で欠けている。A1は冒頭・各体系の説明・結論の6抜粋、A2は旧記録が取得した回答本文の全体である。I1・I2に対応する整備前のGitHub Issueのタイトル・本文は `files/ISSUE_222_BEFORE.md` と `files/ISSUE_223_BEFORE.md` に収録されている。
+Verified order: U1, U2, U3, U4, A1, U5, A2, U6. `DIALOGUE.md` interleaves six user messages from `files/USER_MESSAGES.md` and two AI messages from `files/ASSISTANT_MESSAGES.md` in that order. Some early proposals and responses to reconsideration are missing. A1 contains six excerpts covering the introduction, the descriptions of each system and the conclusion. A2 contains the full reply obtained by the earlier recorder. `files/ISSUE_222_BEFORE.md` and `files/ISSUE_223_BEFORE.md` contain the pre-update titles and bodies of the GitHub issues corresponding to I1 and I2.

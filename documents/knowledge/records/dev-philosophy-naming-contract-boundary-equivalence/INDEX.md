@@ -1,5 +1,5 @@
-# 命名・契約・境界の同一性
+# Equivalence of naming, contract and boundary
 
-命名、契約、境界を同じものとして捉える理由を検討した対話。
+Reasons for treating naming, contract and boundary as the same thing.
 
-- [命名・契約・境界の同一性](2026-11-28-01-naming-contract-equivalence/INDEX.md) — 三者の同一性をめぐるユーザーとAIの発言。
+- [Equivalence of naming, contract and boundary](2026-11-28-01-naming-contract-equivalence/INDEX.md) — User and AI statements on the equivalence of all three.

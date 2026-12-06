@@ -1,11 +1,13 @@
-# SCB哲学・TRC哲学の略称採用と、③④の仮称扱い
+# Adopting SCB and TRC and keeping provisional names for systems 3 and 4
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-22
-- 収録元の Git ツリー　`a9686019a8789a255d4b398e3c0a0548c57a3051`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-22"
+source_git_tree: "a9686019a8789a255d4b398e3c0a0548c57a3051"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-第一・第二の名称の確定と略称案の依頼（U1）、四体系の略称を提示した回答（A1）、SCB・TRCを確定する指示（U2）の順で `DIALOGUE.md` に収めた。元のユーザー発言は `files/USER_MESSAGES.md`、AIの最終回答は `files/ASSISTANT_MESSAGES.md` にある。先行する現状調査への回答や途中の進捗発言は旧記録の収録範囲に含まれていない。
+`DIALOGUE.md` contains, in order, confirmation of the first two names and request for abbreviations (U1), the proposed abbreviations for all four systems (A1) and the instruction to finalize SCB and TRC (U2). Original user messages are in `files/USER_MESSAGES.md` and the final AI reply is in `files/ASSISTANT_MESSAGES.md`. The preceding reply about the state of the work and intervening progress messages fall outside the earlier record.

@@ -1,11 +1,13 @@
-# 哲学の普遍階層と方法論への具体化に関するOwnerの発言
+# Owner statement on the universal scope of philosophy and its concrete expression in methodology
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-13
-- 収録元の Git ツリー　`f519efb58846bb7bf4b576c421cae1c9d7161ac4`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-13"
+source_git_tree: "f519efb58846bb7bf4b576c421cae1c9d7161ac4"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-草案レビューのQ05をめぐり、哲学の普遍性と方法論の具体性を区別したユーザー発言1件を収録した。本文は `files/RECORD.md` の「U1」にある。この発言で示された基準は、後のQ01〜Q08の再評価でQ05の説明に使われた。直前のAI案とこの発言への応答は旧記録の収録範囲外である。
+One user statement on draft review question Q05 distinguishes the universality of philosophy from the specificity of methodology. The text appears in "U1" in `files/RECORD.md`. This criterion informed the later explanation of Q05 during reassessment of Q01–Q08. The preceding AI proposal and subsequent response are outside the earlier record.

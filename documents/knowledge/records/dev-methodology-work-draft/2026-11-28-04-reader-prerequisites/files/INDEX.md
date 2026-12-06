@@ -1,3 +1,3 @@
-# 収録資料 — Work方法論で前提とする一般知識
+# Captured materials — General knowledge assumed by Work
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

@@ -1,8 +1,8 @@
-# 環境と独立の哲学
+# Environment and independence
 
-環境と独立を定義する草案の改稿から、EICの真名・略名の採用までの対話。
+Draft revisions defining environment and independence, through adoption of the full name and abbreviation EIC.
 
-- [第4哲学の環境の定義・独立と草案反映](2026-11-28-01-environment-and-independence-draft/INDEX.md) — 当時の第4哲学で環境と独立を定義し、草案に反映する議論。
-- [環境の契約・境界と独立の相対性、草案の再構築](2026-11-28-02-relative-independence/INDEX.md) — 環境の契約・境界と独立の相対性を踏まえて草案を組み直した対話。
-- [環境の清潔さ・行為の契約・再現環境と草案整備](2026-11-28-03-environment-and-reproducibility/INDEX.md) — 環境の清潔さ、行為の契約、再現環境を草案に結びつけた対話。
-- [第4哲学の真名・略名の採用（EIC）](2026-11-28-04-eic-name-adoption/INDEX.md) — 環境を扱う哲学の真名と略名EICを採用した時点の発言。
+- [Defining environment and independence for the fourth philosophy and updating the draft](2026-11-28-01-environment-and-independence-draft/INDEX.md) — Discussion defining environment and independence for what was then the fourth philosophy and incorporating them into its draft.
+- [Environment contracts and boundaries, relative independence and rebuilding the draft](2026-11-28-02-relative-independence/INDEX.md) — Rebuilding the draft around environmental contracts and boundaries and the relativity of independence.
+- [Environmental cleanliness, action contracts, reproducible environments and draft revision](2026-11-28-03-environment-and-reproducibility/INDEX.md) — Connecting environmental cleanliness, action contracts and reproducible environments to the draft.
+- [Adopting the full name and abbreviation EIC for the fourth philosophy](2026-11-28-04-eic-name-adoption/INDEX.md) — Statements adopting the full name and abbreviation EIC for the philosophy of environment.

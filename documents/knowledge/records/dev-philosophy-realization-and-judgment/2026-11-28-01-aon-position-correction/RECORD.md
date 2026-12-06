@@ -1,13 +1,15 @@
-# 第3哲学におけるAONの位置づけの訂正
+# Correction of AON's role in the third philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-24
-- 収録元の Git ツリー　`535d2a3c10658624a0be6fcb5a830b0a4edfef6e`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-24"
+source_git_tree: "535d2a3c10658624a0be6fcb5a830b0a4edfef6e"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-第3哲学の核をAONと断定したことに対する訂正、それへの応答、修正指示の三発言。ユーザーの二発言は各可視本文全体。A1は旧記録の作成者が分割表示されたAI応答を連結した本文である。
+Three messages correcting the claim that AON was the core of the third philosophy, responding to the correction and requesting a revision. Both user messages contain their full visible text. For A1 the earlier recorder joined parts of the AI reply that had been displayed separately.
 
-収録順は U1 → A1 → U2。`DIALOGUE.md` にこの順で収めた。発言別の転記は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`、当時の注記は `files/RECORD.md` にある。
+Capture order: U1, A1, U2. `DIALOGUE.md` follows this order. Individual transcripts are in `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. Contemporary notes are in `files/RECORD.md`.

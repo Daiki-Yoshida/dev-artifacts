@@ -1,7 +1,10 @@
-# AODにおけるLabelの定義
+# Definition of Label in AOD
 
-取り込み日　2026-12-05（日本時間）
+```yaml
+intake_date: "2026-12-05"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` から、SERAに従ってLabelの現行定義を考え直すよう求めた発言（04:38:22 JST）から、整理した定義をリポジトリに反映するよう求めた発言（04:59:09 JST）までを収録した。ユーザーの6発言とAIの6発言（進捗報告1件を含む）を送信順に収めた。[対話本文](DIALOGUE.md)
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c`, from the request to reconsider Label under SERA at 04:38:22 JST through the request to apply the revised definition at 04:59:09 JST. Six user messages and six AI messages, including one progress update, in sending order. [Dialogue](DIALOGUE.md)
 
-発言番号、発言者表示、日本時間の時刻と本文を囲む区切りは、取り込み時に付した。
+Message numbers, speaker labels, JST timestamps and text delimiters were added at intake.

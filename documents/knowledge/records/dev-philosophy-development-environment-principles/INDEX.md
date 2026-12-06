@@ -1,5 +1,5 @@
-# 開発環境の基本思想
+# Development environment principles
 
-開発環境についての考え方を記した日本語文書の保存版と出典。
+Preserved Japanese document on development environments and its provenance.
 
-- [開発環境の基本思想の日本語版](2026-11-28-01-environment-principles-source/INDEX.md) — 開発環境の基本思想を記した日本語版の実物と、その取得元。
+- [Development environment principles in Japanese](2026-11-28-01-environment-principles-source/INDEX.md) — Japanese source document on development environment principles and its provenance.

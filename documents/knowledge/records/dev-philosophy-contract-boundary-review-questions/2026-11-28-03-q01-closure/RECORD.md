@@ -1,11 +1,13 @@
-# Q01の終了とQ02の指針整理についてのOwner判断
+# Owner decision to close Q01 and set out guidance for Q02
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`e439369e35f6e62ee62b8f77f80f183dd7cecd57`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "e439369e35f6e62ee62b8f77f80f183dd7cecd57"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-Q01の成立条件を問うU1から、Q01を閉じてQ02の指針を記すよう求めたU5まで、選定したユーザー発言5件が `files/RECORD.md` に出現順で残る。間のAIの回答、ツール出力、途中の別タスクは旧記録に収められていない。
+`files/RECORD.md` preserves five selected user messages in order, from U1 asking about conditions for Q01 through U5 requesting closure of Q01 and guidance on Q02. The earlier record omits intervening AI replies, tool output and a separate task.

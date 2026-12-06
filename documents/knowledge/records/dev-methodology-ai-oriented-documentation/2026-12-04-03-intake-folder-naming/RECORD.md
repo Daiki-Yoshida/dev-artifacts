@@ -1,7 +1,10 @@
-# RECORDSの階層例と取り込みフォルダの命名
+# RECORDS hierarchy and intake folder names
 
-取り込み日　2026-12-04（日本時間）
+```yaml
+intake_date: "2026-12-04"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` のメッセージ記録から、ユーザーがRECORDSのTreeと内容例を求めた発言（19:32:52 JST）から、その例を踏まえた命名規則をリポジトリに記録するよう求めた発言（19:37:29 JST）までを収録した。ユーザー3発言とAIの回答2発言の本文・順序・発言者を元の記録と照合した。Treeと索引の例は回答本文に含まれる。[対話本文](DIALOGUE.md)
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c`, from the user's request for a RECORDS directory tree and examples at 19:32:52 JST to the request to save the resulting naming rule at 19:37:29 JST. Text, order and speakers of the three user messages and two AI replies were checked against the source. The tree and index examples are in the reply. [Dialogue](DIALOGUE.md)
 
-取り込み時に番号、発言者表示、秒単位の日本時間、本文の区切りを付した。
+Numbers, speaker labels, JST timestamps to the second and delimiters were added at intake.

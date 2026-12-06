@@ -1,4 +1,4 @@
-# AODにおけるLabelの定義
+# Definition of Label in AOD
 
-- [定義をめぐる対話](DIALOGUE.md) — 対象を開くかの判断、未知の対象に初めて出会う場面、全候補の内容を取り込む負担をめぐるやり取りから、定義の整理と反映依頼まで。
-- [出典と収録範囲](RECORD.md) — 元のセッション、開始・終了の発言、収録件数と転記時の表記。
+- [Dialogue on the definition](DIALOGUE.md) — Discussion of deciding what to open, encountering an unknown item, and the cost of loading every candidate, through the definition and request to apply it.
+- [Provenance and scope](RECORD.md) — Source session, first and last messages, count and transcription conventions.

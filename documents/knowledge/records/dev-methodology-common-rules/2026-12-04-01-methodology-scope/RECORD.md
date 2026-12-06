@@ -1,9 +1,12 @@
-# 開発方法論の責務と入口
+# Responsibilities and entry points of development methodologies
 
-取り込み日　2026-12-04（日本時間）
+```yaml
+intake_date: "2026-12-04"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` のメッセージ記録から、ユーザーがDevArtifactsにおける開発方法論の位置づけを示した発言（18:48:27 JST）から、その位置づけの記録とリポジトリへの反映を依頼した発言（18:51:15 JST）までを収録した。対象は2026-12-04のユーザー2発言とAIの回答1発言である。この区間には添付資料と進捗報告はない。[対話本文](DIALOGUE.md)
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c`, from the user's account of the role of methodologies in DevArtifacts at 18:48:27 JST through the request to record and apply it at 18:51:15 JST. Two user messages and one AI reply on 2026-12-04. This interval had no attachments or progress updates. [Dialogue](DIALOGUE.md)
 
-発言者・順序・本文を元の記録と照合した。番号、見出し、日本時間の表示、参照用の目印、本文の区切りは取り込み時に付した。
+Speakers, order and text were checked against the source. Numbers, headings, JST timestamps, anchors and text delimiters were added at intake.

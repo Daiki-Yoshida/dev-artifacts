@@ -1,8 +1,8 @@
-# 記録と真実の哲学
+# Recording and truth
 
-原本と解釈、変化する主体、記録による再開、哲学と説明用の方法論との境界を検討した経過。
+Sources and interpretation, changes in the subject, resuming from a record, and the boundary between philosophy and methodology for explanation.
 
-- [記録の実体化・原本と解釈・時間に伴う主体の変化](2026-11-28-01-original-and-interpretation/INDEX.md) — 記録の実体化と、時間による主体の変化を結びつけたユーザー発言。
-- [契約境界哲学に依存する真実・記録草案の深化と編集依頼](2026-11-28-02-truth-and-record-review/INDEX.md) — 真実と記録の草案を契約境界哲学に照らして見直した対話。
-- [主体の活動・逐次記録・再現と再開を草案へ接続する対話](2026-11-28-03-record-and-resumption/INDEX.md) — 主体の活動、逐次記録、再現と再開を草案に結びつけた対話。
-- [説明用の方法論を哲学草案へ掲載したことへの訂正](2026-11-28-04-methodology-scope-correction/INDEX.md) — 説明用のWork・Record・GitHubを哲学草案に載せたことへの訂正。
+- [Records as concrete expressions, sources and interpretation, and subjects changing over time](2026-11-28-01-original-and-interpretation/INDEX.md) — User message linking records as concrete expressions to changes in the subject over time.
+- [Developing and editing the truth and recording draft on the basis of contract and boundary philosophy](2026-11-28-02-truth-and-record-review/INDEX.md) — Reconsidering the truth and recording draft in light of contract and boundary philosophy.
+- [Connecting a subject's activity, incremental records, reproduction and resumption to the draft](2026-11-28-03-record-and-resumption/INDEX.md) — Connecting the subject's activity, incremental records, reproduction and resumption to the draft.
+- [Correction on including illustrative methodology in the philosophy draft](2026-11-28-04-methodology-scope-correction/INDEX.md) — Correction on including Work, Record and GitHub as illustrative examples in the philosophy draft.

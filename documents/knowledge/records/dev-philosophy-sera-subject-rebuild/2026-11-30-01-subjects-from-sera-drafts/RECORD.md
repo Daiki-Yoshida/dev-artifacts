@@ -1,15 +1,18 @@
-# SERA草案と開発哲学のsubjectsの再構成
+# Rebuilding the development philosophy subjects from SERA drafts
 
-取り込み日　2026-11-30（日本時間）
+```yaml
+intake_date: "2026-11-30"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-ブランチ `refactor/rebuild-dev-artifacts` の作業に用いたCodexセッション（`01a22657-3723-79a1-8ef7-663005c3b42c`）のメッセージ記録から取り込んだ。開発哲学のsubjectsへの着手を求めたユーザー発言から、草案と照合した補足のコミットを報告したAI回答まで。
+Messages from Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` used for work on branch `refactor/rebuild-dev-artifacts`. From the user's request to start on the philosophy subjects through the AI's report of committing additions checked against the drafts.
 
-2026-11-29 19:44:48 JST から 2026-11-29 21:13:48 JST までの全30発言（ユーザー8、AIの回答8、AIの進捗報告14）を、送信順に収録した。[対話本文](DIALOGUE.md)
+All 30 messages from 2026-11-29 19:44:48 JST through 2026-11-29 21:13:48 JST in sending order: eight user messages, eight AI replies and fourteen AI progress updates. [Dialogue](DIALOGUE.md)
 
-発言の本文・改行・リンクは原文のまま。番号・発言者表示・日本時間の時刻・本文の区切りは取り込み時に付した。ツールの呼び出し・実行ログとアプリの通知は収録対象外。
+Message text, line breaks and links retain their original form. Numbers, speaker labels, JST timestamps and delimiters were added at intake. Tool calls, execution logs and app notifications fall outside the capture.
 
-## 収録資料
+## Captured materials
 
-最後の回答で報告されたコミット `5ded7a6b7db67465e926e6af385726bd3b902182` の開発哲学のsubjects一式を、Gitの内容と元の階層のまま収録した。[収録版の索引](files/documents/knowledge/subjects/dev-philosophy/INDEX.md)
+The complete philosophy subjects from commit `5ded7a6b7db67465e926e6af385726bd3b902182`, reported in the last reply, are preserved with their Git contents and directory layout. [Index of the captured version](files/documents/knowledge/subjects/dev-philosophy/INDEX.md)

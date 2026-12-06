@@ -1,13 +1,15 @@
-# 第4哲学の真名・略名の採用（EIC）
+# Adopting the full name and abbreviation EIC for the fourth philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-24
-- 収録元の Git ツリー　`bba9f8e5a27ee0595af4c6fdde3358f4d471bb8c`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-24"
+source_git_tree: "bba9f8e5a27ee0595af4c6fdde3358f4d471bb8c"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-「名称考えたい」から「EICにするか」まで。U1とU2は各可視本文全体。A1は名称候補の表、EIRとEICの比較、結びの選択案を含む抜粋で、途中の図表と説明は収録していない。判断の対象は当時の第4哲学の名称。
+From "名称考えたい" through "EICにするか". U1 and U2 contain their full visible text. A1 excerpts the candidate-name table, comparison of EIR and EIC, and final choices. Intervening figures, tables and explanations are unavailable. The decision covers the name of what was then the fourth philosophy.
 
-収録順は U1 → A1 → U2。`DIALOGUE.md` にこの順で収めた。発言別の転記は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`、当時の注記は `files/RECORD.md` にある。
+Capture order: U1, A1, U2. `DIALOGUE.md` follows this order. Individual transcripts are in `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. Contemporary notes are in `files/RECORD.md`.

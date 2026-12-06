@@ -1,11 +1,13 @@
-# 旧artifactsの調査と三つの補筆候補の吟味
+# Review of earlier artifacts and three possible additions
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-26
-- 収録元の Git ツリー　`8343d23dde06aeb9e3dda95f04043873a8e0864a`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-26"
+source_git_tree: "8343d23dde06aeb9e3dda95f04043873a8e0864a"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-[発言本文](DIALOGUE.md)には、旧配布物の調査を求めたユーザーの発言（U1）と、三つの候補を吟味して各哲学へ配置するよう依頼した発言（U2）を収めた。間にAIが調査結果を報告している。旧記録で保存されたのは[その際に渡した報告書](files/sera-legacy-artifacts-audit-2026-11-26.md)の全体で、チャットの回答本文は未収録。添付には三つの問いと、調査した42ファイルの照合表がある。旧記録末尾の草案編集の説明は編集経緯として保存した。
+[Message text](DIALOGUE.md) contains the request to inspect earlier distributions (U1) and the request to assess three candidate additions and assign them to the appropriate philosophies (U2). The AI reported its findings between these messages. The earlier record preserves [the report delivered at the time](files/sera-legacy-artifacts-audit-2026-11-26.md) in full. The AI's chat reply is unavailable. The attachment contains three questions and a comparison table covering 42 files. The account of draft edits at the end of the earlier record is preserved as editorial history.

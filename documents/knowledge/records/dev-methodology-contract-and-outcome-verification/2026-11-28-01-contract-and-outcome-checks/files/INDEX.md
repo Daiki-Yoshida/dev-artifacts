@@ -1,3 +1,3 @@
-# 収録資料 — 設計原則の採否と契約適合・要求達成の確認
+# Captured materials — Adoption of design principles and verification of contracts and outcomes
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

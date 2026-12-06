@@ -1,13 +1,15 @@
-# AON原則（All and Only Necessary）— 名称・原則本文の採用記録
+# Adopting the name and text of All and Only Necessary (AON)
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-11
-- 収録元の Git ツリー　`d1dfbf1767e0d490d4e62160004b5e94ecf1f1a0`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-11"
+source_git_tree: "d1dfbf1767e0d490d4e62160004b5e94ecf1f1a0"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-「開発哲学の整理」の画面キャプチャに付された番号082〜089を確認した。当初の議論の範囲は084〜088。当初の命名相談はU1〜U3。直前の発言082〜083は既存候補の再分類、直後の089は取り込み完了の報告である。
+Entries 082–089 in the screen capture of "開発哲学の整理" were checked. The original discussion spans 084–088. The initial naming consultation spans U1–U3. Entries 082–083 immediately before it reclassify existing candidates. Entry 089 reports completion of the intake.
 
-`DIALOGUE.md` は、ユーザーの転記（`USER_MESSAGES.md`）と後日スクロールキャプチャから回収されたAIの発言（`ASSISTANT_MESSAGES.md`）を、キャプチャで確認した発言順に配列した。 今回、同じキャプチャのSHA-256（`0d7aab9d9398a8a8951879aa66de59db139f48ef632718e9ab8182ef989e2ce2`）を照合し、旧資料でAIの返答だけが残った補助文脈のユーザー発言082（元資料の本文行 6137〜6139）を `recovered/CAPTURE_SUPPLEMENT.md` に収録した。 図形・リンク先・操作用表示はキャプチャに含まれず、チャットサービスの原本とのバイト一致は未確認。旧資料の `ASSISTANT_PROPOSALS.md` は議論を整理した二次分析である。 ユーザー発言にはキャプチャと改行・空白・Markdown表記に差があるため、旧転記の書式を保った。AI発言本文はキャプチャの対応範囲とバイト単位で一致した。
+`DIALOGUE.md` arranges the user's transcript (`USER_MESSAGES.md`) and AI statements later recovered from a scrolling capture (`ASSISTANT_MESSAGES.md`) in the order verified against the capture. The same capture was verified by SHA-256 (`0d7aab9d9398a8a8951879aa66de59db139f48ef632718e9ab8182ef989e2ce2`). User message 082, lines 6137–6139 of the source, was saved in `recovered/CAPTURE_SUPPLEMENT.md`. Only the AI response had survived in the earlier supplementary context. The capture omits diagrams, link targets and interface controls. Byte identity with the chat service original remains unverified. The earlier `ASSISTANT_PROPOSALS.md` is a secondary analysis of the discussion. The earlier transcript formatting is retained because the user's messages differ from the capture in line breaks, spaces and Markdown. The AI messages match the corresponding capture text byte for byte.

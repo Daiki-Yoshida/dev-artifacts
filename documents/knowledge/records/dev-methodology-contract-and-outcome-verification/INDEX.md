@@ -1,5 +1,5 @@
-# 契約と要求達成の確認
+# Verifying contracts and outcomes
 
-設計原則を採用する際に、契約への適合と要求の達成をどう確かめるかを扱った記録。
+How to check both contract compliance and fulfillment of requirements when adopting a design principle.
 
-- [設計原則の採否と契約適合・要求達成の確認](2026-11-28-01-contract-and-outcome-checks/INDEX.md) — 設計原則を評価する際の確認事項を示した当時の記録。
+- [Adoption of design principles and verification of contracts and outcomes](2026-11-28-01-contract-and-outcome-checks/INDEX.md) — Contemporary record of the criteria used to evaluate design principles.

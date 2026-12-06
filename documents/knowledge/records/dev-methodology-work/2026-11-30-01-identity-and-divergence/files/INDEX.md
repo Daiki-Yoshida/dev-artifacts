@@ -1,3 +1,3 @@
-# 収録資料 — Work方法論の再構成と乖離への判断後のプロトコル
+# Captured materials — Rebuilding Work and defining protocols after a divergence decision
 
-- [文書の保存版の目録](DOCUMENTS-CATALOG.md) — 元の配置を保って収録した文書を、資料名から選べる。
+- [Catalog of preserved documents](DOCUMENTS-CATALOG.md) — Select a document by name from the snapshot in its original layout.

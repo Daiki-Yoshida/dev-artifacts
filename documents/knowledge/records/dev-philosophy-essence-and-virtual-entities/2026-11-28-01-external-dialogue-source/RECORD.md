@@ -1,11 +1,13 @@
-# 開発哲学の本質論・対象範囲等に関する外部対話記録の取り込み
+# Intake of an external dialogue on essence and the scope of development philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-13
-- 収録元の Git ツリー　`7fcf3884a390bfe6249fdeaf80800854eeaa566d`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-13"
+source_git_tree: "7fcf3884a390bfe6249fdeaf80800854eeaa566d"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-取り込んだのは、別の一時チャットの対話を収めた添付資料1点である。添付の全1,546行は `files/SOURCE.md` に元の構成で収めた。第1〜8部にはユーザー・AIの発言とAIの補足、第9〜10部には編者による索引・発展候補がある。元チャットの日時・個別発言IDは不明で、添付には引用カードの代替表記がある。旧記録が照合したのは添付時のファイルのバイト列までである。
+One attachment containing a dialogue from a separate temporary chat. All 1,546 lines are in `files/SOURCE.md` in their original structure. Parts 1–8 contain user and AI messages and AI additions. Parts 9–10 contain the editor's index and possible extensions. The chat date and individual message IDs are unknown. The attachment uses placeholders for citation cards. The earlier record verified the bytes of the attached file only.

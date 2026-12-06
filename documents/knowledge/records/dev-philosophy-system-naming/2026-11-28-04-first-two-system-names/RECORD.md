@@ -1,11 +1,13 @@
-# 第1・第2哲学の真名・略名と責務範囲の採用
+# Adopting the full names, abbreviations and responsibilities of the first two philosophies
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-24
-- 収録元の Git ツリー　`b2f0106e7aaaefd18e074239b55b89e9a6a3e95c`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-24"
+source_git_tree: "b2f0106e7aaaefd18e074239b55b89e9a6a3e95c"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-責務に合わせて名称を検討するU1、AIによる真名・略名の案A1、第一と第二を提案どおり決定するU2を `DIALOGUE.md` にこの順で収めた。原文は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`。選定した3発言の全文が残る。先行の議論と途中の進捗発言は旧記録の対象外である。
+`DIALOGUE.md` contains, in order, the request for names reflecting responsibilities (U1), the proposed full names and abbreviations (A1), and adoption of the proposals for the first and second philosophies (U2). Original texts: `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. The full text of all three selected messages survives. The preceding discussion and intervening progress messages fall outside the earlier record.

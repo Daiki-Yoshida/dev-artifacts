@@ -1,7 +1,10 @@
-# 定義を見直す直前のLabelの現状確認
+# Status of Label immediately before review
 
-取り込み日　2026-12-05（日本時間）
+```yaml
+intake_date: "2026-12-05"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-05 04:34:25 JST から 2026-12-05 04:35:23 JST までを収録した。ユーザーがLabelの現状を最初に尋ねた発言から、再度の問いを受けてAIが当時の定義と適用例を回答したところまで。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-05 04:34:25 JST through 2026-12-05 04:35:23 JST. From the user's first question about Label through the AI's answer to the repeated question, with the definition and examples.
 
-ユーザー2発言とAI2発言（進捗報告1件を含む）の本文と順序を保存した。収録対象はユーザーとAIが交わした発言である。発言番号・発言者・秒単位の日本時間・本文を囲む区切りは取り込み時に付した。[対話本文](DIALOGUE.md)
+Text and order preserved for two user messages and two AI messages, including one progress update. The capture covers messages exchanged by the user and AI. Message numbers, speaker labels, JST timestamps to the second and delimiters were added at intake. [Dialogue](DIALOGUE.md)

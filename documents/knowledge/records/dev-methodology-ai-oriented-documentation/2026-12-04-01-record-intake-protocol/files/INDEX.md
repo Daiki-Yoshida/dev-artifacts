@@ -1,4 +1,4 @@
-# 手順を反映する直前の資料
+# Materials immediately before the procedure was applied
 
-- [RECORDSの本文](RECORDS.md) — 原記録の保存とthread・論点からの逆引きについて、この手順の採用時点で記述されていた仕様。
-- [AODの作業コンテキスト](CONTEXT.md#記録を始める判断と取り込み手順) — 記録の起点に関する合意と、保存・照合・報告を実施する運用案をまとめた節。
+- [RECORDS text](RECORDS.md) — Specification for preserving sources and finding records by thread or topic when the procedure was adopted.
+- [AOD working context](CONTEXT.md#記録を始める判断と取り込み手順) — Agreement on when to begin recording and the proposed steps for capture, verification and reporting.

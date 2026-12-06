@@ -1,17 +1,19 @@
-# 初見の読者が実践できるWork方法論
+# A Work methodology usable by first-time readers
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-27
-- 収録元の Git ツリー　`c5b51bd77bcb4cf6c6911361967d0efc11c86a08`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-27"
+source_git_tree: "c5b51bd77bcb4cf6c6911361967d0efc11c86a08"
+```
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-[対話本文](files/DIALOGUE.md)に、改稿後のWork草案に対するユーザーの指摘（U1）、Work Issueの実例と未決の点を含むAIの回答（A1）、読者の前提と実践書に求める具体性を示したユーザー発言（U2）を発言順に収めている。専用Issueを全Workに必須とする判断は含まれていない。旧記録では、この3件の可視本文を転記した際、AIの回答で改行に使われていた行末空白を省いている。
+[Dialogue](files/DIALOGUE.md) contains, in order, the user's comments on the revised Work draft (U1), the AI's example Work Issue and unresolved questions (A1), and the user's explanation of reader prerequisites and the specificity needed for practice (U2). This exchange leaves open whether every Work must have a dedicated issue. When transcribing the three visible messages, the earlier record omitted trailing spaces used for line breaks in the AI reply.
 
-## 発言の対象となった版
+## Version under discussion
 
-当時の方法論一式を収めた。やり取りの直接のきっかけは、この版のWork草案を初めて読んだ人が、何を引き受け、どのように運用すればよいかを理解できるかという指摘だった。 出典コミットは `09a1c2f931c44b431f20d4165f1bad12a81c2f1a`。
+The complete methodology set from the time is included. The exchange began with a question about whether a newcomer reading this Work draft could understand what to undertake and how to proceed. Source commit: `09a1c2f931c44b431f20d4165f1bad12a81c2f1a`.
 
-- [索引](reviewed-drafts/INDEX.md)
-- [Workの草案](reviewed-drafts/work/INDEX.md)
-- [文書・記録の草案](reviewed-drafts/documentation-records/INDEX.md)
+- [Index](reviewed-drafts/INDEX.md)
+- [Work draft](reviewed-drafts/work/INDEX.md)
+- [Documentation and records draft](reviewed-drafts/documentation-records/INDEX.md)

@@ -1,11 +1,14 @@
-# 開発方法論の事前調査と共通規則
+# Preliminary methodology research and common rules
 
-取り込み日　2026-11-30（日本時間）
+```yaml
+intake_date: "2026-11-30"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-ブランチ `refactor/rebuild-dev-artifacts` の作業に用いたCodexセッション（`01a22657-3723-79a1-8ef7-663005c3b42c`）のメッセージ記録から取り込んだ。開発哲学の変更のpushと方法論の事前調査を依頼したユーザー発言から、方法論の主目的を具体的な実行手順として捉え直したAI回答まで。
+Messages from Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` used for work on branch `refactor/rebuild-dev-artifacts`. From the user's request to push the philosophy changes and investigate methodology through the AI's revised understanding that a methodology primarily specifies concrete procedures.
 
-2026-11-29 21:16:38 JST から 2026-11-30 16:24:33 JST までの全24発言（ユーザー9、AIの回答9、AIの進捗報告6）を、送信順に収録した。[対話本文](DIALOGUE.md)
+All 24 messages from 2026-11-29 21:16:38 JST through 2026-11-30 16:24:33 JST in sending order: nine user messages, nine AI replies and six AI progress updates. [Dialogue](DIALOGUE.md)
 
-発言の本文・改行・リンクは原文のまま。番号・発言者表示・日本時間の時刻・本文の区切りは取り込み時に付した。ツールの呼び出し・実行ログとアプリの通知は収録対象外。
+Message text, line breaks and links retain their original form. Numbers, speaker labels, JST timestamps and delimiters were added at intake. Tool calls, execution logs and app notifications fall outside the capture.

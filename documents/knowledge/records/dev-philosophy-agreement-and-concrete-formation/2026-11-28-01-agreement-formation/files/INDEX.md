@@ -1,4 +1,4 @@
-# 収録資料 — 契約の合意が具象とともに成立すること
+# Captured materials — Agreement on a contract and formation of a concrete entity
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Ownerの発言。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — The owner's statement.

@@ -1,3 +1,3 @@
-# 収録資料 — 二つの開発哲学の命名統一 — Owner発言
+# Captured materials — Aligning the names of two development philosophies — Owner statement
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

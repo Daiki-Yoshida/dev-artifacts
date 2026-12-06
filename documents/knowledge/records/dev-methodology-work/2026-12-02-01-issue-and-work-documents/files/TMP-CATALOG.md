@@ -1,4 +1,4 @@
-# Workの設計資料と作業コンテキスト
+# Work designs and working context
 
-- [Work方法論の作業コンテキスト](tmp/dev-artifacts-context/work/CONTEXT.md) — 保存版の `dev-artifacts-context/work/CONTEXT.md`。
-- [WorkドキュメントをAIが読み書きするための設計案](tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md) — 保存版の `dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md`。
+- [Working context for the Work methodology](tmp/dev-artifacts-context/work/CONTEXT.md) — Preserved version of `dev-artifacts-context/work/CONTEXT.md`.
+- [Design for AI reading and writing of Work documents](tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md) — Preserved version of `dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md`.

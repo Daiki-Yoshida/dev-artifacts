@@ -1,5 +1,5 @@
-# 契約の定義・成立・履行、境界の双璧と再帰的分割幅 — 哲学対話Source Bundle
+# Contract definition, formation and fulfillment, the two boundary walls and the scope of recursive division — Philosophy dialogue source bundle
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの第1応答、AIの第2応答、収録元の記録、発言の順序、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — First and second AI replies, source record, message order and user messages.

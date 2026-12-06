@@ -1,7 +1,7 @@
-# 命名・意味・境界面
+# Naming, meaning and boundary surfaces
 
-命名が結ぶ意味と契約、境界面理論における契約の選び方と分割・統合をめぐる対話。
+How naming binds meaning and contract, and how to choose, split or merge contracts in boundary surface theory.
 
-- [命名・意味・契約に関するOwner対話](2026-11-28-01-naming-and-meaning/INDEX.md) — 命名が持つ意味と契約についての対話と、当時の提案・補足。
-- [境界面理論：まとまり・主体・抽象・契約・変化の対話](2026-11-28-02-boundary-and-abstraction/INDEX.md) — まとまり、主体、抽象、契約の変化を境界面から捉えた対話。
-- [境界面理論](2026-11-28-03-contract-selection/INDEX.md) — 契約選定と分割圧・統合圧についての対話と補足資料。
+- [Owner dialogue on naming, meaning and contracts](2026-11-28-01-naming-and-meaning/INDEX.md) — Dialogue on the meaning and contract conveyed by naming, with contemporary proposals and supplementary material.
+- [Boundary surface theory: groupings, subjects, abstraction, contracts and change](2026-11-28-02-boundary-and-abstraction/INDEX.md) — Groupings, subjects, abstraction and changing contracts viewed through boundary surfaces.
+- [Boundary surface theory](2026-11-28-03-contract-selection/INDEX.md) — Dialogue and supplementary material on contract selection and pressures to split or merge.

@@ -1,4 +1,4 @@
-# Versioning技法の目的と版情報の置き場所
+# Purpose of Versioning and placement of version information
 
-- [対話の原文](DIALOGUE.md) — セーブ仕様書を直接開く場面から、乖離に気づくための本文先頭の表示、Labelとの併用、二段階記録の案を整理するまでの対話。
-- [出典と収録範囲](RECORD.md) — 収録元のセッション、開始・終了の発言、発言数と転記時の表記。
+- [Original dialogue](DIALOGUE.md) — From opening a save specification directly to proposals for a file header, combination with Label and a two-step update to help detect divergence.
+- [Provenance and scope](RECORD.md) — Source session, first and last messages, message count and transcription conventions.

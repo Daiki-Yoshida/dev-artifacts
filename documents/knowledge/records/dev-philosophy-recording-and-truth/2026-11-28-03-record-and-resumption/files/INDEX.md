@@ -1,4 +1,4 @@
-# 収録資料 — 主体の活動・逐次記録・再現と再開を草案へ接続する対話
+# Captured materials — Connecting a subject's activity, incremental records, reproduction and resumption to the draft
 
-- [AIの草案レビュー](ASSISTANT_REVIEW.md) — 草案を検討した際のAIの回答。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [AI draft review](ASSISTANT_REVIEW.md) — AI response reviewing the draft.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

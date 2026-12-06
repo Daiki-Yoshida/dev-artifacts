@@ -1,4 +1,4 @@
-# 収録資料 — 配布時の説明における NAL の初期定義
+# Captured materials — Initial NAL definition for explanations in distributed materials
 
-- [Issue #190の本文](ISSUE_190_BODY.md) — 配布時の説明におけるNALの初期定義。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Issue #190 body](ISSUE_190_BODY.md) — Initial NAL definition for explanations in distributed materials.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

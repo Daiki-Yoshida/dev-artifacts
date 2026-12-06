@@ -1,5 +1,5 @@
-# 収録資料 — 認識の撮影・情報・仮想と、契約・実体の普遍的関係
+# Captured materials — Snapshots of recognition, information, virtuality and the universal relationship between contract and entity
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistantの応答 — 認識の撮影・仮想・契約と実体の普遍性。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Ownerの発言 — 認識の撮影・仮想・契約と実体の普遍性。
+- [AI replies](ASSISTANT_MESSAGES.md) — Assistant reply — Snapshots of recognition, virtuality and the universality of contracts and entities.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Owner statement — Snapshots of recognition, virtuality and the universality of contracts and entities.

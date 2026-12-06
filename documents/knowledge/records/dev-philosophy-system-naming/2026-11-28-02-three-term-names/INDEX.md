@@ -1,5 +1,5 @@
-# 四体系の境界・三語の命名の採用と草案整備
+# Adopting boundaries and three-word names for the four systems and revising the drafts
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの応答、Issue #222の更新前の本文、Issue #223の更新前の本文、収録元の記録、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — AI replies, pre-update bodies of issues #222 and #223, source record and user messages.

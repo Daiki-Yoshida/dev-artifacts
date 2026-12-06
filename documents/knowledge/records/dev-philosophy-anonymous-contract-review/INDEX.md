@@ -1,5 +1,5 @@
-# 匿名レビューと体系の読み方
+# Anonymous review and reading the philosophy
 
-匿名レビューを再評価し、哲学本文の第0章に前提と読み方を置くまでの対話。
+Reassessment of the anonymous review and the decision to add chapter 0 on premises and how to read the text.
 
-- [匿名レビューの再評価と第0章「本体系の前提と読み方」](2026-11-28-01-anonymous-review-reassessment/INDEX.md) — レビューの再評価と第0章「本体系の前提と読み方」をめぐる応答。
+- [Reassessing the anonymous review and chapter 0, "本体系の前提と読み方"](2026-11-28-01-anonymous-review-reassessment/INDEX.md) — Exchange on reassessing the review and chapter 0, "本体系の前提と読み方".

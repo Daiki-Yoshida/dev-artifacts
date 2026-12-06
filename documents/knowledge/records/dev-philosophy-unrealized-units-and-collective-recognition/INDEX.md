@@ -1,5 +1,5 @@
-# 未実現のまとまりと集合的担い手
+# Unrealized groupings and collective bearers
 
-まだ実現していないまとまりを撮影することと、集合的な担い手の認識をめぐる対話。
+Discussion on capturing a grouping before it exists in practice and recognizing a collective bearer.
 
-- [未実現のまとまりの撮影と、集合的担い手の認識](2026-11-28-01-unrealized-units/INDEX.md) — 未実現のまとまりと担い手の認識についてのユーザー・AIの発言。
+- [Capturing unrealized groupings and recognizing collective bearers](2026-11-28-01-unrealized-units/INDEX.md) — User and AI statements on recognizing unrealized groupings and bearers.

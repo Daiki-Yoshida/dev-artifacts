@@ -1,4 +1,4 @@
-# 収録資料 — 新構成におけるrecordsの定義議論
+# Captured materials — Defining records in the rebuilt repository
 
-- [原記録を追加する手順](RECORD_INTAKE.md) — 取り込み時に保存した RECORD_INTAKE.md の版。
-- [records の定義と管理規則](RECORD_MODEL.md) — 取り込み時に保存した RECORD_MODEL.md の版。
+- [Record intake procedure](RECORD_INTAKE.md) — Version of RECORD_INTAKE.md preserved at intake.
+- [Record definition and management rules](RECORD_MODEL.md) — Version of RECORD_MODEL.md preserved at intake.

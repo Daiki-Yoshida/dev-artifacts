@@ -1,5 +1,5 @@
-# SERA開発哲学の四本文の仮決定
+# Provisional adoption of the four SERA texts
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [仮決定の四本文](adoption-drafts/INDEX.md) — SCB・EIC・RTC・AJFについて仮決定の対象になった四本文。
-- [収録資料](files/INDEX.md) — 収録元の対話、収録元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Four provisionally adopted texts](adoption-drafts/INDEX.md) — The SCB, EIC, RTC and AJF texts covered by the provisional decision.
+- [Captured materials](files/INDEX.md) — Source dialogue and source record.

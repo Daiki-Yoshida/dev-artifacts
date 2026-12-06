@@ -1,5 +1,5 @@
-# Work方法論の再構成と乖離への判断後のプロトコル
+# Rebuilding Work and defining protocols after a divergence decision
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — 文書の保存版の目録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — Catalog of preserved documents.

@@ -1,11 +1,13 @@
-# 記録の実体化・原本と解釈・時間に伴う主体の変化 — Owner発言
+# Records as concrete expressions, sources and interpretation, and subjects changing over time — Owner statement
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-19
-- 収録元の Git ツリー　`0cf08074793803e4f88b8e2b7f2b93bf32b1c9ba`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-19"
+source_git_tree: "0cf08074793803e4f88b8e2b7f2b93bf32b1c9ba"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-原文は `files/RECORD.md` の「U1」にある。ユーザーが記録を仮想から実体への表現として捉え、主体の時間変化と記憶の劣化から記録の必要性を述べた、一つの発言の全文である。その後の「位置付け」は旧記録の編集時の解説。ユーザーに対するAIの返答は収録されていない。
+The original text appears in "U1" in `files/RECORD.md`. One full user message describes recording as expressing the virtual in concrete form and explains the need for records as subjects change and memory deteriorates. The ensuing "位置付け" is editorial commentary from the earlier record. The AI's reply is unavailable.

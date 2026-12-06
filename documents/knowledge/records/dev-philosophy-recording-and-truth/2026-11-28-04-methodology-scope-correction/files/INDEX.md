@@ -1,3 +1,3 @@
-# 収録資料 — 説明用の方法論を哲学草案へ掲載したことへの訂正
+# Captured materials — Correction on including illustrative methodology in the philosophy draft
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

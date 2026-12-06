@@ -1,6 +1,6 @@
-# 認識と仮想
+# Recognition and virtuality
 
-認識・情報化・実体験から、認識の撮影、仮想、契約と実体の関係へ進んだ対話。
+Discussion from recognition, information and direct experience through snapshots of recognition to the relationship between virtuality, contracts and actual entities.
 
-- [認識・情報化・実体験と仮想の根源](2026-11-28-01-recognition-and-experience/INDEX.md) — 認識・情報化・実体験と仮想の根源をめぐる対話。
-- [認識の撮影・情報・仮想と、契約・実体の普遍的関係](2026-11-28-02-recognition-and-contract/INDEX.md) — 認識の撮影、情報、仮想と、契約・実体の関係を扱った対話。
+- [Recognition, information, direct experience and the origins of virtuality](2026-11-28-01-recognition-and-experience/INDEX.md) — Dialogue on recognition, information, direct experience and the origins of virtuality.
+- [Snapshots of recognition, information, virtuality and the universal relationship between contract and entity](2026-11-28-02-recognition-and-contract/INDEX.md) — Dialogue on capturing recognition, information, virtuality and the relationship between contracts and entities.

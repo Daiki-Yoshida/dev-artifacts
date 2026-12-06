@@ -1,9 +1,12 @@
-# Versioningの最終編集時刻とGlossary・Translationの制定の記録
+# Record of last-edit timestamps, Glossary and Translation
 
-取り込み日　2026-12-06（日本時間）
+```yaml
+intake_date: "2026-12-06"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-05 20:27:16 JST から 2026-12-06 07:23:17 JST まで。前回の末尾にある「具体例と共に適切にリポジトリにまとめていこうか」の直後のAIの発言から、ユーザーがコミットと会話の記録を依頼した発言までを収めた。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-05 20:27:16 JST through 2026-12-06 07:23:17 JST. From the AI message immediately after "具体例と共に適切にリポジトリにまとめていこうか" at the end of the previous capture through the user's request to commit and record the conversation.
 
-ユーザー38発言、AI58発言（進捗報告23件を含む）の原文を送信順に収録した。途中で送信された短い発言と言い直しもそのまま含めた。発言番号・発言者表示・日本時間・本文の区切りは取り込み時に付した。[対話本文](DIALOGUE.md)
+Thirty-eight user messages and 58 AI messages, including 23 progress updates, in sending order. Short messages sent mid-thought and subsequent restatements are preserved. Message numbers, speaker labels, JST timestamps and delimiters were added at intake. [Dialogue](DIALOGUE.md)
 
-この対話を受けてまとめたAODの仕様と作業コンテキストは、コミット `d199007` に収録されている。
+Commit `d199007` contains the resulting AOD specification and working context.

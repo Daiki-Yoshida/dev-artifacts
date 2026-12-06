@@ -1,4 +1,4 @@
-# 収録資料 — 開発哲学の本質論・対象範囲等に関する外部対話記録の取り込み
+# Captured materials — Intake of an external dialogue on essence and the scope of development philosophy
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [外部対話の添付原文](SOURCE.md) — 本質論・仮想的存在などを扱った外部チャットの収録資料。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [Original external dialogue attachment](SOURCE.md) — Captured external chat covering essence and virtual entities.

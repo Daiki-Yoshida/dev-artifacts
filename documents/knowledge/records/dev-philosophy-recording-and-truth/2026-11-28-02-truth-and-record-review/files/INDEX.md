@@ -1,4 +1,4 @@
-# 収録資料 — 契約境界哲学に依存する真実・記録草案の深化と編集依頼
+# Captured materials — Developing and editing the truth and recording draft on the basis of contract and boundary philosophy
 
-- [AIの草案レビュー](ASSISTANT_REVIEW.md) — 草案を検討した際のAIの回答。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [AI draft review](ASSISTANT_REVIEW.md) — AI response reviewing the draft.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

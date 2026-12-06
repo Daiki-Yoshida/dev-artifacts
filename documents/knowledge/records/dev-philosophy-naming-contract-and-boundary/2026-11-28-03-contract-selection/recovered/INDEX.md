@@ -1,3 +1,3 @@
-# 補足の取得資料 — 境界面理論 — 契約選定・分割圧・統合圧の対話記録
+# Supplementary source material — Boundary surface theory — Dialogue on contract selection and pressures to split or merge
 
-- [別の取得版](CAPTURE_VARIANT_057.md) — 同じ発言の表記を比較するために保存された版。
+- [Alternate capture](CAPTURE_VARIANT_057.md) — Version preserved to compare the wording of the same message.

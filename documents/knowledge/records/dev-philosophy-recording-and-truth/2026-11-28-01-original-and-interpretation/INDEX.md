@@ -1,4 +1,4 @@
-# 記録の実体化・原本と解釈・時間に伴う主体の変化 — Owner発言
+# Records as concrete expressions, sources and interpretation, and subjects changing over time — Owner statement
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — この回で参照する発言や判断を収めた、取り込み元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source record containing the statements or decisions referenced in this intake.

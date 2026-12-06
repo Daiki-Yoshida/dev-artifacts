@@ -1,22 +1,24 @@
-# SERA開発哲学の四本文の仮決定
+# Provisional adoption of the four SERA texts
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-26
-- 収録元の Git ツリー　`02d87b4780dd8dbf2d38f70202c980e9df594f3e`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-26"
+source_git_tree: "02d87b4780dd8dbf2d38f70202c980e9df594f3e"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-[対話本文](files/DIALOGUE.md)には、ユーザーがF06を方法論で検討する意向を示して四哲学の成熟度を尋ねる発言（U1）、AIによる四体系の評価（A1）、ユーザーが当時の四本文を仮決定としブランチ内の整理を求める発言（U2）をこの順で収録した。各発言は当時表示された本文の転記で、個々の発言時刻と会話エクスポートとの一致は未確認。
+[Dialogue](files/DIALOGUE.md) contains, in order, the user's intention to address F06 in methodology and question about the maturity of the four philosophies (U1), the AI's assessment of all four (A1), and the user's provisional adoption of the texts and request to organize them on the branch (U2). Each message transcribes the text visible at the time. Individual message times and agreement with a conversation export remain unverified.
 
-### 仮決定の対象になった四本文
+### Four texts covered by the provisional adoption
 
-11月26日のU2が対象とした `d0ecefb1d641eff7283a00ec5cc995118ad8212a` の `documents/repository/operations/stage2/` から、四哲学の草案を収録した。各ファイルのバイト列を、当該コミットのGitオブジェクトおよび保存された仮決定時の資料と照合した。
+The four drafts come from `documents/repository/operations/stage2/` at `d0ecefb1d641eff7283a00ec5cc995118ad8212a`, the version addressed by U2 on November 26. Each file was verified byte for byte against its Git object in that commit and the preserved materials from provisional adoption.
 
-| 四哲学 | 仮決定時の本文 |
-|---|---|
-| SCB・主体と契約と境界 | [A3_PHILOSOPHY_DRAFT.md](adoption-drafts/A3_PHILOSOPHY_DRAFT.md) |
-| EIC・環境と独立と制御 | [A3_STATE_CONTROL_DRAFT.md](adoption-drafts/A3_STATE_CONTROL_DRAFT.md) |
-| RTC・記録と真実と伝達 | [A3_TRUTH_SOURCE_DRAFT.md](adoption-drafts/A3_TRUTH_SOURCE_DRAFT.md) |
-| AJF・実現と判断と充足 | [A3_PURPOSE_NECESSITY_DRAFT.md](adoption-drafts/A3_PURPOSE_NECESSITY_DRAFT.md) |
+| Philosophy | Text at provisional adoption |
+| --- | --- |
+| SCB: Subject, Contract and Boundary | [A3_PHILOSOPHY_DRAFT.md](adoption-drafts/A3_PHILOSOPHY_DRAFT.md) |
+| EIC: Environment, Independence and Control | [A3_STATE_CONTROL_DRAFT.md](adoption-drafts/A3_STATE_CONTROL_DRAFT.md) |
+| RTC: Record, Truth and Communication | [A3_TRUTH_SOURCE_DRAFT.md](adoption-drafts/A3_TRUTH_SOURCE_DRAFT.md) |
+| AJF: Actualization, Judgment and Fulfillment | [A3_PURPOSE_NECESSITY_DRAFT.md](adoption-drafts/A3_PURPOSE_NECESSITY_DRAFT.md) |

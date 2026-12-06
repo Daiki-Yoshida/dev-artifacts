@@ -1,11 +1,13 @@
-# 説明用の方法論を哲学草案へ掲載したことへの訂正
+# Correction on including illustrative methodology in the philosophy draft
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-20
-- 収録元の Git ツリー　`59e88091bea551ca65609dbe5f273624f11e83ff`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-20"
+source_git_tree: "59e88091bea551ca65609dbe5f273624f11e83ff"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-原文は `files/RECORD.md` の「U1」にある。草案整備の完了報告を受け、説明のために挙げたWork・Record・GitHubは方法論の範囲だとユーザーが訂正した、一つの発言の全文である。直前のAIの完了報告と訂正後の応答は収録されていない。
+The original text appears in "U1" in `files/RECORD.md`. One full user message following the draft completion report clarifies that Work, Record and GitHub were illustrative examples belonging to methodology. The AI completion report and reply to the correction are unavailable.

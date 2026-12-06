@@ -1,4 +1,4 @@
-# 配布時の説明における NAL の初期定義
+# Initial NAL definition for explanations in distributed materials
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — Issue #190の本文、収録元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Issue #190 body and source record.

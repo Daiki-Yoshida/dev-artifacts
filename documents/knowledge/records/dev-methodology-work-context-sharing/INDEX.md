@@ -1,5 +1,5 @@
-# Workの文脈の共有
+# Sharing Work context
 
-プロジェクトのAI間で文脈を共有するため、手元に記録し、いつGitHubに反映するかを述べた発言。
+When to keep context locally and when to publish it to GitHub for other AI agents on a project.
 
-- [Workの文脈を手元に残し、共有先に反映するタイミング](2026-11-28-01-context-sharing-timing/INDEX.md) — 手元の文脈をGitで管理し、必要な時点で共有することに関するユーザーの2発言と取得上の制約。
+- [When to retain Work context locally and share it](2026-11-28-01-context-sharing-timing/INDEX.md) — Two user messages on managing local context in Git and sharing it when needed, with capture limitations.

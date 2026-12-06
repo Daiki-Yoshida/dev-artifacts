@@ -1,13 +1,15 @@
-# 再定義を促す乖離・再定義の階層・境界の堅牢性 — 継続哲学対話
+# Divergence that prompts redefinition, levels of redefinition and boundary robustness — Continuing philosophy dialogue
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-13
-- 収録元の Git ツリー　`6dfa0427940b4ace80bdc7db54008302ec23bc7d`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-13"
+source_git_tree: "6dfa0427940b4ace80bdc7db54008302ec23bc7d"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-再定義が起きる条件と階層探索、仮想と実態の乖離、境界の堅牢性の検討から、先行記録への追記の相談まで。
+From the conditions and search across levels for redefinition, divergence between virtuality and actuality and boundary robustness to discussing an addition to the preceding record.
 
-ユーザー3件・AI2件の可視発言を、当時の `TURN_SEQUENCE.md` の順に `DIALOGUE.md` に収めた。当時会話上で確認できたテキストを保存した資料であり、チャットサービスからの公式エクスポートとのバイト一致は未確認。
+`DIALOGUE.md` contains three visible user messages and two visible AI messages in the order given by the contemporary `TURN_SEQUENCE.md`. The source preserves text visible at the time. Byte identity with an official chat service export remains unverified.

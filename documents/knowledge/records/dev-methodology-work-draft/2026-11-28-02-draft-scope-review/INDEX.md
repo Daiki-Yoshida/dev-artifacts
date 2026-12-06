@@ -1,5 +1,5 @@
-# Workと文書・記録の草案の適用範囲と具体性
+# Scope and specificity of the Work and documentation drafts
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — この回で参照する発言や判断を収めた、取り込み元の記録。
-- [レビュー対象の草案の目録](REVIEWED-DRAFTS-CATALOG.md) — 指摘を受けた当時の草案を、元の版のまま参照できる。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source record containing the statements or decisions referenced in this intake.
+- [Catalog of reviewed drafts](REVIEWED-DRAFTS-CATALOG.md) — Versions of the drafts discussed in the review.

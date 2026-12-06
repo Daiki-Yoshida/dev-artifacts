@@ -1,11 +1,13 @@
-# 契約境界哲学に依存する真実・記録草案の深化と編集依頼
+# Developing and editing the truth and recording draft on the basis of contract and boundary philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-19
-- 収録元の Git ツリー　`c162e73d6f063dab198551c56774f8fe5813bbda`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-19"
+source_git_tree: "c162e73d6f063dab198551c56774f8fe5813bbda"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-選定された4発言を `DIALOGUE.md` に U1 → A1 → U2 → A2 の順で収めた。U1・U2・A2の原文は `files/RECORD.md`、六つの深化案を提示したA1の全文は `files/ASSISTANT_REVIEW.md` にある。最後のA2は、過去のAI発言の追補を見落としていたという、編集作業中の訂正である。旧記録に収められなかった途中の進捗発言は取得できていない。
+Four selected messages in `DIALOGUE.md`, in order: U1, A1, U2, A2. `files/RECORD.md` contains the original U1, U2 and A2. `files/ASSISTANT_REVIEW.md` contains the full A1 proposing six ways to develop the draft. A2 corrects an oversight during editing concerning an earlier supplement to the AI messages. Intervening progress messages omitted from the earlier record remain unavailable.

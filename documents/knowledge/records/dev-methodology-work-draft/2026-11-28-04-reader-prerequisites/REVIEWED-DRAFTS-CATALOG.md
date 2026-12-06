@@ -1,3 +1,3 @@
-# レビュー対象の草案
+# Reviewed drafts
 
-- [Work方法論（草案）](reviewed-drafts/work/INDEX.md) — 保存版の `work/INDEX.md`。
+- [Work methodology draft](reviewed-drafts/work/INDEX.md) — Preserved version of `work/INDEX.md`.

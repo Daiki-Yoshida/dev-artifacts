@@ -1,6 +1,6 @@
-# 収録資料 — 定義・相互作用・共有実態と契約・欲求への遡行と脱皮 — 哲学対話のSource Bundle
+# Captured materials — Definition, interaction, shared actuality and contracts, tracing back to desires and renewing a contract — Philosophy dialogue source bundle
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant返信全文（A1–A9）。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [発言の順序](TURN_SEQUENCE.md) — 対話ターン索引（Owner U1–U10 / Assistant A1–A9）。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言全文（U1–U10）。
+- [AI replies](ASSISTANT_MESSAGES.md) — Full assistant replies A1–A9.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [Message order](TURN_SEQUENCE.md) — Turn index for owner U1–U10 and assistant A1–A9.
+- [User statements](USER_MESSAGES.md) — Full owner messages U1–U10.

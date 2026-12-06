@@ -1,4 +1,4 @@
-# 一般化の提案
+# Proposal to generalize NAL
 
-- [チャットでの提案](CHAT_PROPOSAL.md) — NALの適用範囲を一般化したAIの提案本文。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Proposal in chat](CHAT_PROPOSAL.md) — Original AI proposal to generalize the scope of NAL.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

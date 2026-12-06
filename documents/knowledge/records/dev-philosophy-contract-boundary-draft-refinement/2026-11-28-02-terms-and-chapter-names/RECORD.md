@@ -1,11 +1,13 @@
-# 契約境界哲学体系の用語・章名の採用と、原則名の再検討
+# Adoption of terms and chapter titles and reconsideration of principle names
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`9b173f13133dff2bdc1f367286c4a6d71d8bc6a7`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "9b173f13133dff2bdc1f367286c4a6d71d8bc6a7"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-用語と章名に関して「上記」の案を一部採用し、原則名の再検討を求めたユーザー発言1件を、`files/RECORD.md` の「U1」に収録している。「上記」が指す直前のAI案は本文が未収録である。旧記録の「参照関係・承認範囲」には当時の整理が付されている。
+"U1" in `files/RECORD.md` preserves one user message partially adopting the "上記" proposal for terms and chapter titles and requesting reconsideration of principle names. The preceding AI proposal referenced by "上記" is unavailable. The earlier record's "参照関係・承認範囲" includes the account made at the time.

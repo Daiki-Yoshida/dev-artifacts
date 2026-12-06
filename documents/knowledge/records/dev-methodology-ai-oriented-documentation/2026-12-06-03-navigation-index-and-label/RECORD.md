@@ -1,9 +1,12 @@
-# NAVIGATION技法とLabel技法の関係、階層索引の書式の記録
+# Record of NAVIGATION, Label and the format of hierarchical indexes
 
-取り込み日　2026-12-06（日本時間）
+```yaml
+intake_date: "2026-12-06"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-06 07:42:26 JST から 2026-12-06 07:59:56 JST まで。前回の収録末尾に続くNotation技法の保存報告から、「NAVIGATION.md って何？」をきっかけに索引とLabelの責務を定め、親子二つの索引例をリポジトリに反映した後、ユーザーがコミットと記録を依頼した発言までを収めた。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-06 07:42:26 JST through 2026-12-06 07:59:56 JST. From the Notation save report after the previous capture through the question "NAVIGATION.md って何？", agreement on index and label responsibilities, application of the parent and child examples, and the user's request to commit and record.
 
-ユーザー8発言、AI12発言（進捗報告4件を含む）の全文を送信順に収録した。発言番号・発言者表示・日本時間・本文の区切りは取り込み時に付した。[対話本文](DIALOGUE.md)
+Full text of eight user messages and twelve AI messages, including four progress updates, in sending order. Message numbers, speaker labels, JST timestamps and delimiters were added at intake. [Dialogue](DIALOGUE.md)
 
-この議論で定めたNAVIGATION技法の本文、Label技法との関係、索引の記入例はコミット `7e931f0` に収録されている。
+Commit `7e931f0` contains the resulting NAVIGATION text, its relationship to Label and the index examples.

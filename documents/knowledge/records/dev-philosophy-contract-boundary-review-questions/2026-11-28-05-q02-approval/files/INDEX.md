@@ -1,4 +1,4 @@
-# 収録資料 — Q02の検討結果のOwner承認と草案への接続指示
+# Captured materials — Owner approval of the Q02 findings and request to integrate them with the draft
 
-- [AIの提案](ASSISTANT_PROPOSAL_A1.md) — A1として収録された提案の本文。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [AI proposal](ASSISTANT_PROPOSAL_A1.md) — Proposal captured as A1.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

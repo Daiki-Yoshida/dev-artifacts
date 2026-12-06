@@ -1,4 +1,4 @@
-# 第3哲学 — 判断と実現の暫定責務範囲
+# Third philosophy — Provisional responsibility for judgment and actualization
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — この回で参照する発言や判断を収めた、取り込み元の記録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source record containing the statements or decisions referenced in this intake.

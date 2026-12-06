@@ -1,11 +1,13 @@
-# 主体の活動・逐次記録・再現と再開を草案へ接続する対話
+# Connecting a subject's activity, incremental records, reproduction and resumption to the draft
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-20
-- 収録元の Git ツリー　`963cb75cd7b3bbf50bac71d6f0a59f02a5bd18d9`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-20"
+source_git_tree: "963cb75cd7b3bbf50bac71d6f0a59f02a5bd18d9"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-ユーザーの問いと更新指示は `files/RECORD.md` の U1・U2、その間のAIの最終回答は `files/ASSISTANT_REVIEW.md` にある。`DIALOGUE.md` ではこの3発言を U1 → A1 → U2 と並べた。進捗発言は旧記録の収録対象外であり、会話全体を取得できたことは確認されていない。
+The user's question and update instruction are U1 and U2 in `files/RECORD.md`. The intervening final AI reply is in `files/ASSISTANT_REVIEW.md`. `DIALOGUE.md` orders the three messages U1, A1, U2. Progress messages were outside the earlier capture. Completeness of the overall conversation remains unverified.

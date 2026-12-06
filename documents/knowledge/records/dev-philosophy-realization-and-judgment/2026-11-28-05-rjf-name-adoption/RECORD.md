@@ -1,13 +1,15 @@
-# 第3哲学の真名・略名の採用（RJF）
+# Adopting the full name and abbreviation RJF for the third philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-25
-- 収録元の Git ツリー　`f89a7afc508fb997cc5160b66e6762a4debf807e`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-25"
+source_git_tree: "f89a7afc508fb997cc5160b66e6762a4debf807e"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-命名を検討する依頼、真名と英語略名の提案、RJFの採用と四体系を振り返る依頼の三発言。それぞれの可視本文全体を収める。RJFはこの対話で採用した時点の呼称である。
+Three messages: request to consider a name, proposal for a full name and English abbreviation, and adoption of RJF with a request to review all four systems. Each contains the full visible text. RJF is the name adopted at this point in the discussion.
 
-収録順は U1 → A1 → U2。`DIALOGUE.md` にこの順で収めた。発言別の転記は `files/USER_MESSAGES.md` と `files/ASSISTANT_MESSAGES.md`、当時の注記は `files/RECORD.md` にある。
+Capture order: U1, A1, U2. `DIALOGUE.md` follows this order. Individual transcripts are in `files/USER_MESSAGES.md` and `files/ASSISTANT_MESSAGES.md`. Contemporary notes are in `files/RECORD.md`.

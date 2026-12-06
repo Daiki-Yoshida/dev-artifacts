@@ -1,5 +1,5 @@
-# 記録を始めるきっかけと取り込み手順
+# Recording triggers and intake procedure
 
-- [出典と収録範囲](RECORD.md) — 対話の開始・終了、元のセッション、保存した資料の版と取得条件。
-- [対話の全経過](DIALOGUE.md) — RECORDSとthreadの再確認から取り込み手順の採用までの9発言。
-- [反映前の資料](files/INDEX.md) — 当時のRECORDS本文と、取り込み手順を具体案として記した作業コンテキスト。
+- [Provenance and scope](RECORD.md) — Conversation boundaries, source session, versions of captured materials and capture conditions.
+- [Full dialogue](DIALOGUE.md) — Nine messages from the review of RECORDS and threads through adoption of the intake procedure.
+- [Materials before adoption](files/INDEX.md) — The RECORDS text at the time and the working context containing the proposed intake procedure.

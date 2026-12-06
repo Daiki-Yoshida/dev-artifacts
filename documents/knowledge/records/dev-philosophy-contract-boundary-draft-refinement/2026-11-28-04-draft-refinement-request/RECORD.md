@@ -1,11 +1,13 @@
-# 契約境界哲学体系の完成度向上に向けたOwnerの継続依頼
+# Owner request to continue refining the contract and boundary philosophy
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`cbc0d486c4ea9dacde0cd61a4a9e20c7c7a7e725`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "cbc0d486c4ea9dacde0cd61a4a9e20c7c7a7e725"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-個別原則名を廃棄した後で、契約境界哲学体系の完成度を高める検討を求めたユーザー発言1件を `files/RECORD.md` の「U1」に収録している。その依頼に対するレビューやAIの回答本文はこの記録に含まれない。
+"U1" in `files/RECORD.md` contains one user message requesting further refinement after dropping the individual principle names. The ensuing review or AI reply is unavailable.

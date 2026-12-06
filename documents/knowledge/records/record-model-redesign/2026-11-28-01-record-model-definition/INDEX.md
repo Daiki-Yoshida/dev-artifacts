@@ -1,4 +1,4 @@
-# 新構成におけるrecordsの定義議論
+# Defining records in the rebuilt repository
 
-- [収録した対話](DIALOGUE.md) — 規則案を求めてから、この議論の保存を依頼するまでの14発言。出典と収録範囲も冒頭にある。
-- [収録資料](files/INDEX.md) — 原記録を追加する手順、records の定義と管理規則。
+- [Captured dialogue](DIALOGUE.md) — Fourteen messages from the request for proposed rules through the request to preserve the discussion. The opening also identifies the source and capture scope.
+- [Captured materials](files/INDEX.md) — Procedure for adding records, and the definition and management rules for records.

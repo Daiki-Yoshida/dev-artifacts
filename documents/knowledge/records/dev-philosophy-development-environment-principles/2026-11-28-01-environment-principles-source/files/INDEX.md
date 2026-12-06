@@ -1,3 +1,3 @@
-# 収録資料 — 開発環境の基本思想の日本語版
+# Captured materials — Development environment principles in Japanese
 
-- [開発環境の基本思想の目録](DOCS-JP-CATALOG.md) — 日本語の開発環境文書を元の配置で収録した版。
+- [Catalog of development environment principles](DOCS-JP-CATALOG.md) — Snapshot of the Japanese development environment document in its original layout.

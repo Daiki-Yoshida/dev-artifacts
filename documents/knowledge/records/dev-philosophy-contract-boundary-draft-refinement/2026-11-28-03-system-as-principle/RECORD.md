@@ -1,11 +1,13 @@
-# 契約境界哲学体系を原則とし、下位の独立原則名を設けないOwner判断
+# Owner decision to treat the system as the principle and dispense with separate subordinate principle names
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`23e8ab0852c4355c978b7ce6847b7afbc03e2853`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "23e8ab0852c4355c978b7ce6847b7afbc03e2853"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-個別の原則名を退け、体系自体を原則として扱うユーザーの判断1件が `files/RECORD.md` の「U1」にある。先行する名称の提案については旧記録の説明が残っているが、その提案・再提案のAI発言本文はこの記録に含まれない。
+"U1" in `files/RECORD.md` contains the user's decision to reject individual principle names and treat the system itself as the principle. The earlier record describes the preceding naming proposal. The AI messages proposing and reproposing the names are unavailable.

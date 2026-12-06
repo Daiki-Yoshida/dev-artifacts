@@ -1,11 +1,13 @@
-# 匿名レビューの再評価と第0章「本体系の前提と読み方」
+# Reassessing the anonymous review and chapter 0, "本体系の前提と読み方"
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-15
-- 収録元の Git ツリー　`d877a9acb8a1b93a1b9d09d390c0c9c60fc23774`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-15"
+source_git_tree: "d877a9acb8a1b93a1b9d09d390c0c9c60fc23774"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-匿名レビュー6.1〜6.8に対するユーザーの評価（U1）は、旧記録の時点で重複箇所と段落が整理されている。`files/USER_MESSAGES.md` にその保存本文、`files/ASSISTANT_MESSAGES.md` にAIの要約・分析（A1）と草案編集の記録（A2）がある。`DIALOGUE.md` はこの三つを旧記録の収録順に区別して掲載する。匿名AIのレビュー原文は未収録であり、元のチャットの逐語的な往復や、その間の全発言は確認できない。
+The earlier record had already consolidated duplicate material and organized paragraphs in the user's assessment of anonymous review items 6.1–6.8 (U1). `files/USER_MESSAGES.md` contains that preserved text. `files/ASSISTANT_MESSAGES.md` holds the AI summary and analysis (A1) and the draft-editing record (A2). `DIALOGUE.md` distinguishes the three items in the order of the earlier record. The anonymous AI review itself is unavailable. The verbatim exchange and any intervening messages cannot be verified.

@@ -1,6 +1,6 @@
-# 収録資料 — 命名・意味・契約に関するOwner対話 — Source Event Bundle
+# Captured materials — Owner dialogue on naming, meaning and contracts — Source Event Bundle
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant発言テキスト追補 — 命名・意味・契約。
-- [AIの提案・整理](ASSISTANT_PROPOSALS.md) — Assistant側の解釈・提案・問い — 命名・意味・契約。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言原文 — 命名・意味・契約をめぐる対話。
+- [AI replies](ASSISTANT_MESSAGES.md) — Supplement to the assistant transcript — Naming, meaning and contracts.
+- [AI proposals and analysis](ASSISTANT_PROPOSALS.md) — Assistant interpretations, proposals and questions — Naming, meaning and contracts.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Original owner messages — Dialogue on naming, meaning and contracts.

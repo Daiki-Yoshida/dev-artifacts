@@ -1,13 +1,15 @@
-# 境界面理論 — 契約選定・分割圧・統合圧の対話記録
+# Boundary surface theory — Dialogue on contract selection and pressures to split or merge
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-11
-- 収録元の Git ツリー　`17b0a7f9ad9145e468de5d053a9c70d4abd38161`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-11"
+source_git_tree: "17b0a7f9ad9145e468de5d053a9c70d4abd38161"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-「開発哲学の整理」の画面キャプチャに付された番号039〜081を確認した。当初の議論の範囲は039〜080。U1〜U22を収録。発言067と068はいずれもユーザーの発言で、二つを続けて収める。発言081は保存後のAI報告である。
+Entries 039–081 in the screen capture of "開発哲学の整理" were checked. The original discussion spans 039–080. Includes U1–U22. Messages 067 and 068 are consecutive user messages. Message 081 is the AI report after saving.
 
-`DIALOGUE.md` は、ユーザーの転記（`USER_MESSAGES.md`）と後日スクロールキャプチャから回収されたAIの発言（`ASSISTANT_MESSAGES.md`）を、キャプチャで確認した発言順に配列した。 図形・リンク先・操作用表示はキャプチャに含まれず、チャットサービスの原本とのバイト一致は未確認。旧資料の `ASSISTANT_PROPOSALS.md` は議論を整理した二次分析である。 ユーザー発言にはキャプチャと改行・空白・Markdown表記に差があるため、旧転記の書式を保った。AI発言本文はキャプチャの対応範囲とバイト単位で一致した。 発言057（U10）は旧転記の「分水嶺はあるのになぁ」に対し、キャプチャは「分水嶺はあるのにな」。対話本文ではキャプチャの表示を採り、その箇所の資料も `recovered/CAPTURE_VARIANT_057.md` に収めた。旧転記はそのまま `files/USER_MESSAGES.md` に保っている。
+`DIALOGUE.md` arranges the user's transcript (`USER_MESSAGES.md`) and AI statements later recovered from a scrolling capture (`ASSISTANT_MESSAGES.md`) in the order verified against the capture. The capture omits diagrams, link targets and interface controls. Byte identity with the chat service original remains unverified. The earlier `ASSISTANT_PROPOSALS.md` is a secondary analysis of the discussion. The earlier transcript formatting is retained because the user's messages differ from the capture in line breaks, spaces and Markdown. The AI messages match the corresponding capture text byte for byte. For message 057 (U10), the earlier transcript reads "分水嶺はあるのになぁ" and the capture reads "分水嶺はあるのにな". The dialogue uses the captured wording. The material for that passage is in `recovered/CAPTURE_VARIANT_057.md`. `files/USER_MESSAGES.md` retains the earlier transcript.

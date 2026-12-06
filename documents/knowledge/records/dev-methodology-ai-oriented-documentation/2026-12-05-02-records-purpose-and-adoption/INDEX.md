@@ -1,4 +1,4 @@
-# RECORDSの存在理由とdev-artifactsへの適用
+# Purpose of RECORDS and adoption in DevArtifacts
 
-- [対話の原文](DIALOGUE.md) — RECORDSの階層例の掲載、その存在理由をめぐる指摘と合意、現役の原記録への適用とコミットの報告。
-- [出典と収録範囲](RECORD.md) — 元セッションと収録時刻、発言数、転記時の表記。
+- [Original dialogue](DIALOGUE.md) — Publication of the hierarchy example, discussion and agreement on the purpose of RECORDS, and the report of migration and commit for active records.
+- [Provenance and scope](RECORD.md) — Source session, capture times, message counts and transcription conventions.

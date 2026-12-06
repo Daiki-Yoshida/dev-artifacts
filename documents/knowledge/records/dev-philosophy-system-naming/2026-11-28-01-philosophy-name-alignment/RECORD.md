@@ -1,11 +1,13 @@
-# 二つの開発哲学の命名統一 — Owner発言
+# Aligning the names of two development philosophies — Owner statement
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-20
-- 収録元の Git ツリー　`242a693411c526b760979524ab2f3619a268fcbd`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-20"
+source_git_tree: "242a693411c526b760979524ab2f3619a268fcbd"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-原文は `files/RECORD.md` の「U1」にある。ユーザーが二つの哲学名を揃えるよう求めた単独発言の全文である。「契約と教会の哲学」の「教会」は原文の表記であり、「境界」の誤変換という読みは、その後に付されたAIの解釈である。ユーザーに対するAIの返信本文は収録されていない。
+The original text appears in "U1" in `files/RECORD.md`. Full text of one user message requesting consistent names for two philosophies. "教会" in "契約と教会の哲学" is the original wording. The suggestion that it was a misconversion of "境界" is the AI's subsequent interpretation. The AI's reply to the user is unavailable.

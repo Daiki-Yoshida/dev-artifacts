@@ -1,9 +1,9 @@
-# 実現と判断の哲学
+# Actualization and judgment
 
-AONの位置づけの訂正、実現の責務をSCBから導く議論、当時の略称RJFの採用まで。
+Correction of AON's role, derivation of responsibility for actualization from SCB, and adoption of the abbreviation RJF used at the time.
 
-- [第3哲学におけるAONの位置づけの訂正](2026-11-28-01-aon-position-correction/INDEX.md) — 当時の第3哲学でのAONの位置づけを訂正した対話。
-- [第3哲学](2026-11-28-02-provisional-responsibility/INDEX.md) — 判断と実現を暫定的な責務範囲として定めるよう求めたユーザー発言。
-- [第3哲学の責務を「実現」と呼ぶ判断](2026-11-28-03-realization-responsibility/INDEX.md) — この哲学が引き受ける責務を「実現」と呼ぶ判断。
-- [第3哲学の実現と判断をSCBから導く対話](2026-11-28-04-judgment-from-scb/INDEX.md) — 実現と判断をSCBから導く過程を辿れる対話。
-- [第3哲学の真名・略名の採用（RJF）](2026-11-28-05-rjf-name-adoption/INDEX.md) — この時点での真名と略名RJFを採用した際の発言。
+- [Correction of AON's role in the third philosophy](2026-11-28-01-aon-position-correction/INDEX.md) — Dialogue correcting AON's role in what was then the third philosophy.
+- [Third philosophy](2026-11-28-02-provisional-responsibility/INDEX.md) — User request to define judgment and actualization as the provisional scope of responsibility.
+- [Decision to call the third philosophy's responsibility "実現"](2026-11-28-03-realization-responsibility/INDEX.md) — Decision to call the philosophy's responsibility "実現".
+- [Deriving actualization and judgment in the third philosophy from SCB](2026-11-28-04-judgment-from-scb/INDEX.md) — Dialogue tracing how actualization and judgment follow from SCB.
+- [Adopting the full name and abbreviation RJF for the third philosophy](2026-11-28-05-rjf-name-adoption/INDEX.md) — Statements adopting the full name and abbreviation RJF at this point.

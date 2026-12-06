@@ -1,4 +1,4 @@
-# Versioningの最終編集時刻とGlossary・Translationの制定
+# Last-edit timestamps and the Glossary and Translation techniques
 
-- [対話の原文](DIALOGUE.md) — 版を表す時刻とその置き場所、用語集を置く文脈の境界、AI向けの開発文書から人間向けの訳文を作る目的・名称・対象範囲を検討した発言。
-- [出典と収録範囲](RECORD.md) — 前回の記録との接続、開始・終了時刻、発言数、仕様を保存したコミット。
+- [Original dialogue](DIALOGUE.md) — Discussion of version timestamps and placement, the scope of a glossary, and the purpose, name and scope of human translations of AI-oriented development documents.
+- [Provenance and scope](RECORD.md) — Connection to the previous record, start and end times, message counts and specification commit.

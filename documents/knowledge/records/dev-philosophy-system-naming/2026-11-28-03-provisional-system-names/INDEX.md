@@ -1,5 +1,5 @@
-# SCB哲学・TRC哲学の略称採用と、③④の仮称扱い
+# Adopting SCB and TRC and keeping provisional names for systems 3 and 4
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの応答、収録元の記録、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — AI response, source record and user statement.

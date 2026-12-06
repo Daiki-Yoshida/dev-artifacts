@@ -1,8 +1,8 @@
-# 契約と境界の基礎
+# Foundations of contracts and boundaries
 
-仮想的なまとまりと主体から、契約の成立・履行、境界の堅牢性と再定義に至る対話。
+Discussion from virtual groupings and subjects through contract formation and fulfillment to boundary robustness and redefinition.
 
-- [仮想的なまとまり・主体・責務・階層・運用と実態](2026-11-28-01-subject-and-responsibility/INDEX.md) — 主体・責務・階層と、運用と実態の関係をめぐる対話。
-- [定義・相互作用・共有実態と契約・欲求への遡行と脱皮](2026-11-28-02-desire-and-contract-renewal/INDEX.md) — 共有する実態と契約、欲求への遡行と脱皮をめぐる対話。
-- [契約の定義・成立・履行、境界の双璧と再帰的分割幅](2026-11-28-03-formation-and-fulfillment/INDEX.md) — 契約の定義・成立・履行、境界の双璧、再帰的に分割する幅を扱った対話。
-- [再定義を促す乖離・再定義の階層・境界の堅牢性](2026-11-28-04-divergence-and-redefinition/INDEX.md) — 乖離が再定義を促す条件、再定義の階層と境界の堅牢性を扱った対話。
+- [Virtual groupings, subjects, responsibilities, levels, operation and actuality](2026-11-28-01-subject-and-responsibility/INDEX.md) — Dialogue on subjects, responsibilities, levels and how operation relates to actuality.
+- [Definition, interaction, shared actuality and contracts, tracing back to desires and renewing a contract](2026-11-28-02-desire-and-contract-renewal/INDEX.md) — Dialogue on shared actuality and contracts, tracing back to desires and renewing a contract.
+- [Contract definition, formation and fulfillment, the two boundary walls and the scope of recursive division](2026-11-28-03-formation-and-fulfillment/INDEX.md) — Dialogue on contract definition, formation and fulfillment, the two boundary walls and how broadly to divide recursively.
+- [Divergence that prompts redefinition, levels of redefinition and boundary robustness](2026-11-28-04-divergence-and-redefinition/INDEX.md) — Dialogue on when divergence prompts redefinition, at what level to redefine and how robust boundaries are.

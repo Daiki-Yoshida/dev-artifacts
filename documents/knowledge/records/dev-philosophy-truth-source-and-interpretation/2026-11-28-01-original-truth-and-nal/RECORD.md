@@ -1,13 +1,15 @@
-# 真実・原本・解釈・誤情報の質量とNAL — 対話記録
+# Truth, sources, interpretation, the weight of misinformation and NAL — Dialogue record
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-11
-- 収録元の Git ツリー　`767c260d07675eae2d2bbb24c6cf028440d2c75c`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-11"
+source_git_tree: "767c260d07675eae2d2bbb24c6cf028440d2c75c"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-「開発哲学の整理」の画面キャプチャに付された番号090〜115を確認した。当初の議論の範囲は090〜110。U1〜U11の真実・原本・解釈の議論に、発言111以降の保存報告、AI側の本文も保存するよう求めた発言、調査とその中断が続く。
+Entries 090–115 in the screen capture of "開発哲学の整理" were checked. The original discussion spans 090–110. The discussion on truth, sources and interpretation (U1–U11) is followed from message 111 onward by the save report, the request to save the AI messages too, and the investigation and its interruption.
 
-`DIALOGUE.md` は、ユーザーの転記（`USER_MESSAGES.md`）と後日スクロールキャプチャから回収されたAIの発言（`ASSISTANT_MESSAGES.md`）を、キャプチャで確認した発言順に配列した。 今回、同じキャプチャのSHA-256（`0d7aab9d9398a8a8951879aa66de59db139f48ef632718e9ab8182ef989e2ce2`）を照合し、旧資料でAIの返答だけが残った補助文脈のユーザー発言112（元資料の本文行 7805〜7807）、114（元資料の本文行 7825〜7825）を `recovered/CAPTURE_SUPPLEMENT.md` に収録した。 図形・リンク先・操作用表示はキャプチャに含まれず、チャットサービスの原本とのバイト一致は未確認。旧資料の `ASSISTANT_PROPOSALS.md` は議論を整理した二次分析である。 ユーザー発言にはキャプチャと改行・空白・Markdown表記に差があるため、旧転記の書式を保った。AI発言本文はキャプチャの対応範囲とバイト単位で一致した。
+`DIALOGUE.md` arranges the user's transcript (`USER_MESSAGES.md`) and AI statements later recovered from a scrolling capture (`ASSISTANT_MESSAGES.md`) in the order verified against the capture. The same capture was verified by SHA-256 (`0d7aab9d9398a8a8951879aa66de59db139f48ef632718e9ab8182ef989e2ce2`). `recovered/CAPTURE_SUPPLEMENT.md` contains user messages 112 (source lines 7805–7807) and 114 (source line 7825). Only the AI replies had survived in the earlier supplementary context. The capture omits diagrams, link targets and interface controls. Byte identity with the chat service original remains unverified. The earlier `ASSISTANT_PROPOSALS.md` is a secondary analysis of the discussion. The earlier transcript formatting is retained because the user's messages differ from the capture in line breaks, spaces and Markdown. The AI messages match the corresponding capture text byte for byte.

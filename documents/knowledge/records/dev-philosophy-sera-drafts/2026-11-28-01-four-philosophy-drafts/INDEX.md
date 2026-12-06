@@ -1,4 +1,4 @@
-# SERA四哲学の旧草案と付属資料
+# Earlier drafts and supplements for the four SERA philosophies
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — 仮決定時の四哲学の草案、体系名とSCB用語の付属資料。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — The four drafts at provisional adoption, with supplements on system names and SCB terminology.

@@ -1,18 +1,26 @@
-# SERA四哲学の旧草案と付属資料
+# Earlier drafts and supplements for the four SERA philosophies
 
-2026年11月26日に、方法論を検討する基準として四哲学の本文が仮決定された。ここには、その判断が対象とした編集用草案を収める。体系の区切り方と用語の当時の意味を確認できるよう、同じ時点の付属資料二点を併せて収めた。仮決定は当時の四本文についての判断である。
+On November 26, 2026, the four philosophy texts were provisionally adopted as a basis for considering methodologies. This intake contains the working drafts covered by that decision. Two supplements from the same point in time document the divisions between the systems and the terminology then in use. The provisional decision applied to the four texts as they stood at that time.
 
-- 取り込み日　2026年11月28日（日本時間）
-- 元の版　Daiki-Yoshida/dev-artifacts の `d0ecefb1d641eff7283a00ec5cc995118ad8212a`（2026年11月26日）
-- 元の配置　`documents/repository/operations/stage2/`。以下の六点はすべて同じ階層にあり、元のファイル名で `files/` に収録した。
+```yaml
+intake_date: "2026-11-28"
+time_zone: JST
+source:
+  repository: Daiki-Yoshida/dev-artifacts
+  commit: "d0ecefb1d641eff7283a00ec5cc995118ad8212a"
+  date: "2026-11-26"
+  directory: documents/repository/operations/stage2/
+```
 
-| 収録対象 | ファイル |
+All six files came from that directory and retain their original filenames in `files/`.
+
+| Captured item | File |
 | --- | --- |
-| 第一哲学・SCB | [A3_PHILOSOPHY_DRAFT.md](files/A3_PHILOSOPHY_DRAFT.md) |
-| 第二哲学・EIC | [A3_STATE_CONTROL_DRAFT.md](files/A3_STATE_CONTROL_DRAFT.md) |
-| 第三哲学・RTC | [A3_TRUTH_SOURCE_DRAFT.md](files/A3_TRUTH_SOURCE_DRAFT.md) |
-| 第四哲学・AJF | [A3_PURPOSE_NECESSITY_DRAFT.md](files/A3_PURPOSE_NECESSITY_DRAFT.md) |
-| 付属資料・四体系の名称と責務境界 | [A3_PHILOSOPHY_SYSTEMS.md](files/A3_PHILOSOPHY_SYSTEMS.md) |
-| 付属資料・SCBの用語索引 | [A3_UBIQUITOUS_LANGUAGE.md](files/A3_UBIQUITOUS_LANGUAGE.md) |
+| First philosophy (SCB) | [A3_PHILOSOPHY_DRAFT.md](files/A3_PHILOSOPHY_DRAFT.md) |
+| Second philosophy (EIC) | [A3_STATE_CONTROL_DRAFT.md](files/A3_STATE_CONTROL_DRAFT.md) |
+| Third philosophy (RTC) | [A3_TRUTH_SOURCE_DRAFT.md](files/A3_TRUTH_SOURCE_DRAFT.md) |
+| Fourth philosophy (AJF) | [A3_PURPOSE_NECESSITY_DRAFT.md](files/A3_PURPOSE_NECESSITY_DRAFT.md) |
+| Supplement on names and responsibility boundaries of the four systems | [A3_PHILOSOPHY_SYSTEMS.md](files/A3_PHILOSOPHY_SYSTEMS.md) |
+| Supplementary index of SCB terms | [A3_UBIQUITOUS_LANGUAGE.md](files/A3_UBIQUITOUS_LANGUAGE.md) |
 
-この版は、草案が仮決定版の掲載場所に移される直前のもの。後の掲載先に合わせたリンクの書き換えも行わず、収録した全ファイルの内容が元コミットの Git blob とバイト単位で一致することを確認した。原文中の相対リンクには、当時のリポジトリ配置を前提とするものがある。
+This version immediately precedes the move to the location used to publish the provisionally adopted drafts. Every captured file was verified byte for byte against its Git blob in the source commit, including links as written before the move. Some relative links assume the repository layout at the time.

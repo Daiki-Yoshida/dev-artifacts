@@ -1,4 +1,4 @@
-# NAVIGATION技法とLabel技法の関係、階層索引の書式
+# NAVIGATION, Label and the format of hierarchical indexes
 
-- [対話の原文](DIALOGUE.md) — 調査・修正・追記で索引を使う理由、NAVIGATIONとLabelの親子関係、セーブ管理の親索引・子索引の記入例を決めた発言。
-- [出典と収録範囲](RECORD.md) — セッション、前回の収録末尾との接続、収録時刻・発言数、技法の本文と記入例を保存したコミット。
+- [Original dialogue](DIALOGUE.md) — Why indexes support investigation, editing and additions, how Label relates to NAVIGATION, and the parent and child index examples for save management.
+- [Provenance and scope](RECORD.md) — Session, connection to the previous capture, times, message counts and commit containing the technique and examples.

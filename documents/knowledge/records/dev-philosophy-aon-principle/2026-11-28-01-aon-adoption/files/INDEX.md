@@ -1,6 +1,6 @@
-# 収録資料 — AON原則（All and Only Necessary）— 名称・原則本文の採用記録
+# Captured materials — Adopting the name and text of All and Only Necessary (AON)
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant発言テキスト追補 — AON原則。
-- [AIの提案・整理](ASSISTANT_PROPOSALS.md) — AON原則 — assistant提案とOwner判断の関係。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — AON原則 — Owner発言原文（P04からの名称・定義採用）。
+- [AI replies](ASSISTANT_MESSAGES.md) — Supplement to the assistant transcript — AON principle.
+- [AI proposals and analysis](ASSISTANT_PROPOSALS.md) — AON principle — Relationship between assistant proposals and owner decisions.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — AON principle — Original owner messages on adopting the name and definition from P04.

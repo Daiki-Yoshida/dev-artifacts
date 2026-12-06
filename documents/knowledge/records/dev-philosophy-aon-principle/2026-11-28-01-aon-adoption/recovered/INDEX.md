@@ -1,3 +1,3 @@
-# 補足の取得資料 — AON原則（All and Only Necessary）— 名称・原則本文の採用記録
+# Supplementary source material — Adopting the name and text of All and Only Necessary (AON)
 
-- [収録時の補足](CAPTURE_SUPPLEMENT.md) — 取得した本文を補うために保存された資料。
+- [Intake supplement](CAPTURE_SUPPLEMENT.md) — Material preserved to supplement the recovered text.

@@ -1,5 +1,5 @@
-# SERA四哲学の草案原本
+# Source drafts of the four SERA philosophies
 
-四本文の仮決定の対象になった編集用草案と、四体系の名称・責務、SCBの用語を示す付属資料。
+Working drafts provisionally adopted for all four texts, plus materials on system names, responsibilities and SCB terminology.
 
-- [SERA四哲学の旧草案と付属資料](2026-11-28-01-four-philosophy-drafts/INDEX.md) — 仮決定時の四本文と付属資料2点を同じ版で収録。
+- [Earlier drafts and supplements for the four SERA philosophies](2026-11-28-01-four-philosophy-drafts/INDEX.md) — The four texts and two supplements, all from the version provisionally adopted.

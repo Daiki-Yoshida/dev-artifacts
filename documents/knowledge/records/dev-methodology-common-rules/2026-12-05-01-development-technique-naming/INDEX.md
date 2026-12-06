@@ -1,4 +1,4 @@
-# 開発技法の命名と採用
+# Naming and adopting the development technique
 
-- [命名の対話](DIALOGUE.md) — 戦略・戦術という候補、RECORDSとLabelが担う働き、共通名「開発技法」の採用と用例。
-- [出典と収録範囲](RECORD.md) — 元セッション、開始・終了の発言と収録件数。
+- [Naming discussion](DIALOGUE.md) — Strategy and tactics as candidates, the roles of RECORDS and Label, and adoption and use of "開発技法" as the common term.
+- [Provenance and scope](RECORD.md) — Source session, dialogue boundaries and message count.

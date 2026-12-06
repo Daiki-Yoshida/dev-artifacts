@@ -1,5 +1,8 @@
-# 旧版の文書管理手順とAODのGit依存
+# Earlier documentation procedures and AOD's Git dependency
 
-取り込み日　2026-12-05（日本時間）
+```yaml
+intake_date: "2026-12-05"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-05 19:21:13 JST から 2026-12-05 19:30:36 JST まで。旧documents-artifactsから具体的な技法を抽出したいという発言から、Gitを必須、GitHubを条件付きとし、ハッシュ管理・版管理・索引管理をまとめた開発技法を制定したいという発言までのユーザー3発言とAI4発言を収録した。番号、発言者表示、秒単位の日本時間、本文の区切りは取り込み時に付した。[対話本文](DIALOGUE.md)
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-05 19:21:13 JST through 2026-12-05 19:30:36 JST. Three user messages and four AI messages, from the request to extract specific techniques from documents-artifacts through the proposal to require Git, use GitHub conditionally and establish a technique covering hashes, versions and indexes. Numbers, speaker labels, JST timestamps to the second and delimiters were added at intake. [Dialogue](DIALOGUE.md)

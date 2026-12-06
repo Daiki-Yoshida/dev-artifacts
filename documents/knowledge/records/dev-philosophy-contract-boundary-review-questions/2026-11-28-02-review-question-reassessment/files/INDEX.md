@@ -1,4 +1,4 @@
-# 収録資料 — Q01〜Q08の導出可能性の再評価と、記録・草案更新の依頼
+# Captured materials — Reassessing whether Q01–Q08 follow from the philosophy and requesting record and draft updates
 
-- [AIの第1応答](ASSISTANT_MESSAGE_A1.md) — A1として収録された返信。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [First AI reply](ASSISTANT_MESSAGE_A1.md) — Reply captured as A1.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

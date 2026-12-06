@@ -1,9 +1,11 @@
-# Workの文脈を手元に残し、共有先に反映するタイミング
+# When to retain Work context locally and share it
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-27
-- 収録元の Git ツリー　`effeec3dc3f21bfdc1127357ab3ef972ccfeb1cb`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-27"
+source_git_tree: "effeec3dc3f21bfdc1127357ab3ef972ccfeb1cb"
+```
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-チャット「現状把握確認」で、ユーザーは実プロジェクトの経験からWork方法論を育てたいと述べ（U1）、その後、複数のAIが使う文脈をプロジェクト文書としてGitで管理し、必要な時点でGitHubに反映する考えを示した（U2）。[収録された2発言](files/RECORD.md)には取得経緯もある。U1は会話履歴に残った引用で段落位置は未確認、U2は表示範囲と履歴中の末尾を照合したもので、空白・段落を含む原文全体との一致は未確認。U1が指す開発環境図と、両発言の間にAIが提示した事例・編集案の本文は収録されていない。発言順はU1、U2であり、元の会話でこの2発言が連続していたことを示すものではない。
+In chat "現状把握確認", the user wanted to develop Work from project experience (U1), then described maintaining context shared by several AIs as project documents in Git and publishing to GitHub when needed (U2). [Two captured messages](files/RECORD.md) also describes how they were obtained. U1 is a quote retained in the chat history with unverified paragraph placement. For U2, the visible text was checked against the ending in history. Full original spacing and paragraphs remain unverified. The environment diagram mentioned in U1 and the AI's examples and editing suggestions between the messages are unavailable. U1 precedes U2. Intervening conversation is possible.

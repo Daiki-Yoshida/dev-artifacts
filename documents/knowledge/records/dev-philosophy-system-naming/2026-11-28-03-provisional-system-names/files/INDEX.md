@@ -1,5 +1,5 @@
-# 収録資料 — SCB哲学・TRC哲学の略称採用と、③④の仮称扱い
+# Captured materials — Adopting SCB and TRC and keeping provisional names for systems 3 and 4
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant発言 — 英語対応と略称の提案。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言 — 名称状態と略称の採用。
+- [AI replies](ASSISTANT_MESSAGES.md) — Assistant message — Proposed English terms and abbreviations.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Owner statement — Naming status and adoption of abbreviations.

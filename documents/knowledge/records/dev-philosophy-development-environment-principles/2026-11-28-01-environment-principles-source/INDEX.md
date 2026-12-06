@@ -1,4 +1,4 @@
-# 開発環境の基本思想の日本語版
+# Development environment principles in Japanese
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — 開発環境の基本思想の目録。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Catalog of development environment principles.

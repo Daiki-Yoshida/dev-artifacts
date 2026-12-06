@@ -1,3 +1,3 @@
-# 収録資料 — Q01の終了とQ02の指針整理についてのOwner判断
+# Captured materials — Owner decision to close Q01 and set out guidance for Q02
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

@@ -1,9 +1,9 @@
-# 契約境界哲学のレビュー設問
+# Review questions for the contract and boundary philosophy
 
-Q01〜Q08を体系から導けるかを見直し、Q01・Q02の検討結果を草案に結びつけた経過。
+Reassessment of whether Q01–Q08 follow from the system and how the findings on Q01 and Q02 informed the draft.
 
-- [哲学の普遍階層と方法論への具体化に関するOwnerの発言](2026-11-28-01-philosophy-and-method-scope/INDEX.md) — Q05について、哲学の普遍性と方法論の具体性を区別したユーザー発言。
-- [Q01〜Q08の導出可能性の再評価と、記録・草案更新の依頼](2026-11-28-02-review-question-reassessment/INDEX.md) — Q01〜Q08の導出を再評価したAI応答と、記録・更新を依頼した発言。
-- [Q01の終了とQ02の指針整理についてのOwner判断](2026-11-28-03-q01-closure/INDEX.md) — Q01を閉じ、Q02の指針整理を求めるまでのユーザー発言5件。
-- [基点主体のコンテキスト相対性と、境界の双璧の樹状構造](2026-11-28-04-reference-subject-context/INDEX.md) — 基点主体のコンテキスト相対性と、境界の双璧の樹状構造を検討した対話。
-- [Q02の検討結果のOwner承認と草案への接続指示](2026-11-28-05-q02-approval/INDEX.md) — Q02の結論を承認し、草案への接続を求めた発言と対象の提案。
+- [Owner statement on the universal scope of philosophy and its concrete expression in methodology](2026-11-28-01-philosophy-and-method-scope/INDEX.md) — User statement on Q05 distinguishing the universality of philosophy from the specificity of methodology.
+- [Reassessing whether Q01–Q08 follow from the philosophy and requesting record and draft updates](2026-11-28-02-review-question-reassessment/INDEX.md) — AI reassessment of the derivation of Q01–Q08 and the request to record and update the draft.
+- [Owner decision to close Q01 and set out guidance for Q02](2026-11-28-03-q01-closure/INDEX.md) — Five user messages leading to closure of Q01 and the request to set out guidance for Q02.
+- [Context-relative reference subjects and the tree structure of the two boundary walls](2026-11-28-04-reference-subject-context/INDEX.md) — Dialogue on context-relative reference subjects and the tree structure of the two boundary walls.
+- [Owner approval of the Q02 findings and request to integrate them with the draft](2026-11-28-05-q02-approval/INDEX.md) — Approval of the Q02 conclusion and request to integrate it with the draft, with the proposal concerned.

@@ -1,5 +1,5 @@
-# 初見の読者が実践できるWork方法論
+# A Work methodology usable by first-time readers
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録資料](files/INDEX.md) — 収録元の対話、収録元の記録。
-- [レビュー対象の草案の目録](REVIEWED-DRAFTS-CATALOG.md) — 指摘を受けた当時の草案を、元の版のまま参照できる。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured materials](files/INDEX.md) — Source dialogue and source record.
+- [Catalog of reviewed drafts](REVIEWED-DRAFTS-CATALOG.md) — Versions of the drafts discussed in the review.

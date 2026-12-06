@@ -1,7 +1,10 @@
-# RECORDSのLabelとthreadの関係をめぐる再確認
+# Review of labels and threads in RECORDS
 
-取り込み日　2026-12-04（日本時間）
+```yaml
+intake_date: "2026-12-04"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` のメッセージ記録から、AOD方法論の議論に戻る依頼（18:54:52 JST）から、ユーザーが説明の適用範囲を明示するよう求め、会話の論点・発言に個別のLabelを付ける案を退けた発言（19:27:33 JST）までを収録した。ユーザー5発言、AIの回答4発言、AIの進捗報告1発言を順に収めた。[対話本文](DIALOGUE.md)
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c`, from the request to resume the AOD discussion at 18:54:52 JST to the user's request for explicit scope and rejection of per-topic and per-message labels at 19:27:33 JST. Five user messages, four AI replies and one AI progress update in order. [Dialogue](DIALOGUE.md)
 
-発言の本文・順序・発言者を元の記録と照合した。番号、日本時間の時刻、発言者表示、本文の区切りは取り込み時に付した。
+Text, order and speakers were checked against the source. Numbers, JST timestamps, speaker labels and text delimiters were added at intake.

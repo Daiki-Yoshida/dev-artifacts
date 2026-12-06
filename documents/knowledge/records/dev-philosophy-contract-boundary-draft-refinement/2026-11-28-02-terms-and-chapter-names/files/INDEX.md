@@ -1,3 +1,3 @@
-# 収録資料 — 契約境界哲学体系の用語・章名の採用と、原則名の再検討
+# Captured materials — Adoption of terms and chapter titles and reconsideration of principle names
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

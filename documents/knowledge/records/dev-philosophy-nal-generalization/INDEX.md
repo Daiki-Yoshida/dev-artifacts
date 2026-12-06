@@ -1,5 +1,5 @@
-# NALの一般化
+# Generalizing NAL
 
-配布時の説明から適用範囲を広げるAIの提案と、それを受けたユーザーの採用発言。
+AI proposal to extend the scope beyond distribution and the user's subsequent adoption.
 
-- [NAL の一般化と採用](2026-11-28-01-nal-generalization-adoption/INDEX.md) — 一般化の提案と採用発言を照合できる対話・資料。
+- [Generalizing and adopting NAL](2026-11-28-01-nal-generalization-adoption/INDEX.md) — Dialogue and materials for comparing the generalization proposal with the adoption statement.

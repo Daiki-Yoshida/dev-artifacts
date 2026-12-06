@@ -1,3 +1,3 @@
-# 収録資料 — 契約境界哲学体系を原則とし、下位の独立原則名を設けないOwner判断
+# Captured materials — Owner decision to treat the system as the principle and dispense with separate subordinate principle names
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

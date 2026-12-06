@@ -1,13 +1,15 @@
-# 境界面理論：まとまり・主体・抽象・契約・変化の対話
+# Boundary surface theory: groupings, subjects, abstraction, contracts and change
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-11
-- 収録元の Git ツリー　`306e5230cf4340018f8741a580ea03ee4c94b2fc`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-11"
+source_git_tree: "306e5230cf4340018f8741a580ea03ee4c94b2fc"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-「開発哲学の整理」の画面キャプチャに付された番号023〜038を確認した。当初の議論の範囲は023〜037。U1〜U8の境界面理論の議論に続く発言038は、保存したことを報告して次の問いを出すAI返信である。
+Entries 023–038 in the screen capture of "開発哲学の整理" were checked. The original discussion spans 023–037. After the U1–U8 discussion of boundary surface theory, AI reply 038 reports the save and asks the next question.
 
-`DIALOGUE.md` は、ユーザーの転記（`USER_MESSAGES.md`）と後日スクロールキャプチャから回収されたAIの発言（`ASSISTANT_MESSAGES.md`）を、キャプチャで確認した発言順に配列した。 図形・リンク先・操作用表示はキャプチャに含まれず、チャットサービスの原本とのバイト一致は未確認。旧資料の `ASSISTANT_PROPOSALS.md` は議論を整理した二次分析である。 ユーザー発言にはキャプチャと改行・空白・Markdown表記に差があるため、旧転記の書式を保った。AI発言本文はキャプチャの対応範囲とバイト単位で一致した。
+`DIALOGUE.md` arranges the user's transcript (`USER_MESSAGES.md`) and AI statements later recovered from a scrolling capture (`ASSISTANT_MESSAGES.md`) in the order verified against the capture. The capture omits diagrams, link targets and interface controls. Byte identity with the chat service original remains unverified. The earlier `ASSISTANT_PROPOSALS.md` is a secondary analysis of the discussion. The earlier transcript formatting is retained because the user's messages differ from the capture in line breaks, spaces and Markdown. The AI messages match the corresponding capture text byte for byte.

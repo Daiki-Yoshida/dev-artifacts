@@ -1,7 +1,7 @@
-# 収録資料 — 四体系の境界・三語の命名の採用と草案整備
+# Captured materials — Adopting boundaries and three-word names for the four systems and revising the drafts
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant応答 — 境界の結論と三語の命名案。
-- [Issue #222の更新前の本文](ISSUE_222_BEFORE.md) — 四体系の境界と命名を検討した時点で取得された版。
-- [Issue #223の更新前の本文](ISSUE_223_BEFORE.md) — 四体系の境界と命名を検討した時点で取得された版。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言 — 四体系のまとまり・境界・命名・採用。
+- [AI replies](ASSISTANT_MESSAGES.md) — Assistant response — Boundary conclusions and proposed three-word names.
+- [Issue #222 body before revision](ISSUE_222_BEFORE.md) — Version captured when the boundaries and naming of the four systems were under discussion.
+- [Issue #223 body before revision](ISSUE_223_BEFORE.md) — Version captured when the boundaries and naming of the four systems were under discussion.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Owner statement — Grouping, boundaries, naming and adoption for the four systems.

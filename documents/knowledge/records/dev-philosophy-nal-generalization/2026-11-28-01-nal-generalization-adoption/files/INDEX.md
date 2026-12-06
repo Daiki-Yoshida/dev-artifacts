@@ -1,4 +1,4 @@
-# 収録資料 — NAL の一般化と採用
+# Captured materials — Generalizing and adopting NAL
 
-- [一般化の採用](adoption/INDEX.md) — 採用の取得記録とユーザーの原文。
-- [一般化の提案](proposal/INDEX.md) — 提案の取得記録とAIの原文。
+- [Adoption of the generalization](adoption/INDEX.md) — Capture record and original user statement adopting the proposal.
+- [Proposal to generalize NAL](proposal/INDEX.md) — Capture record and original AI proposal.

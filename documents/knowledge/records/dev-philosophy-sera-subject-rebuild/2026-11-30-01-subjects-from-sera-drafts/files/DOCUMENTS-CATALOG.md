@@ -1,16 +1,16 @@
-# 文書の保存版
+# Preserved documents
 
-- [SERA開発哲学](documents/knowledge/subjects/dev-philosophy/INDEX.md) — 保存版の `knowledge/subjects/dev-philosophy/INDEX.md`。
-- [体系の命名と番号の経緯](documents/knowledge/subjects/dev-philosophy/NAMING.md) — 保存版の `knowledge/subjects/dev-philosophy/NAMING.md`。
-- [四体系の責務とその関係](documents/knowledge/subjects/dev-philosophy/SERA.md) — 保存版の `knowledge/subjects/dev-philosophy/SERA.md`。
-- [第4哲学　実現と判断と充足の哲学（AJF哲学）の索引](documents/knowledge/subjects/dev-philosophy/ajf/INDEX.md) — 保存版の `knowledge/subjects/dev-philosophy/ajf/INDEX.md`。
-- [第4哲学　実現と判断と充足の哲学（AJF哲学）](documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md) — 保存版の `knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md`。
-- [第2哲学　環境と独立と制御の哲学（EIC哲学）の索引](documents/knowledge/subjects/dev-philosophy/eic/INDEX.md) — 保存版の `knowledge/subjects/dev-philosophy/eic/INDEX.md`。
-- [第2哲学　環境と独立と制御の哲学（EIC哲学）](documents/knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md) — 保存版の `knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md`。
-- [第3哲学　記録と真実と伝達の哲学（RTC哲学）の索引](documents/knowledge/subjects/dev-philosophy/rtc/INDEX.md) — 保存版の `knowledge/subjects/dev-philosophy/rtc/INDEX.md`。
-- [否定代替案リーク（NAL）の適用範囲](documents/knowledge/subjects/dev-philosophy/rtc/NAL.md) — 保存版の `knowledge/subjects/dev-philosophy/rtc/NAL.md`。
-- [第3哲学　記録と真実と伝達の哲学（RTC哲学）](documents/knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md) — 保存版の `knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md`。
-- [本質・機能・契約をめぐる比較](documents/knowledge/subjects/dev-philosophy/scb/COMPARISONS.md) — 保存版の `knowledge/subjects/dev-philosophy/scb/COMPARISONS.md`。
-- [主体と契約と境界の哲学（SCB哲学） — 用語と命名の参照表](documents/knowledge/subjects/dev-philosophy/scb/GLOSSARY.md) — 保存版の `knowledge/subjects/dev-philosophy/scb/GLOSSARY.md`。
-- [第1哲学　主体と契約と境界の哲学（SCB哲学）の索引](documents/knowledge/subjects/dev-philosophy/scb/INDEX.md) — 保存版の `knowledge/subjects/dev-philosophy/scb/INDEX.md`。
-- [第1哲学　主体と契約と境界の哲学（SCB哲学）](documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md) — 保存版の `knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md`。
+- [SERA development philosophy](documents/knowledge/subjects/dev-philosophy/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/INDEX.md`.
+- [History of system names and numbering](documents/knowledge/subjects/dev-philosophy/NAMING.md) — Preserved version of `knowledge/subjects/dev-philosophy/NAMING.md`.
+- [Responsibilities and relationships of the four systems](documents/knowledge/subjects/dev-philosophy/SERA.md) — Preserved version of `knowledge/subjects/dev-philosophy/SERA.md`.
+- [Index of the fourth philosophy (AJF)](documents/knowledge/subjects/dev-philosophy/ajf/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/ajf/INDEX.md`.
+- [Fourth philosophy: Actualization, Judgment and Fulfillment (AJF)](documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md) — Preserved version of `knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md`.
+- [Index of the second philosophy (EIC)](documents/knowledge/subjects/dev-philosophy/eic/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/eic/INDEX.md`.
+- [Second philosophy: Environment, Independence and Control (EIC)](documents/knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md) — Preserved version of `knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md`.
+- [Index of the third philosophy (RTC)](documents/knowledge/subjects/dev-philosophy/rtc/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/rtc/INDEX.md`.
+- [Scope of Negative Alternative Leakage (NAL)](documents/knowledge/subjects/dev-philosophy/rtc/NAL.md) — Preserved version of `knowledge/subjects/dev-philosophy/rtc/NAL.md`.
+- [Third philosophy: Record, Truth and Communication (RTC)](documents/knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md) — Preserved version of `knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md`.
+- [Comparing essence, function and contract](documents/knowledge/subjects/dev-philosophy/scb/COMPARISONS.md) — Preserved version of `knowledge/subjects/dev-philosophy/scb/COMPARISONS.md`.
+- [Philosophy of Subject, Contract and Boundary (SCB): terms and naming reference](documents/knowledge/subjects/dev-philosophy/scb/GLOSSARY.md) — Preserved version of `knowledge/subjects/dev-philosophy/scb/GLOSSARY.md`.
+- [Index of the first philosophy (SCB)](documents/knowledge/subjects/dev-philosophy/scb/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/scb/INDEX.md`.
+- [First philosophy: Subject, Contract and Boundary (SCB)](documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md) — Preserved version of `knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md`.

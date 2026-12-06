@@ -1,9 +1,12 @@
-# DevArtifactsへのAOD適用と技法の規則の明文化の記録
+# Record of applying AOD in DevArtifacts and documenting technique rules
 
-取り込み日　2026-12-06（日本時間）
+```yaml
+intake_date: "2026-12-06"
+time_zone: JST
+```
 
-Codexセッション `01a22657-3723-79a1-8ef7-663005c3b42c` の 2026-12-06 08:00:01 JST から 2026-12-06 09:59:05 JST まで。[前回の取り込み回](../2026-12-06-03-navigation-index-and-label/RECORD.md)の終了発言「コミットと、records記録を行って」の直後にAIが作業内容を伝えた発言から、外部表記と原記録の転記誤りに関する規則のpushを受けて、ユーザーが「records にも記録しておいて」と依頼した発言までを収めた。
+Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` from 2026-12-06 08:00:01 JST through 2026-12-06 09:59:05 JST. [Previous intake](../2026-12-06-03-navigation-index-and-label/RECORD.md) ended with "コミットと、records記録を行って". This intake starts with the AI's next progress message and ends after the push of the external-string and transcription rules, with the user's request "records にも記録しておいて".
 
-元セッションのユーザー30発言、AI61発言（進捗報告31件を含む）を送信順に収録した。発言番号、発言者、日本時間と本文の区切りを付した。ツールの呼び出しと実行結果は対話本文の対象外とした。[対話の原文](DIALOGUE.md)
+Thirty user messages and 61 AI messages, including 31 progress updates, in sending order. Message numbers, speakers, JST timestamps and delimiters were added. Tool calls and execution results fall outside the dialogue. [Original dialogue](DIALOGUE.md)
 
-この範囲で扱った文書の版は、リポジトリの保守文書へのAOD適用が `738b8fa`、AODの適用範囲・History技法・技法本文の配置と命名が `b4dda74`、外部表記の保持と原記録の転記誤りの訂正規則が `181bbec` にある。
+Relevant commits: `738b8fa` for AOD in maintenance documents, `b4dda74` for scope, History, technique placement and naming, and `181bbec` for external strings and transcription corrections.

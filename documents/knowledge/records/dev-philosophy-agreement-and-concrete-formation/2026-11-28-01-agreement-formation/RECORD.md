@@ -1,6 +1,10 @@
-# 契約の合意が具象とともに成立すること
+# Agreement on a contract and formation of a concrete entity
 
-- 新形式への取り込み日　2026-11-28
-- 収録元　2026-11-14-agreement-and-concrete-formation-philosophy-baseline（Git ツリー `ab3586373334c3ba59ce8a04501bd6ad980178e2`）
+```yaml
+intake_date: "2026-11-28"
+sources:
+  - name: "2026-11-14-agreement-and-concrete-formation-philosophy-baseline"
+    git_tree: "ab3586373334c3ba59ce8a04501bd6ad980178e2"
+```
 
-匿名レビューへの訂正を述べたユーザーの一発言を収めた。ユーザーが返答中に引用したレビューの一節も原文どおり。収録範囲はこの発言で、個別の発言時刻は不明。旧記録と転記を `files/` に保存した。
+One user message correcting the anonymous review. The passage quoted from the review retains its original wording. The capture covers this message. Its exact time is unknown. The earlier record and transcript are in `files/`.

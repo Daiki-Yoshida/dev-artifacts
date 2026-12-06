@@ -1,5 +1,5 @@
-# AON原則の命名と採用
+# Naming and adopting AON
 
-All and Only Necessaryという名称と原則本文を検討し、採用した時点の発言。
+Discussion and adoption of the name All and Only Necessary and the wording of the principle.
 
-- [AON原則（All and Only Necessary）— 名称・原則本文の採用記録](2026-11-28-01-aon-adoption/INDEX.md) — AONの名称と本文についての提案・採用の経過と補足資料。
+- [Adopting the name and text of All and Only Necessary (AON)](2026-11-28-01-aon-adoption/INDEX.md) — Proposal and adoption of the AON name and text, with supplementary material.

@@ -1,11 +1,13 @@
-# 基点主体のコンテキスト相対性と、境界の双璧の樹状構造 — 哲学対話Source Bundle
+# Context-relative reference subjects and the tree structure of the two boundary walls — Philosophy dialogue source bundle
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-14
-- 収録元の Git ツリー　`8c23bce42424e301abc47de094a615315410a59e`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-14"
+source_git_tree: "8c23bce42424e301abc47de094a615315410a59e"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-記録開始を明示したU1から、接尾辞とAIの返答を含めて保存するよう指定したU3まで。`DIALOGUE.md` には、基点主体と枝ごとのミクロ側の壁を論じたユーザー3発言・AI2返答を、旧記録の収録順（U1・A1・U2・A2・U3）で収めた。引用・表・表示用タグは保存された表記のままである。
+From U1 explicitly starting the record through U3 asking to preserve the suffix and AI replies. `DIALOGUE.md` contains three user messages and two AI replies on the reference subject and the micro-level wall of each branch, in the earlier record's order: U1, A1, U2, A2, U3. Quotations, tables and display tags retain their saved form.

@@ -1,11 +1,14 @@
-# subjects再構成規則の保存とpush
+# Saving and pushing the subject organization rules
 
-取り込み日　2026-11-30（日本時間）
+```yaml
+intake_date: "2026-11-30"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-ブランチ `refactor/rebuild-dev-artifacts` の作業に用いたCodexセッション（`01a22657-3723-79a1-8ef7-663005c3b42c`）のメッセージ記録から取り込んだ。11月29日の前回取り込みが終わった直後のAIの進捗報告から、原記録と規則をpushした旨の回答まで。
+Messages from Codex session `01a22657-3723-79a1-8ef7-663005c3b42c` used for work on branch `refactor/rebuild-dev-artifacts`. From the AI progress update immediately after the November 29 intake through its reply reporting the push of the records and rules.
 
-2026-11-29 18:32:22 JST から 2026-11-29 18:34:23 JST までの全2発言（ユーザー0、AIの回答1、AIの進捗報告1）を、送信順に収録した。[対話本文](DIALOGUE.md)
+Both messages from 2026-11-29 18:32:22 JST through 2026-11-29 18:34:23 JST in sending order: one AI reply, one AI progress update and no user messages. [Dialogue](DIALOGUE.md)
 
-発言の本文・改行・リンクは原文のまま。番号・発言者表示・日本時間の時刻・本文の区切りは取り込み時に付した。ツールの呼び出し・実行ログとアプリの通知は収録対象外。
+Message text, line breaks and links retain their original form. Numbers, speaker labels, JST timestamps and delimiters were added at intake. Tool calls, execution logs and app notifications fall outside the capture.

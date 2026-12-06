@@ -1,5 +1,5 @@
-# 基点主体のコンテキスト相対性と、境界の双璧の樹状構造 — 哲学対話Source Bundle
+# Context-relative reference subjects and the tree structure of the two boundary walls — Philosophy dialogue source bundle
 
-- [出典と収録範囲](RECORD.md) — この回に収めた発言・資料の範囲と取得元。
-- [収録した対話](DIALOGUE.md) — この回に収録した発言を発言順に読める。
-- [収録資料](files/INDEX.md) — AIの第1応答、AIの第2応答、収録元の記録、ユーザーの発言。
+- [Provenance and scope](RECORD.md) — Source and scope of the messages and materials in this intake.
+- [Captured dialogue](DIALOGUE.md) — Messages in their original order.
+- [Captured materials](files/INDEX.md) — First and second AI replies, source record and user messages.

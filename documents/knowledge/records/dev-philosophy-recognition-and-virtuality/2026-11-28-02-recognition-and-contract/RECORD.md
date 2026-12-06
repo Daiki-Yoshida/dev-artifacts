@@ -1,11 +1,13 @@
-# 認識の撮影・情報・仮想と、契約・実体の普遍的関係
+# Snapshots of recognition, information, virtuality and the universal relationship between contract and entity
 
-- 新形式への取り込み日　2026-11-28
-- 旧記録の取り込み日　2026-11-15
-- 収録元の Git ツリー　`7e436cc75efee120d37d8209fc884d98df3aaab6`
+```yaml
+intake_date: "2026-11-28"
+previous_intake_date: "2026-11-15"
+source_git_tree: "7e436cc75efee120d37d8209fc884d98df3aaab6"
+```
 
-当時の記録と添付資料は、元のファイル名と内容で `files/` に収録した。
+The records and attachments from the time are in `files/` with their original filenames and contents.
 
-## 収録範囲と発言順
+## Capture scope and message order
 
-認識の撮影、主体内の仮想、契約と実体について、ユーザーの4発言（U1〜U4）が残る。発言内の「A1〜A5」はユーザーが振った論点番号である。続くAIの統合整理は旧記録で再掲用に整えられており、元の返信の逐語本文は確認できない。`DIALOGUE.md` は保存された範囲と順序を示し、AIの整理にその旨を付した。
+Four user messages (U1–U4) survive on capturing recognition, virtuality within a subject, contracts and entities. "A1〜A5" in the messages is the user's topic numbering. The subsequent AI synthesis was edited for republication in the earlier record. The verbatim reply remains unverified. `DIALOGUE.md` gives the preserved scope and order and identifies the AI synthesis as edited.

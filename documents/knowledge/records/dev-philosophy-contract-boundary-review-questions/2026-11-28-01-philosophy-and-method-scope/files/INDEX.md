@@ -1,3 +1,3 @@
-# 収録資料 — 哲学の普遍階層と方法論への具体化に関するOwnerの発言
+# Captured materials — Owner statement on the universal scope of philosophy and its concrete expression in methodology
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.

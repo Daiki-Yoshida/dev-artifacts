@@ -1,6 +1,6 @@
-# 収録資料 — 境界面理論：まとまり・主体・抽象・契約・変化の対話
+# Captured materials — Boundary surface theory: groupings, subjects, abstraction, contracts and change
 
-- [AIの応答](ASSISTANT_MESSAGES.md) — Assistant発言テキスト追補 — 境界面理論：まとまりと主体。
-- [AIの提案・整理](ASSISTANT_PROPOSALS.md) — Assistant側の解釈・提案・未解決の問い — 境界面理論。
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの発言](USER_MESSAGES.md) — Owner発言原文 — 境界面理論の対話。
+- [AI replies](ASSISTANT_MESSAGES.md) — Supplement to the assistant transcript — Boundary surface theory: groupings and subjects.
+- [AI proposals and analysis](ASSISTANT_PROPOSALS.md) — Assistant interpretations, proposals and open questions — Boundary surface theory.
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User statements](USER_MESSAGES.md) — Original owner messages — Dialogue on boundary surface theory.

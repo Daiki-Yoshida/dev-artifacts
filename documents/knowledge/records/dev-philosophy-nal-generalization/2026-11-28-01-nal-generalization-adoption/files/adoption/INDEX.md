@@ -1,4 +1,4 @@
-# 一般化の採用
+# Adoption of the generalization
 
-- [収録元の記録](RECORD.md) — 発言・資料を取得した当時の記録。
-- [ユーザーの採用発言](USER_APPROVAL.md) — NALの一般化に対するユーザーの応答本文。
+- [Source record](RECORD.md) — Contemporaneous record from which the messages and materials were obtained.
+- [User adoption statement](USER_APPROVAL.md) — User's reply to the proposed generalization of NAL.

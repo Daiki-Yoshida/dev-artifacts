@@ -1,18 +1,21 @@
-# subjects の役割・構成と執筆規則を定めた対話
+# Defining the role, structure and writing rules for subjects
 
-取り込み日　2026-11-29（日本時間）
+```yaml
+intake_date: "2026-11-29"
+time_zone: JST
+```
 
-## 出典と収録範囲
+## Provenance and scope
 
-同日にこのリポジトリで交わした Codex の会話。収録元は当該セッションのメッセージ記録である。最初のユーザー発言「現状を把握できるか？」から、今回の保存指示「コミットpush して。あとこの会話をrecordsに記録する方が良いね。」までを両端を含めて [DIALOGUE.md](DIALOGUE.md) に収めた。
+Codex conversation in this repository on the same day. The source is the session's message log. From the first user message "現状を把握できるか？" through the save request "コミットpush して。あとこの会話をrecordsに記録する方が良いね。", inclusive, as captured in [DIALOGUE.md](DIALOGUE.md).
 
-全79発言（ユーザー33、AIの回答28、AIの進捗報告18）。途中で送信を中断した箇所も、送信済みの発言があれば、その断片や言い直しを含めた。アプリによる中断通知4件は発言数に含めていない。対象はユーザーとAIが会話に出した本文であり、ツールの呼び出しや実行ログは収録範囲外である。
+All 79 messages: 33 user messages, 28 AI replies and 18 AI progress updates. Interrupted submissions are included wherever a message was sent, including fragments and restatements. Four application interruption notices are excluded from the count. The capture covers text exchanged by the user and AI. Tool calls and execution logs fall outside it.
 
-本文は各メッセージのテキストを記録順に抽出し、誤字・空白・Markdown・当時のリンクを含めてそのまま収録した。見出しの番号、発言者、メッセージ時刻（日本時間）、本文を囲む区切りは今回の取り込み時に付した。
+Message text was extracted in recorded order with typos, whitespace, Markdown and original links intact. Heading numbers, speakers, message times in JST and text delimiters were added at intake.
 
-## 議論を反映した版
+## Version implementing the discussion
 
-ブランチ `refactor/rebuild-dev-artifacts` のコミット `93c56d2dd4a454d1a6afae314e598114e01c07fe` で記録した規則・手順・全体索引を、同版の Git blob から元の階層のまま収録した。
+Rules, procedures and the overall index from commit `93c56d2dd4a454d1a6afae314e598114e01c07fe` on branch `refactor/rebuild-dev-artifacts` were captured from that version's Git blobs in their original layout.
 
 - [documents/repository/models/SUBJECT_MODEL.md](files/documents/repository/models/SUBJECT_MODEL.md)
 - [documents/repository/operations/SUBJECT_ORGANIZATION.md](files/documents/repository/operations/SUBJECT_ORGANIZATION.md)
