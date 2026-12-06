@@ -2,6 +2,10 @@
 
 2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
+## 本文に含める内容を決めるComposition技法
+
+2026-12-06、読み手と文書の目的に沿って何を書くかを扱う技法名としてCompositionを採用した。本文ではRTCのNAL・Positive-firstとAJFのAONを、作成・改訂で使う手順にした。伝える内容を保ったまま記法を選び、表現を圧縮する責務はNotationが担う。[Composition技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-COMPOSITION.md)
+
 ## AI向けの正本を書くNotation技法
 
 2026-12-06、Notation技法の名称・定義と標準書式を採用した。旧版の英語＋Markdown＋YAMLを土台に、英語を本文の既定言語、Markdownを既定のファイル形式とした。実物と照合する名前は原表記を保つ。各節でAIが行う判断に応じて、短い英文・番号付きリスト・YAML・列名付きCSV・疑似コードを選ぶ。[Notation技法の標準書式とセーブ互換仕様の例](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md)
