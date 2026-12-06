@@ -1,8 +1,8 @@
 # Workの連絡と作業文書
 
-- updated_at: 2026-12-06-10-49-31
+- updated_at: 2026-12-06-14-28-44
 
-Work Issueの本文から、現在の作業を再開できる文書へ直接リンクする。担当者はそこで、何を引き受けているか、何が確認できたか、誰の判断を待っているか、次に何をするかを把握する。作業の詳細は、そのWorkで担当する対象に応じて選んで開けるようにする。
+Work Issueの本文から、現在の作業を再開できる文書へ直接リンクする。Work方法論は、一件の仕事について何をどこで管理するかを定める。作業文書の書き方・読み方・原記録の保全には、その場面に該当するAODの技法を使う。[AODの技法一覧](../ai-oriented-documentation/INDEX.md)
 
 ## Work Issueの本文に書くこと
 
@@ -18,26 +18,33 @@ Work Issueの本文から、現在の作業を再開できる文書へ直接リ�
 
 ## Workドキュメントに書くこと
 
-担当者やAIが替わっても、同じ版の文書から一件のWorkを引き継げるよう、管理用リポジトリの `documents/works/<work-type>/<work-name>/` を次のように構成する。
+担当者やAIが替わっても、同じ版の文書から一件のWorkを引き継げるよう、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に作業文書を置く。直下の `INDEX.md` にはWork Identity、目的、達成条件と共通の前提を読み先の判断に必要な範囲で示す。対象範囲の詳細や条件ごとの判断理由は、該当する `context/` の本文に置く。
 
-```text
-INDEX.md            Workの目的と範囲、現在地とコンテキストへの入口
-STATE.md            現在地と次の作業。引継ぎ時に開く
-context/            Work固有の知識をフォルダで構造化し、ラベルから辿れるようにする
-records/            当時の発言や資料の原記録
+座標ずれを直すWorkの `INDEX.md` なら、Work Issueから来たAIに次の入口を示せる。
+
+```markdown
+# fix/character-position
+
+- updated_at: 2026-12-06-10-00-00
+
+Correct the enemy's landing position on the reported step. The displayed feet must match the collision position immediately after landing.
+
+- [State](STATE.md) — Verified scenes, remaining checks and the next action.
+- [Context](context/INDEX.md) — Coordinate conventions and decisions about the affected scenes.
+- [Records](records/INDEX.md) — Original reports, test output and the discussion that set the scope.
 ```
-
-**`INDEX.md`** にWork Identity、目的、達成条件、全員の判断に影響する前提を記す。Work Issueの入口リンクはここを指す。現在地は `STATE.md` へ、Work固有の知識は最初のラベル一覧 `context/INDEX.md` へ案内する。セーブスロットを追加するWorkなら、「既存プレイヤーが以前のセーブから続行できること」という全体の達成条件はここで把握できる。
 
 **`STATE.md`** に確認済みの結果、残件、誰に何を依頼しているか、次に行う作業を書く。返答が得られたら結論を該当箇所に反映し、確認待ちの項目を外す。たとえば「旧形式のセーブで初回読み込みを確認する」が済んだら、確認した版と結果を示し、次の作業に更新する。入口には再開時の読み先を示せば、進捗の変更は一か所で共有できる。
 
 **`context/`** には、Work固有の前提・判断・未決事項を置く。本文から、その判断に関係する既存のプロジェクト仕様や原記録の該当箇所を参照できるようにする。
 
-Gitで共有する版を更新したら、後任にその版と次の作業を伝える。判断の経緯や特定の発言を確かめる場合は、該当する文書から原記録を辿る。[担当交代時の共有](LIFECYCLE.md)
+AIが使う作業文書の正本にはNotation技法を適用する。索引、`STATE.md`、判断に使う `context/` の文書にはVersioning技法で版を示す。たとえば達成条件をプロジェクトの仕様書に基づいて変更した場合、判断を記す作業文書には仕様書への参照と参照時の `updated_at` を残す。Gitで共有する版を更新したら、後任にその版と次の作業を伝える。[Notation技法](../ai-oriented-documentation/TECHNIQUE-NOTATION.md)・[Versioning技法](../ai-oriented-documentation/TECHNIQUE-VERSIONING.md)・[担当交代時の共有](LIFECYCLE.md#担当が替わるときに引き継ぐ)
+
+人が進捗を尋ねたら、AIは作業文書から要点を伝える。文書群の全文を日本語版として提供する場合は、Translation技法に従う。[Translation技法](../ai-oriented-documentation/TECHNIQUE-TRANSLATION.md)
 
 ## コンテキストを構造化し、ラベルから読む
 
-Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適用する。作業文書の入口から `context/INDEX.md` へ案内し、各階層では子技法であるLabel技法を用いて、文書や子フォルダが扱うWork固有の知識の範囲を示す。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[NAVIGATION技法](../ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)
+Work直下と、その中で文書をまとめる各フォルダにはNAVIGATION技法を適用する。`context/INDEX.md` では直下の文書や子フォルダについて、そこで得られる知識の範囲をLabel技法で示す。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[NAVIGATION技法](../ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Label技法](../ai-oriented-documentation/TECHNIQUE-LABEL.md)
 
 ## Work Recordsに原記録を保存する
 
@@ -45,13 +52,13 @@ Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適
 
 Work方法論は、取り込み回の配置に `records/<thread-name>/YYYY-MM-DD-NN-<short-name>/` を採用する。日付は取り込み日、連番はそのスレッドの同日分を `01` から数え、末尾にその回の内容を表す短い英語名を付ける。各回はAODの階層例に従い、出典と範囲に `RECORD.md`、対話に `DIALOGUE.md`、資料に `files/` を使う。[採用したAODの階層例](../ai-oriented-documentation/TECHNIQUE-RECORDS.md#旧セーブの互換性を追うthreadの例)
 
-たとえば検証対象を広げた場合、当時の提案から合意までの対話と変更前のIssue本文を原記録として残せる。現在の達成条件と変更理由を整理した説明は作業文書に書き、必要な原記録をそこから辿れるようにする。
+記録者が書く索引や出典・収録範囲の注記にはNotation・Versioningを適用する。収録する対話や検証出力は当時の表現・形式を保つ。[RECORDS技法の原記録保全](../ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)
 
 ## Work Issueの本文を更新する
 
-本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の判断に必要な条件や留保は残し、役割を終えた文言や撤回済みの案は現行本文から取り除く。[RTCのNALとPositive-first](../../dev-philosophy/rtc/NAL.md)
+本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の契約と必要な留保を直接示す。撤回した条件への言及を残すかはComposition技法のNALの規則に従う。[Composition技法](../ai-oriented-documentation/TECHNIQUE-COMPOSITION.md#否定不採用撤回を本文に残す場合)
 
-変更履歴はWorkドキュメントで管理する。以前の約束を後から確かめられるよう、履歴として必要な旧本文は書き換え前に保存し、変更理由は作業文書で説明し、根拠となった合意の原文をWork Recordsに残す。たとえば対象範囲を見直した議論なら、`records/scope-review/2026-12-04-01-scope-revision/files/` に当時のIssue本文を保存し、その回の `RECORD.md` にIssueの所在と取得時点を記す。終了後もWork Issueは同じ作業文書の入口を指し、そこから成果と履歴を辿れるようにする。[Work終了時の保存確認](LIFECYCLE.md)
+Gitで管理する作業文書の改訂はHistory技法に従い、旧版をGitの履歴から辿れるようにする。GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前にWork Recordsに取り込む。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を見直した議論なら、`records/scope-review/2026-12-04-01-scope-revision/files/` に当時のIssue本文を保存し、その回の `RECORD.md` にIssueの所在と取得時点を記す。終了後もWork Issueの入口から成果と履歴を辿れるようにする。[History技法](../ai-oriented-documentation/TECHNIQUE-HISTORY.md)・[Work終了時の保存確認](LIFECYCLE.md#成果を確かめ仕事を終える)
 
 ## コメントで伝えること
 

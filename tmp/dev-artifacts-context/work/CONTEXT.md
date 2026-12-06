@@ -4,6 +4,8 @@
 
 ## 現在の再開地点
 
+Work方法論の文書運用には、行為が該当する場面でAODを使う。Work側では一件一Issue、作業文書の配置、現在地と原記録の書き分けを定める。Work直下の索引の記入例、Gitの改訂履歴と当時のIssue本文の保存の使い分けは作業文書の本文にある。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Workの連絡と作業文書](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md)・[Work方法論の用語集](../../../documents/knowledge/canon/dev-methodology/work/glossary/INDEX.md)
+
 2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 2026-12-02時点で、Workドキュメントの主な読み手をAIとし、人間への説明は求められたときにAIがまとめる方針を確認した。AIはWork直下の `INDEX.md` から、作業の再開なら `STATE.md`、知識の探索なら `context/INDEX.md` を開く。各階層の `INDEX.md` には直下の子の名前・知識の範囲・参照先を示す。未知の問いでも、必要な子索引と本文を選び、複数の領域にまたがる場合は両方を辿れる。情報の所在や範囲を変えた際は、対応する索引も更新する。[確定した共通仕様](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
