@@ -1,6 +1,7 @@
 # Rebuild context
 
-- updated_at: 2026-12-07-02-38-24
+- updated_at: 2026-12-07-02-44-35
 
+- [SERA in the rebuild](philosophy/INDEX.md) — The governing criteria for branch decisions and the adoption status of the philosophy texts.
 - [Distribution](distribution/INDEX.md) — What the author maintains and what a recipient AI receives.
-- [Applying the methodologies](self-application/INDEX.md) — Where to put a Work-specific decision, a change to a methodology or the original exchange behind it.
+- [Applying the methodologies](self-application/INDEX.md) — Where decisions belong and how to resume work on AOD or Work with their current and provisional rules.

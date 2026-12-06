@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-02-38-24
+- updated_at: 2026-12-07-02-45-13
 
 ## Current position
 
@@ -8,6 +8,6 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Next decision
 
-Agree with the author which methodologies the first pack will cover and which recipient activities it must support. AOD and Work have canon texts and are candidates. Record the selection in the Work contract and use the selected texts to identify the dependencies the pack must carry. [Distribution boundary](context/distribution/INDEX.md)
+Agree with the author which methodologies the first pack will cover and which recipient activities it must support. AOD and Work have canon texts and are candidates. Record the selection in the Work contract and use the selected texts to identify the dependencies the pack must carry. [Distribution boundary](context/distribution/INDEX.md) · [Decisions affecting AOD and Work selection](context/self-application/INDEX.md)
 
 Pack preparation and the check from a recipient project's perspective are pending. When a pack is available, capture the version checked and what an AI could do from that pack alone.

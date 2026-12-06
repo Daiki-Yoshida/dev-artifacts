@@ -1,8 +1,10 @@
 # Work方法論の作業コンテキスト
 
+再構成Workでこの方法論の検討を再開するときは[Work側の判断と読み先](../../../documents/works/refactor/rebuild-dev-artifacts/context/self-application/WORK.md)を使う。以下はWork制定前からの検討メモ。
+
 [dev-artifacts 全般の作業コンテキスト](../CONTEXT.md)に、この方法論にも適用するSERA開発哲学と、方法論に共通する執筆方針がある。
 
-## 現在の再開地点
+## 当時の再開地点
 
 Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新・CloseはWORK-ISSUE、作業文書の配置と運用はWORK-DOCUMENTSが担う。その子技法WORK-CONTEXTは、一件のWorkに固有の知識を整理し、参照・更新するために使う。原記録の保存にはAOD方法論のRECORDS技法を使う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
 

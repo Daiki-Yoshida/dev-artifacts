@@ -1,5 +1,5 @@
 # Distribution context
 
-- updated_at: 2026-12-07-02-38-24
+- updated_at: 2026-12-07-02-45-13
 
-- [Pack boundary](PACK-BOUNDARY.md) — Sources, audience, and what the first pack must carry for use outside this repository.
+- [Pack boundary](PACK-BOUNDARY.md) — Sources, audience, and the first pack’s required context and the baseline for comparing earlier distributions.

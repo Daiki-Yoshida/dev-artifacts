@@ -1,14 +1,16 @@
 # dev-artifacts 全般の作業コンテキスト
 
-この対話を再開するためのローカル作業メモ。2026-11-30 時点。対象は `Daiki-Yoshida/dev-artifacts` の `refactor/rebuild-dev-artifacts`（push済みの先頭 `5ded7a6`）。旧構成との比較には、再構成開始直前の `main`（`8b466a6`）を使った。
+現在の再開地点は[再構成Workの状態](../../documents/works/refactor/rebuild-dev-artifacts/STATE.md)、設計判断の前提は[Workコンテキストの索引](../../documents/works/refactor/rebuild-dev-artifacts/context/INDEX.md)に記す。
 
-Work方法論の検討は、[Work方法論の作業コンテキスト](work/CONTEXT.md)から再開する。
+## Work制定前のメモ
+
+当時のローカル作業メモ。2026-11-30 時点。対象は `Daiki-Yoshida/dev-artifacts` の `refactor/rebuild-dev-artifacts`（push済みの先頭 `5ded7a6`）。旧構成との比較には、再構成開始直前の `main`（`8b466a6`）を使った。
+
+当時のWork方法論の検討は[作業メモ](work/CONTEXT.md)にある。
 
 ユーザーへの説明では、仕組みが属する方法論、対象、適用する場面を示す。たとえば「AOD共通のLabelの書式」と「AODのRECORDSで会話を取り込むときにLabelを置く階層」は、話題を移す際にどちらの話かを明示する。
 
 AI指向文書運用方法論（`ai-oriented-documentation`）は、内容がある程度固まった段階で、このリポジトリ自身の文書とAIの作業コンテキストにも適用する。制定時からこれらの利用場面を考慮する。[専用コンテキストの自己適用方針](ai-oriented-documentation/CONTEXT.md#自分たちの文書にも適用する方針)
-
-再構成Workの現在地と残件は[Workの再開地点](../../documents/works/refactor/rebuild-dev-artifacts/STATE.md)を参照する。
 
 ## dev-artifacts が果たす目的
 
