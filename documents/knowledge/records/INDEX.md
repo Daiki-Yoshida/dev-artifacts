@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-06-14-22-16
+- updated_at: 2026-12-07-02-17-05
 
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
@@ -38,7 +38,7 @@ Original discussions and source materials preserved for later reference. Choose 
 - [Common methodology rules](dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, and the choice of the term "開発技法".
 - [Verifying contracts and outcomes](dev-methodology-contract-and-outcome-verification/INDEX.md) — How to check both contract compliance and fulfillment of requirements when adopting a design principle.
 - [Project root writes](dev-methodology-project-root-write-boundary/INDEX.md) — Design proposal on the permitted write boundary and alternatives that fit within it.
-- [Rebuilding the Work methodology](dev-methodology-work/INDEX.md) — Development of Work Identity and responses to divergence, followed by issues, Work Records and work documents for AI.
+- [Rebuilding the Work methodology](dev-methodology-work/INDEX.md) — Development of Work Identity, responses to divergence, Work Issues and documents, shared context, and the procedure for closing a Work.
 - [Sharing Work context](dev-methodology-work-context-sharing/INDEX.md) — When to keep context locally and when to publish it to GitHub for other AI agents on a project.
 - [Early Work methodology drafts](dev-methodology-work-draft/INDEX.md) — From the proposal for an independent methodology to the detail and prior knowledge needed for a first-time reader to apply it.
 - [YAGNI and Encapsulation Horizon](dev-methodology-yagni-and-encapsulation-horizon/INDEX.md) — Discussion and contemporary records on the scope of the two guidelines.
