@@ -4,7 +4,7 @@
 
 ## 現在の再開地点
 
-Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新はWORK-ISSUE、作業文書の配置と運用はWORK-DOCUMENTSが担う。その子技法WORK-CONTEXTは、一件のWorkに固有の知識を整理し、参照・更新するために使う。原記録の保存にはAOD方法論のRECORDS技法を使う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
+Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新・CloseはWORK-ISSUE、作業文書の配置と運用はWORK-DOCUMENTSが担う。その子技法WORK-CONTEXTは、一件のWorkに固有の知識を整理し、参照・更新するために使う。原記録の保存にはAOD方法論のRECORDS技法を使う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
 
 2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は索引の配置先と、達成条件・進捗・原記録の置き場所を定める。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md)
 
@@ -30,7 +30,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **コンテキストの構造と運用。** 各WorkはSERA哲学に従って、`context/` 内の情報をどう分割・統合するか、フォルダ・本文ファイル・ラベルをどう名付けるかを決める。方法論で共有するのは、知識をフォルダで構造化し、フォルダと文書のラベルを本文より先に提示し、AIが必要な範囲だけ取得できるようにする運用である。知識の範囲や所在を変えたら案内も更新する。`context/` 自体とその配下の各フォルダに `INDEX.md` を置くことは共通規則である。AIがフォルダを探索するときはこの索引を先に読み、直下のラベルから次の参照先を選ぶ。[コンテキストの共通仕様](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md)
 
-**WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。
+**WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。Workの終了時は、成果の確認、必要な引継ぎ、作業文書の整理を済ませ、最後にその専用Issueを閉じる。[Workの終了手順](../../../documents/knowledge/canon/dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える)
 
 **Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を使い、原記録はその直下の `records/` に置く。終了後もWorkドキュメントが必要ならそのまま残す。不要なら、手順2で必要な資料を反映したうえで、原記録だけをリポジトリ本体の `records/works/<work-type>/<work-name>/` に移管し、残りの作業文書は削除する。[終了後の移管・削除](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了後に作業文書を削除する)保存と参照には[AOD方法論のRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md)を使う。現在の判断と経緯の説明は作業文書に置く。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
 
