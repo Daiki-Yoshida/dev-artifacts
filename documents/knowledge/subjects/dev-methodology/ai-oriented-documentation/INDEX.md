@@ -11,8 +11,8 @@ AOD方法論はGitを必須の依存先とし、対象の文書をGitリポジ�
 - [NAVIGATION技法](TECHNIQUE-NAVIGATION.md) — 文書フォルダの `INDEX.md` の配置・書き方・使い方・更新。子の文書フォルダや添付資料の置き場を案内し、参照先や記述先を選ぶ方法を確認できる。
   - [Label技法](TECHNIQUE-LABEL.md) — NAVIGATIONの子技法。対象の内容を知る前に、その存在と、そこで得られる情報を伝えるラベルの書き方・提示・照合・更新。
 - [Glossary技法](TECHNIQUE-GLOSSARY.md) — ある文脈で共有する用語を制定するときの手順。用語集の推奨配置と用途別に分ける条件、一項目の書き方、別の主体が定義を使えるかの確認、改名や意味の変更を扱う。
-- [Notation技法](TECHNIQUE-NOTATION.md) — AI向けの開発文書の正本を書くときの標準書式。英語・Markdownを既定とし、理由・手順・階層・一覧・条件分岐に応じて本文の記法を選ぶ。
-- [Translation技法](TECHNIQUE-TRANSLATION.md) — 索引を含む文書群を同じ構造で全文翻訳する。日本語版の配置、正本との照合、AIの参照範囲を定める。
+- [Notation技法](TECHNIQUE-NOTATION.md) — AI向けの正本を書くときの標準書式。英語・Markdownを既定とし、実物と照合する文字列の示し方と、節の目的に応じた記法の選び方を定める。
+- [Translation技法](TECHNIQUE-TRANSLATION.md) — 索引を含む文書群を同じ構造で全文翻訳する。訳文での外部表記の保持、日本語版の配置、正本との照合、AIの参照範囲を定める。
 - [Versioning技法](TECHNIQUE-VERSIONING.md) — 仕様書や運用手順の版をファイル先頭の最終編集時刻で示す。編集時の更新手順と、判断時に参照した版の記録方法を扱う。
 - [History技法](TECHNIQUE-HISTORY.md) — 現行文書を改訂するとき、旧版をGitに保全し、役割を終えた記述を本文から取り除く手順。過去の事実を本文に明示する条件と、旧版の参照方法を扱う。
 - [RECORDS技法](TECHNIQUE-RECORDS.md) — どんな文書にも導入できる。後の自分や他の主体が当時の経過に立ち返れるよう、対話の原文や資料の当時の版をリポジトリで保管し、参照する方法を定める。
