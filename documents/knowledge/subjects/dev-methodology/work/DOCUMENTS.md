@@ -35,13 +35,13 @@ Gitで共有する版を更新したら、後任にその版と次の作業を�
 
 ## コンテキストを構造化し、ラベルから読む
 
-Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適用する。作業文書の入口から `context/INDEX.md` へ案内し、各階層では子技法であるLabel技法を用いて、文書や子フォルダが扱うWork固有の知識の範囲を示す。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[NAVIGATION技法](../ai-oriented-documentation/NAVIGATION.md)
+Workごとの `context/` の索引には、AOD方法論のNAVIGATION技法を適用する。作業文書の入口から `context/INDEX.md` へ案内し、各階層では子技法であるLabel技法を用いて、文書や子フォルダが扱うWork固有の知識の範囲を示す。本文やフォルダの名前と分割・統合の境界は、そのWorkを担う主体がSERA哲学に従って決める。[NAVIGATION技法](../ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)
 
 ## Work Recordsに原記録を保存する
 
-**Work Recordsには、一件のWorkの発言・資料・検証出力を保存するために、AOD方法論のRECORDS技法を適用する。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/records/` に置き、Workの終了後も同じ場所で保管する。取り込む範囲の決定、原記録の保存と照合には、[AODの取り込み手順](../ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)を用いる。
+**Work Recordsには、一件のWorkの発言・資料・検証出力を保存するために、AOD方法論のRECORDS技法を適用する。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/records/` に置き、Workの終了後も同じ場所で保管する。取り込む範囲の決定、原記録の保存と照合には、[AODの取り込み手順](../ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を用いる。
 
-Work方法論は、取り込み回の配置に `records/<thread-name>/YYYY-MM-DD-NN-<short-name>/` を採用する。日付は取り込み日、連番はそのスレッドの同日分を `01` から数え、末尾にその回の内容を表す短い英語名を付ける。各回はAODの階層例に従い、出典と範囲に `RECORD.md`、対話に `DIALOGUE.md`、資料に `files/` を使う。[採用したAODの階層例](../ai-oriented-documentation/RECORDS.md#旧セーブの互換性を追うthreadの例)
+Work方法論は、取り込み回の配置に `records/<thread-name>/YYYY-MM-DD-NN-<short-name>/` を採用する。日付は取り込み日、連番はそのスレッドの同日分を `01` から数え、末尾にその回の内容を表す短い英語名を付ける。各回はAODの階層例に従い、出典と範囲に `RECORD.md`、対話に `DIALOGUE.md`、資料に `files/` を使う。[採用したAODの階層例](../ai-oriented-documentation/TECHNIQUE-RECORDS.md#旧セーブの互換性を追うthreadの例)
 
 たとえば検証対象を広げた場合、当時の提案から合意までの対話と変更前のIssue本文を原記録として残せる。現在の達成条件と変更理由を整理した説明は作業文書に書き、必要な原記録をそこから辿れるようにする。
 

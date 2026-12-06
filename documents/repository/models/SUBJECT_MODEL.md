@@ -1,18 +1,20 @@
 # Subject model
 
-- updated_at: 2026-12-06-08-12-35
+- updated_at: 2026-12-06-09-36-47
 
 A subject organizes knowledge from records into a standalone Japanese Markdown document about one topic in development philosophy or methodology. Preserve what was said, why, under which conditions and with what force. The record preserves the original exchange and its history.
 
 Organization is the primary purpose. Rephrase, reorder or select material to the extent needed to organize it. Give a topic the space needed to explain it. Select context for a consuming AI and reduce token cost when deriving `artifacts/`. A distributed methodology must let an AI judge applicability at its entry point and labels, then reach the relevant instructions within the pack.
 
-## Structure
+## Structure and naming
 
-Under `documents/knowledge/subjects/`:
+This section is the canonical reference for folder layout and document naming under `documents/knowledge/subjects/`. When adding or changing a convention, specify which subjects and document types it covers.
 
 - `INDEX.md` introduces development philosophy as the governing values and judgment criteria, and methodology as their practical application to a specific responsibility.
 - `dev-philosophy/` holds SERA's index, the meanings and relationships of its four philosophies, and their naming. The index routes in order to `scb/`, `eic/`, `rtc/`, `ajf/`. Each has its own folder and index.
 - `dev-methodology/` introduces methodologies and their common application principles. Name each methodology folder by what it achieves, its conditions of use and its responsibility. Its entry label identifies the activity it applies to and what it governs so a reader can decide whether to open it.
+
+In the AOD subject folder, name each technique document `TECHNIQUE-<NAME>.md`, using the uppercase English technique name. For example, the History technique is in `TECHNIQUE-HISTORY.md`.
 
 Within a philosophy or methodology, group material needed to answer the same question. Separate topics that can usefully be understood independently. The index identifies which questions each document addresses.
 

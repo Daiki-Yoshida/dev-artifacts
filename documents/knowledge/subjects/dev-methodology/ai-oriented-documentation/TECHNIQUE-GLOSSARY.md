@@ -22,7 +22,7 @@ documents/
     └── inventory.md
 ```
 
-用語集を置いた階層の `INDEX.md`（上の例では `documents/INDEX.md`）から、用語集の入口 `glossary/INDEX.md` を案内する。用語集の入口には、直下の各ファイルでどの文脈の語を引けるかを書く。文脈がさらに分かれたときは、その範囲を子フォルダにまとめて子の索引へ案内できる。[階層索引の運用](NAVIGATION.md)
+用語集を置いた階層の `INDEX.md`（上の例では `documents/INDEX.md`）から、用語集の入口 `glossary/INDEX.md` を案内する。用語集の入口には、直下の各ファイルでどの文脈の語を引けるかを書く。文脈がさらに分かれたときは、その範囲を子フォルダにまとめて子の索引へ案内できる。[階層索引の運用](TECHNIQUE-NAVIGATION.md)
 
 ```markdown
 # 用語集

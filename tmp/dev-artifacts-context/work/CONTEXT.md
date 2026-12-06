@@ -4,7 +4,7 @@
 
 ## 現在の再開地点
 
-2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 2026-12-02時点で、Workドキュメントの主な読み手をAIとし、人間への説明は求められたときにAIがまとめる方針を確認した。AIはWork直下の `INDEX.md` から、作業の再開なら `STATE.md`、知識の探索なら `context/INDEX.md` を開く。各階層の `INDEX.md` には直下の子の名前・知識の範囲・参照先を示す。未知の問いでも、必要な子索引と本文を選び、複数の領域にまたがる場合は両方を辿れる。情報の所在や範囲を変えた際は、対応する索引も更新する。[確定した共通仕様](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
@@ -24,7 +24,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。
 
-**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。Work Recordsはdev-artifactsの原記録と同じ役割を担い、当時の発言や資料を原文のまま各Workの `records/` に保存する。現在の判断と経緯の説明は作業文書に置く。終了後も原記録を同じ場所に保管し、移管しない。原記録の取り込みには[AODのRECORDS技法](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)を適用する。取り込み回の正確な書式とファイル構成は[Work方法論が採用した配置](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#work-recordsに原記録を保存する)で確認する。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
+**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。Work Recordsはdev-artifactsの原記録と同じ役割を担い、当時の発言や資料を原文のまま各Workの `records/` に保存する。現在の判断と経緯の説明は作業文書に置く。終了後も原記録を同じ場所に保管し、移管しない。原記録の取り込みには[AODのRECORDS技法](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を適用する。取り込み回の正確な書式とファイル構成は[Work方法論が採用した配置](../../../documents/knowledge/subjects/dev-methodology/work/DOCUMENTS.md#work-recordsに原記録を保存する)で確認する。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
 
 **Work Issue本文の合意事項。** 必須項目はWork Identityと目的、達成条件、Workドキュメントの入口リンク一つ。報告Issueを起点とした場合はその参照を添え、範囲や制約は契約の意味に関わる場合に示す。引き受けた内容や参照先が変わったら本文を書き換える。日々の進捗や更新履歴はWorkドキュメントに残す。
 

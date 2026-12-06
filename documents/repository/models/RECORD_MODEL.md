@@ -1,8 +1,8 @@
 # Records in DevArtifacts
 
-- updated_at: 2026-12-06-08-43-50
+- updated_at: 2026-12-06-09-28-16
 
-Use AOD to select the thread and scope, capture and verify the sources, and report the intake. For a new intake, open the records index and use the repository conventions below. [AOD intake procedure](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む) · [DevArtifacts records index](../../knowledge/records/INDEX.md)
+Use AOD to select the thread and scope, capture and verify the sources, and report the intake. For a new intake, open the records index and use the repository conventions below. [AOD intake procedure](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む) · [DevArtifacts records index](../../knowledge/records/INDEX.md)
 
 ## Threads and intakes
 
@@ -12,4 +12,4 @@ Create the intake under `documents/knowledge/records/<thread-name>/YYYY-MM-DD-NN
 
 ## Captured folders and editorial notes
 
-Preserve each captured folder with its original structure, indexes and links. Keep editorial links and new catalogs outside the captured material and link catalogs from the intake index. In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. Correct a transcription error in captured text only after checking the original.
+Preserve each captured folder with its original structure, indexes and links. Keep editorial links and new catalogs outside the captured material and link catalogs from the intake index. Write the indexes and provenance notes created for the intake in Japanese Markdown. In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. Correct a transcription error in captured text only after checking the original.

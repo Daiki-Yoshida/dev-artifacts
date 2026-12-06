@@ -1,18 +1,18 @@
 # 知識の保守に関する用語
 
-- updated_at: 2026-12-06-08-43-50
+- updated_at: 2026-12-06-09-28-16
 
 ## 原記録
 
-AODのRECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[原記録の保全](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../models/RECORD_MODEL.md)
+AODのRECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[原記録の保全](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../models/RECORD_MODEL.md)
 
 ## 記録スレッド
 
-AODのRECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../models/RECORD_MODEL.md#スレッドと取り込み回)
+AODのRECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../models/RECORD_MODEL.md#スレッドと取り込み回)
 
 ## 取り込み回
 
-AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../models/RECORD_MODEL.md#スレッドと取り込み回)
+AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../models/RECORD_MODEL.md#スレッドと取り込み回)
 
 ## 主題別本文
 
