@@ -10,7 +10,7 @@
 
 ## Gitへの依存とVersioning技法
 
-AOD方法論の共通前提はGit。GitHubはその機能を利用する場面で依存する。[AODの入口](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)
+AOD方法論の共通前提はGit。GitHubはその機能を利用する場面で依存する。[AODの依存先](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/AOD.md#依存先)
 
 2026-12-06、現行版の最終編集時刻を置く場所は、そのファイルのタイトル直後の `updated_at` に統一した。誤字修正も含め、編集した時点の日本標準時（JST、UTC+09:00）を `YYYY-MM-DD-HH-mm-ss` で記録する。Versioning技法とLabel技法は、それぞれ独立して適用できる。検索や直接リンクから来た読み手にも、本文を開いた時点で版が分かる。[Versioning技法の仕様と例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
 
@@ -42,9 +42,11 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 
 ## 階層索引が案内する範囲（採用）
 
-索引は、その階層の主題を示す見出し、境界が曖昧な場合の範囲説明、直下の項目を選び分けられるラベルの順に書く。セーブ管理とUIの境界は親索引で示し、対応可否と移行手順は子索引のラベルで区別する例を採用した。[親索引と子索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#セーブ管理の親索引と子索引の記入例)
+索引は、その階層の主題を示す見出し、境界が曖昧な場合の範囲説明、直下の項目を選び分けられるラベルの順に書く。主題の詳しい定義や規則・手順は本文が担い、索引は読み先・記述先を選ぶための情報に絞る。[索引と本文の境界](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引と本文に書く情報を分ける)
 
-AODは開発文書と、それをまとめて管理する文書フォルダに適用する。適用範囲は各フォルダの用途で判断する。文書フォルダの `INDEX.md` は直下を案内し、子も文書フォルダなら子の索引を指す。添付資料の置き場を案内する場合はフォルダ自体を指す。子の文書フォルダで扱う範囲が変われば親のラベルも更新し、直下が混み合えばSERAに従って主題のまとまりを見直す。[AODの適用範囲](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/INDEX.md)・[索引の規則](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)
+セーブ管理とUIの境界は親索引で示し、対応可否と移行手順は子索引のラベルで区別する例を採用した。[親索引と子索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#セーブ管理の親索引と子索引の記入例)
+
+AODは開発文書と、それをまとめて管理する文書フォルダに適用する。適用範囲は各フォルダの用途で判断する。文書フォルダの `INDEX.md` は直下を案内し、子も文書フォルダなら子の索引を指す。添付資料の置き場を案内する場合はフォルダ自体を指す。子の文書フォルダで扱う範囲が変われば親のラベルも更新し、直下が混み合えばSERAに従って主題のまとまりを見直す。[AODの適用範囲](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/AOD.md#適用範囲)・[索引の規則](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)
 
 Workの再開なら入口で `STATE.md` を選べる。AOD共通のナビゲーションでは、複数のフォルダを別の観点から探す用途があるとき、その用途の一覧を一つの文書として案内できる。
 
