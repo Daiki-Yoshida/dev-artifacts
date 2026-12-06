@@ -1,6 +1,6 @@
 # WORK-ISSUE開発技法
 
-- updated_at: 2026-12-06-14-39-38
+- updated_at: 2026-12-06-14-46-18
 
 **Work Issueは、一件のWorkに一つ対応する専用のGitHub Issueである。** WORK-ISSUE開発技法は、Workを立てたときにその窓口を用意し、担当が替わっても現在の契約と作業文書に辿り着けるようにする方法を定める。[WORK-IDENTITY開発技法](TECHNIQUE-WORK-IDENTITY.md)・[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)
 
@@ -26,7 +26,7 @@ Workを立てるときに専用Issueを新設し、タイトルに接頭辞 `[Wo
 
 本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の契約と必要な留保を直接示す。撤回した条件への言及を残すかはComposition技法のNALの規則に従う。[Composition技法](../ai-oriented-documentation/TECHNIQUE-COMPOSITION.md#否定不採用撤回を本文に残す場合)
 
-GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前にWork Recordsに取り込む。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を見直した議論なら、`records/scope-review/2026-12-04-01-scope-revision/files/` に当時のIssue本文を保存し、その回の `RECORD.md` にIssueの所在と取得時点を記す。終了後もWork Issueの入口から成果と履歴を辿れるようにする。[Work Recordsの保存](TECHNIQUE-WORK-DOCUMENTS.md#work-recordsに原記録を保存する)・[Work終了時の保存確認](LIFECYCLE.md#成果を確かめ仕事を終える)
+GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前に、このWorkの `records/` に当時の本文を保存する。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を広げた場合、その合意と変更前のIssue本文を辿れるようにする。終了後もWork Issueの入口から成果と履歴を辿れるようにする。[AOD方法論のRECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md)・[Work終了時の保存確認](LIFECYCLE.md#成果を確かめ仕事を終える)
 
 ## コメントで伝えること
 

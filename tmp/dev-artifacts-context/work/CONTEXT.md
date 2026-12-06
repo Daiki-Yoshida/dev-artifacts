@@ -4,15 +4,15 @@
 
 ## 現在の再開地点
 
-Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新はWORK-ISSUE、作業文書とWork Recordsの管理はWORK-DOCUMENTSが担う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
+Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新はWORK-ISSUE、作業文書の配置と運用はWORK-DOCUMENTSが担う。原記録の保存にはAOD方法論のRECORDS技法を使う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
 
-2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は索引の配置先と、達成条件・進捗・原記録の置き場所を定める。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 2026-12-02時点で、Workドキュメントの主な読み手をAIとし、人間への説明は求められたときにAIがまとめる方針を確認した。AIはWork直下の `INDEX.md` から、作業の再開なら `STATE.md`、知識の探索なら `context/INDEX.md` を開く。各階層の `INDEX.md` には直下の子の名前・知識の範囲・参照先を示す。未知の問いでも、必要な子索引と本文を選び、複数の領域にまたがる場合は両方を辿れる。情報の所在や範囲を変えた際は、対応する索引も更新する。[確定した共通仕様](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 索引の配置・名称と読み書きの手順は共通規則である。各WorkがSERAに従って決めるのは、具体的な情報の分割・統合、階層の深さ、フォルダ・本文ファイル・ラベルの命名である。設計案に登場するセーブ機能のフォルダ構成は、この区別を説明する一例である。[具体的な構成例](WORK-DOCUMENTS-DRAFT.md)
 
-Work方法論の議論は、論点が変わっても同じ[記録スレッド](../../../documents/knowledge/records/dev-methodology-work/)に追記する。[初回](../../../documents/knowledge/records/dev-methodology-work/2026-11-30-01-identity-and-divergence/RECORD.md)は初稿の再構成と乖離への対処を、[今回の取り込み](../../../documents/knowledge/records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/RECORD.md)はその直後からWork Issue・Work Records・AI向け索引の議論を経て12月2日の保存依頼までを扱う。
+Work方法論の議論は、論点が変わっても同じ[記録スレッド](../../../documents/knowledge/records/dev-methodology-work/)に追記する。[初回](../../../documents/knowledge/records/dev-methodology-work/2026-11-30-01-identity-and-divergence/RECORD.md)は初稿の再構成と乖離への対処を、[今回の取り込み](../../../documents/knowledge/records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/RECORD.md)はその直後からWork Issue・原記録の置き場所・AI向け索引の議論を経て12月2日の保存依頼までを扱う。
 
 2026-11-30、旧配布版の運用を現行のWork初稿に移植した。ユーザーはこれを土台に仕様を改善したいと述べた。
 
@@ -26,7 +26,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。
 
-**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。Work Recordsはdev-artifactsの原記録と同じ役割を担い、当時の発言や資料を原文のまま各Workの `records/` に保存する。現在の判断と経緯の説明は作業文書に置く。終了後も原記録を同じ場所に保管し、移管しない。原記録の取り込みには[AODのRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を適用する。取り込み回の正確な書式とファイル構成は[Work方法論が採用した配置](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#work-recordsに原記録を保存する)で確認する。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
+**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。原記録はWorkドキュメント直下の `records/` に置き、終了後もそこで保管する。保存と参照には[AOD方法論のRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md)を使う。現在の判断と経緯の説明は作業文書に置く。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
 
 **Work Issue本文の合意事項。** 必須項目はWork Identityと目的、達成条件、Workドキュメントの入口リンク一つ。報告Issueを起点とした場合はその参照を添え、範囲や制約は契約の意味に関わる場合に示す。引き受けた内容や参照先が変わったら本文を書き換える。日々の進捗や更新履歴はWorkドキュメントに残す。
 
@@ -42,7 +42,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **見直しと乖離への対処。** いつ見直すかも、乖離を認めてどう対処するかも、その時点の主体がSERAに照らして判断する。既存の契約を保って実体を直すこと、境界を捉え直すこと、異なる欲求を別のWorkで引き受けることは、コンテキストに応じた選択の例である。[SCB「乖離と再定義」](../../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#chapter-6)・[AJF「当時の判断と、その後に分かったこと」](../../../documents/knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#change-and-continuity)
 
-**議論の経緯。** 以前は、実態を照合し、変更の範囲を判断し、結果を共有する流れをAIが手順案として提示した。座標ずれの例を通じて、対象リポジトリが増えることと、引き受ける成果が変わることの違いを検討した。その後、何を選ぶかは主体に委ね、選択後の作業を方法論で具体化する方針が定まった。仮決定の手順では、旧契約の到達点をWork Recordsに残し、改名時には旧名から現在の文書を辿れるようにしている。旧名で作成した実行環境の扱い、Work Issueのコメント書式は引き続き検討する。
+**議論の経緯。** 以前は、実態を照合し、変更の範囲を判断し、結果を共有する流れをAIが手順案として提示した。座標ずれの例を通じて、対象リポジトリが増えることと、引き受ける成果が変わることの違いを検討した。その後、何を選ぶかは主体に委ね、選択後の作業を方法論で具体化する方針が定まった。仮決定の手順では、旧契約の到達点を示す原記録をそのWorkの `records/` に残し、改名時には旧名から現在の文書を辿れるようにしている。旧名で作成した実行環境の扱い、Work Issueのコメント書式は引き続き検討する。
 
 ## 旧 documents-artifacts の配布物と移植範囲
 
@@ -51,7 +51,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 - **何を同じ仕事として追うか。** Work Identityは一つの開発目的を表す。その目的に属する変更、可変状態、ログ、成果、判断記録を、道具やリポジトリを越えて同じ仕事に結び、開始から終了まで扱う。新しいチャットやテスト実行でも同じWorkを継続できる。改称直前の版では、具体的な実装に入る前に既定のWorkを再利用するか、新規Identityについてユーザーの明示確認または既存の明示的委譲を要した。現在の方法論ではユーザーが「誰でも、いつでも立てられる」と定めている。旧配布物にIssueは相談・根拠への参照として現れるが、Work専用Issueの全件作成、接頭辞、コメント仕様を要求する記述は見当たらない。[旧配布版のWork Identity](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_IDENTITY.md)
 - **どこで作業し、何を所有するか。** AIはProject Rootでプロジェクトの規則と参加リポジトリを解決する。Work Rootの旧標準は `.worktrees/<work-type>/<work-name>/`。その `documents/` は管理用リポジトリの追跡対象で、日常の作業調整は同リポジトリの基準ブランチに反映する。隣の `<repository-selector>/` は必要なときだけ作る、そのリポジトリ自身のworktreeである。Work Identityと安定したリポジトリ識別子から対象を一貫して選べればよく、参加する全リポジトリに専用ブランチやworktreeを作る必要はない。[プロジェクトとリポジトリの所有](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORKSPACE.md)・[worktreeの適用条件](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORKTREES.md)
 - **実行環境でも帰属を保つ。** プロジェクト共有のキャッシュ・イメージ、Work専用の可変DB・ポート・ログ、一回の実行だけの出力では、帰属と寿命が異なる。並行・分離の必要に応じて専用資源を作り、作成・起動、状態確認・検証、停止、片付けの全操作で同じ資源を選ぶ。専用設定が停止時に抜けると、検証した環境が残り、別の環境に作用し得る。一つのworktreeを外しても、兄弟リポジトリやWorkの文書はそれぞれの寿命に従う。[実行時の資源の識別](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/HOST_AND_CONTAINER.md#resource-identity-and-reuse)
-- **何をもって終了するか。** 各リポジトリで変更を統合し、統合後の版で必要な検証を行い、Work全体で求めた結果を確認する。現行仕様に残る判断はその正本へ、経過を記したWork Recordsだけは管理用リポジトリの `documents/archive/works/<work-type>/<work-name>/records/` へ移す。移管先の衝突や公開失敗なら元を保持して終了を保留する。実際に作ったWork専用資源は撤去するか、用途・理由を明らかにして保持する。9月の版は終了後の作業文書をGit履歴から辿る運用で、Records専用の移管は10月に配布仕様へ加わった。[統合後の検証](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/safety/INTEGRATION_AND_CONFIRMATION.md#integration)・[終了と移管](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_LIFECYCLE.md)・[10月の配布仕様変更](https://github.com/Daiki-Yoshida/dev-artifacts/commit/f01c463)
+- **何をもって終了するか。** 各リポジトリで変更を統合し、統合後の版で必要な検証を行い、Work全体で求めた結果を確認する。現行仕様に残る判断はその正本へ、経過を記した原記録は管理用リポジトリの `documents/archive/works/<work-type>/<work-name>/records/` へ移す。移管先の衝突や公開失敗なら元を保持して終了を保留する。実際に作ったWork専用資源は撤去するか、用途・理由を明らかにして保持する。9月の版は終了後の作業文書をGit履歴から辿る運用で、Records専用の移管は10月に配布仕様へ加わった。[統合後の検証](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/safety/INTEGRATION_AND_CONFIRMATION.md#integration)・[終了と移管](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_LIFECYCLE.md)・[10月の配布仕様変更](https://github.com/Daiki-Yoshida/dev-artifacts/commit/f01c463)
 
 初稿の調査で不足していた、複数リポジトリでの帰属、Project／Work／Runの寿命、統合後の検証、記録移管・資源整理を、ユーザーの依頼で改称直前の配布版からWork本文に移植した。移植時点では、Work RootとRecordsの保存・移管先を暫定の標準としていた。旧版の実装前のOwner確認は、今回の「誰でも、いつでも立てられる」という判断に従った。移植時点ではIssueの新設条件、タイトルの接頭辞とコメント規則を未決としていた。
 

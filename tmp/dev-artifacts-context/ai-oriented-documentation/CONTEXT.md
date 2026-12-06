@@ -76,7 +76,7 @@ Workの再開なら入口で `STATE.md` を選べる。AOD共通のナビゲー�
 
 最初の問いは、**後から来たAIに何を渡せれば、情報を記録し、管理し、利用できたと言えるか**。たとえば「各フォルダに索引を置く」と決めた場面には、当時の発言、現在有効な規則、その規則を見つけるためのラベルがある。これらは同じMarkdownで書けるが、役割も、方針変更時に書き換える箇所も異なる。SERAのRTCが扱う、原本の保持と現在の読者への提示の関係を、この場面で具体化できる。[記録と真実と伝達](../../../documents/knowledge/canon/dev-philosophy/SERA.md#record)
 
-Workから引き継いだのは、問いが生まれる前に知識の範囲を短いラベルで示すこと、必要な本文や節を選んで読むこと、内容と案内を一緒に保守すること。Workの `context/` では各階層の `INDEX.md` が決定済みである。Work Identity・Issue・進捗の `STATE.md`・Work Recordsの配置はWork側が担う。これらの配置を他の文書群にも採用するかは別の判断である。
+Workから引き継いだのは、問いが生まれる前に知識の範囲を短いラベルで示すこと、必要な本文や節を選んで読むこと、内容と案内を一緒に保守すること。Workの `context/` では各階層の `INDEX.md` が決定済みである。Work Identity・Issue・進捗の `STATE.md` と原記録の `records/` の配置はWork側が担う。これらの配置を他の文書群にも採用するかは別の判断である。
 
 議論の順序案は、①記録・現行の説明・案内がそれぞれ引き受ける役割と更新条件、②役割ごとの保存・表現形式（本文のMarkdown、元の形式で保持する資料など）、③索引が必要な文書群と探索できる単位（フォルダ・ファイル・節）、④内容・参照を保守し、初見のAIが判断に利用できるかを確かめる手順。役割は検討の切り口であり、必須のファイル分類ではない。自身の文書や作業コンテキストへの適用は以下の方針に従う。
 
@@ -107,6 +107,6 @@ Gitの改称マージ `c59e474` の第一親 `9ba7a43`（2026-11-26）で、配�
 
 ## Workとの接点と現行案への示唆
 
-旧版では、一件の進行中の変更、Work文書の所有・配置・寿命はWork側にあり、プロジェクトの現行文書の構造・更新は文書管理側が担った。完了時は、将来にも効く確定事項を該当するプロジェクト文書へ反映する。改称直前のWork Recordsは開発過程の軽量な記録で、完了時に `documents/archive/works/` へ移管した。現行のWork Recordsは会話や資料の原文を当該Workの `records/` に保持する。この違いは新しい文書管理方法論からWorkを参照する際にも考慮する。[当時のWork文書と記録](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_IDENTITY.md#work-documents)・[当時の完了時の処理](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/documentation/WORKFLOW_AND_MAINTENANCE.md#work-documents-reconciliation-and-historical-records)
+旧版では、一件の進行中の変更、Work文書の所有・配置・寿命はWork側にあり、プロジェクトの現行文書の構造・更新は文書管理側が担った。完了時は、将来にも効く確定事項を該当するプロジェクト文書へ反映する。改称直前の版では開発過程を簡潔に記録し、完了時にその記録を `documents/archive/works/` へ移管した。現行のWork方法論では、AODのRECORDS技法を使い、会話や資料の原文を当該Workの `records/` に保持する。この違いは新しい文書管理方法論からWorkを参照する際にも考慮する。[当時のWork文書と記録](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/project/WORK_IDENTITY.md#work-documents)・[当時の完了時の処理](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/documentation/WORKFLOW_AND_MAINTENANCE.md#work-documents-reconciliation-and-historical-records)
 
 土台となるのは、情報の正確さを保つこと、主題の正本を明確にすること、必要な範囲へ段階的に到達できること、実体と案内を一緒に保守すること。旧版で必須だった索引は利用先プロジェクトの `documents/INDEX.md`。各階層の直下を知識の範囲付きラベルで示す仕様は現行Workで具体化した。一般化する際には、SERAを判断の基盤に、どの文書群にこのプロトコルを適用するかを決める。別途recordsに収録された「文書と記録の方法論」は、その後の草案として照合できる。[後続の草案](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/reviewed-drafts/documentation-records/INDEX.md)
