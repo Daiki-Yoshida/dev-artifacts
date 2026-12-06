@@ -1,8 +1,8 @@
 # Rebuild DevArtifacts
 
-- updated_at: 2026-12-07-02-38-24
+- updated_at: 2026-12-07-02-39-38
 
-Work Identity and branch: `refactor/rebuild-dev-artifacts`. Rebuild DevArtifacts so an AI working in another project can apply SERA and the methodologies selected for the first distribution.
+Work Identity and branch: `refactor/rebuild-dev-artifacts`. Rebuild DevArtifacts so an AI working in another project can apply SERA and the methodologies selected for the first distribution. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 ## Acceptance criteria
 
