@@ -1,10 +1,10 @@
 # 知識の保守に関する用語
 
-- updated_at: 2026-12-06-10-58-05
+- updated_at: 2026-12-06-11-54-39
 
 ## 原記録
 
-AODのRECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[取り込み元](#取り込み元)・[原記録の保全](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../models/RECORD_MODEL.md)
+AODのRECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[取り込み元](#取り込み元)・[原記録の保全](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../../../knowledge/records/RECORDS.md)
 
 ## 取り込み元
 
@@ -14,15 +14,15 @@ AODのRECORDS技法で保全した原文・原資料。日本語表記は「原�
 
 ## 記録スレッド
 
-AODのRECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../models/RECORD_MODEL.md#スレッドと取り込み回)
+AODのRECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## 取り込み回
 
-AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../models/RECORD_MODEL.md#スレッドと取り込み回)
+AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## 主題別本文
 
-原記録の知識を主題に沿って整理し、独立して理解できる形にした本文。説明する主張の理由・範囲・採否を保持する。日本語では「`subjects/` の主題別本文」と呼ぶ。[主題別本文のモデル](../models/SUBJECT_MODEL.md)
+原記録の知識を主題に沿って整理し、独立して理解できる形にした本文。説明する主張の理由・範囲・採否を保持する。日本語では「`subjects/` の主題別本文」と呼ぶ。[主題別本文の編集規則](../../../knowledge/subjects/SUBJECTS.md)
 
 SCB哲学の名称（Subject / Contract / Boundary）における “subject” は、対象を捉え、定義し、判断する立場である「主体」を指す。[SCBにおける主体](../../../knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d2-1)
 
@@ -44,6 +44,6 @@ DevArtifactsの配布物を受け取って使うプロジェクト。そのAIが
 
 ## 文書フォルダ
 
-開発文書を主題ごとに整理するフォルダ。AODでは、その直下にある対象を案内する `INDEX.md` を置く。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引を配置し直下の対象を案内する)・[収録したフォルダの扱い](../models/RECORD_MODEL.md#収録したフォルダと編集者による注記)
+開発文書を主題ごとに整理するフォルダ。AODでは、その直下にある対象を案内する `INDEX.md` を置く。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引を配置し直下の対象を案内する)・[収録したフォルダの扱い](../../../knowledge/records/RECORDS.md#captured-folders-and-editorial-notes)
 
 - `document folder` / `文書フォルダ`

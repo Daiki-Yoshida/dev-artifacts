@@ -1,10 +1,10 @@
 # Knowledge maintenance terms
 
-- updated_at: 2026-12-06-10-58-05
+- updated_at: 2026-12-06-11-54-39
 
 ## Record
 
-An original preserved under AOD RECORDS. Japanese: 原記録. [Intake source](#intake-source) · [Source preservation](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ) · [DevArtifacts record conventions](../models/RECORD_MODEL.md)
+An original preserved under AOD RECORDS. Japanese: 原記録. [Intake source](#intake-source) · [Source preservation](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ) · [DevArtifacts record conventions](../../knowledge/records/RECORDS.md)
 
 ## Intake source
 
@@ -14,15 +14,15 @@ The conversation history or version of a document from which a particular intake
 
 ## Record thread
 
-The unit of continuity in AOD RECORDS. Japanese: 記録スレッド. [Thread scope](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ) · [Local thread prefixes](../models/RECORD_MODEL.md#threads-and-intakes)
+The unit of continuity in AOD RECORDS. Japanese: 記録スレッド. [Thread scope](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ) · [Local thread prefixes](../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## Intake
 
-One capture in an AOD record thread. Japanese: 取り込み回. [Scope of a capture](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む) · [Local intake names](../models/RECORD_MODEL.md#threads-and-intakes)
+One capture in an AOD record thread. Japanese: 取り込み回. [Scope of a capture](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む) · [Local intake names](../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## Subject
 
-A standalone, topic-organized account of knowledge from records. It preserves the reasoning, scope and status of the claims it explains. Japanese usage: `subjects/` の主題別本文. [Subject model](../models/SUBJECT_MODEL.md)
+A standalone, topic-organized account of knowledge from records. It preserves the reasoning, scope and status of the claims it explains. Japanese usage: `subjects/` の主題別本文. [Subject editing rules](../../knowledge/subjects/SUBJECTS.md)
 
 In the name of the SCB philosophy (Subject / Contract / Boundary), “subject” means the standpoint from which something is perceived, defined and judged (主体). [Subject in SCB](../../knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d2-1)
 
@@ -44,6 +44,6 @@ The document used to check or revise the current guidance. For repository mainte
 
 ## Document folder
 
-A folder that organizes development documents by topic. Under AOD it has an `INDEX.md` that guides readers to its immediate contents. Determine each child folder’s role separately. For example, the recorder maintains the index for an intake, while an index already present in a captured draft is preserved as part of that draft. [Index placement in AOD](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引を配置し直下の対象を案内する) · [Captured folders](../models/RECORD_MODEL.md#captured-folders-and-editorial-notes)
+A folder that organizes development documents by topic. Under AOD it has an `INDEX.md` that guides readers to its immediate contents. Determine each child folder’s role separately. For example, the recorder maintains the index for an intake, while an index already present in a captured draft is preserved as part of that draft. [Index placement in AOD](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引を配置し直下の対象を案内する) · [Captured folders](../../knowledge/records/RECORDS.md#captured-folders-and-editorial-notes)
 
 - `document folder` / `文書フォルダ`

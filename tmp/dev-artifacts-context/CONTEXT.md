@@ -38,8 +38,8 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ## 現ブランチで確認した仕様
 
-- **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/repository/models/RECORD_MODEL.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
-- **体系化した知識** — 上位区分は `dev-philosophy/` と `dev-methodology/`。本文・索引には原記録への参照や引用を置かず、編集・検証時に原記録と照合する。旧構成では subject から根拠の record に戻れる参照を持たせていた。[現行モデル](../../documents/repository/models/SUBJECT_MODEL.md)・[編集と検証の手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)
+- **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/knowledge/records/RECORDS.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
+- **体系化した知識** — 上位区分は `dev-philosophy/` と `dev-methodology/`。本文・索引には原記録への参照や引用を置かず、編集・検証時に原記録と照合する。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/subjects/SUBJECTS.md)・[編集と検証の手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)
 - **AI 向け配布物** — 旧版はパック全体を配り、AI は小さな索引からタスクに必要な文書を選んで読んだ。現ブランチの `artifacts/` は `.gitkeep` のみ。`install.sh` の取得元は公開中の `main`。再構成版の索引、分割単位、言語をどうするかは、この対話では未決。[旧版の配布モデル](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md)・[現ブランチの配布処理](../../install.sh)
 
 ## 開発哲学の読了範囲と、設計判断で参照する箇所
@@ -57,9 +57,9 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ユーザーは、三者の役割と、利用先のAIが参照するのは `artifacts/` だけであるという理解について「想定とほとんど相違がない」と述べた。続いて、ユーザーは以下の存在理由についても「その通り」と確認した。
 
-**確認した存在理由。** 原記録を読む順番は議論が進んだ順番であり、ある主題を理解するのに適した順番とは限らない。複数の場に分かれた定義・反論・訂正・採否を原文に照らして組み立て、哲学・方法論そのものを、特定の配布用途から独立して読める本文として持つのが `subjects/` の役割。同じ条件を変えたらなぜ答えが変わるかまで、その本文から説明できることが目安になる。ここがあれば、配布時には「どの意味が成り立つか」をその都度解釈し直さず、「このAIの作業にはそのうち何が必要か」を選べる。配布文で失われた条件と、subject作成時の解釈の誤りも別々に検証できる。[設置時のユーザー原文](../../documents/knowledge/records/legacy-format/2026-09-21-records-subjects-model/RECORD.md)・[現行の定義](../../documents/repository/models/SUBJECT_MODEL.md)・[検証手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)
+**確認した存在理由。** 原記録を読む順番は議論が進んだ順番であり、ある主題を理解するのに適した順番とは限らない。複数の場に分かれた定義・反論・訂正・採否を原文に照らして組み立て、哲学・方法論そのものを、特定の配布用途から独立して読める本文として持つのが `subjects/` の役割。同じ条件を変えたらなぜ答えが変わるかまで、その本文から説明できることが目安になる。ここがあれば、配布時には「どの意味が成り立つか」をその都度解釈し直さず、「このAIの作業にはそのうち何が必要か」を選べる。配布文で失われた条件と、subject作成時の解釈の誤りも別々に検証できる。[設置時のユーザー原文](../../documents/knowledge/records/legacy-format/2026-09-21-records-subjects-model/RECORD.md)・[現行の定義](../../documents/knowledge/subjects/SUBJECTS.md)・[検証手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)
 
-**2026-11-29 採用（records → subjects）。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/repository/models/SUBJECT_MODEL.md)・[執筆と検証の手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)に反映した。今後この作業を再開するときは、この二文書を使う。
+**2026-11-29 採用（records → subjects）。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/knowledge/subjects/SUBJECTS.md)・[執筆と検証の手順](../../documents/repository/operations/SUBJECT_ORGANIZATION.md)に反映した。今後この作業を再開するときは、この二文書を使う。
 
 この規則を定めた対話と採用時の文書は `1b09ed1` で保存した。[対話の収録範囲と採用版](../../documents/knowledge/records/subject-model-redesign/2026-11-29-01-subject-organization-rules/RECORD.md)
 

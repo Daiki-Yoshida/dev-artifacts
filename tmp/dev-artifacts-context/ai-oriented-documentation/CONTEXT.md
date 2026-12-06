@@ -60,7 +60,7 @@ Workの再開なら入口で `STATE.md` を選べる。AOD共通のナビゲー�
 
 2026-12-04、AODのRECORDSでは、thread名に「継続して追う経過」、その直下の取り込みフォルダ名に「取り込み日と、その回に実際に収めた内容」を示すと決めた。このリポジトリでは新規分に `YYYY-MM-DD-NN-<short-name>/` を使う。親の索引のLabelには、フォルダ名で識別した回から具体的に何を取得できるかを書く。[旧セーブ互換性のTreeと各索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#旧セーブの互換性を追うthreadの例)・[命名を決めた対話](../../../documents/knowledge/records/dev-methodology-ai-oriented-documentation/2026-12-04-03-intake-folder-naming/INDEX.md)
 
-2026-12-05、RECORDSの存在理由と汎用性を明文化し、dev-artifacts自身の記録にも適用した。過去のセッションや当時の版の資料をリポジトリで保全し、後の自分や別の人・AIが新しい問いから立ち返れる。既存の取り込み回も内容名で識別できる。保存版の資料に元から含まれる索引は原資料として扱う。[原記録の入口](../../../documents/knowledge/records/INDEX.md)・[このリポジトリの記録規則](../../../documents/repository/models/RECORD_MODEL.md)
+2026-12-05、RECORDSの存在理由と汎用性を明文化し、dev-artifacts自身の記録にも適用した。過去のセッションや当時の版の資料をリポジトリで保全し、後の自分や別の人・AIが新しい問いから立ち返れる。既存の取り込み回も内容名で識別できる。保存版の資料に元から含まれる索引は原資料として扱う。[原記録の入口](../../../documents/knowledge/records/INDEX.md)・[このリポジトリの記録規則](../../../documents/knowledge/records/RECORDS.md)
 
 ### 記録を始める判断と取り込み手順
 

@@ -1,10 +1,10 @@
-# 主題別本文のモデル
+# DevArtifactsの主題別本文の編集規則
 
-- updated_at: 2026-12-06-11-42-28
+- updated_at: 2026-12-06-11-54-39
 
 主題別本文は、原記録の知識を、開発哲学または開発方法論の一つの主題について独立して理解できる文書に整理する。言い換え・並べ替え・取捨選択は、整理に必要な範囲で行う。各主題を説明するために必要な長さを取る。
 
-`documents/knowledge/subjects/` で管理する全文書にVersioning技法を適用する。開発哲学・開発方法論の本文、索引、参照文書も対象とする。主題別本文と索引に使う言語・形式は、リポジトリのAOD適用方針に従う。[Versioning技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)・[主題別本文の編集](../AOD_APPLICATION.md#知識と配布)
+`documents/knowledge/subjects/` で管理する全文書にVersioning技法を適用する。開発哲学・開発方法論の本文、索引、参照文書も対象とする。主題別本文と索引に使う言語・形式は、リポジトリのAOD適用方針に従う。[Versioning技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)・[主題別本文の編集](../../repository/AOD_APPLICATION.md#knowledge-and-distribution)
 
 ## 配置と命名
 
@@ -12,7 +12,7 @@
 
 - `INDEX.md` は、開発の判断基準を求める読み手を `dev-philosophy/` へ、特定の責務に関する手順を求める読み手を `dev-methodology/` へ案内する。
 - `dev-philosophy/` は、四哲学とその関係・命名を扱う。索引は、各哲学のフォルダの索引へ `scb/`、`eic/`、`rtc/`、`ajf/` の順に案内する。
-- `dev-methodology/` の入口には、共通の適用原則と個々の方法論のラベルを置く。各方法論は、その目的・適用条件・責務に即して名付けたフォルダに置く。ラベルには、その方法論が対象とする行為と規定する範囲を示す。[開発方法論の責務と適用](../../../knowledge/subjects/dev-methodology/METHODOLOGY.md)・[Label技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-LABEL.md#ラベルに書くこと)
+- `dev-methodology/` の入口には、共通の適用原則と個々の方法論のラベルを置く。各方法論は、その目的・適用条件・責務に即して名付けたフォルダに置く。ラベルには、その方法論が対象とする行為と規定する範囲を示す。[開発方法論の責務と適用](dev-methodology/METHODOLOGY.md)・[Label技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-LABEL.md#ラベルに書くこと)
 
 AODの主題フォルダでは、各技法の本文に、技法の英語名を大文字にした `TECHNIQUE-<NAME>.md` という名前を付ける。たとえばHistory技法の本文は `TECHNIQUE-HISTORY.md` に置く。
 
@@ -29,4 +29,4 @@ AODの主題フォルダでは、各技法の本文に、技法の英語名を�
 1. **意味の重複。** 同じ意味を持つ説明を統合する。繰り返しの中で新たに表明された同意・条件・反例を保つ。
 2. **主題から完全に逸脱した情報。** 完全な余談は省く。他の主題に属する知識はその主題で整理する。一見したところ余談でも、主張の意味や限界を明らかにする内容は残す。
 
-編集者が本文を原記録と照合する。主題を理解するために必要な関係はすべて、その本文の中で説明する。主題別本文と索引には、出典パス、リンク、記録ID、発言番号を含め、原記録への参照や引用を置かない。[主題別本文を整理する手順](../operations/SUBJECT_ORGANIZATION.md)
+編集者が本文を原記録と照合する。主題を理解するために必要な関係はすべて、その本文の中で説明する。主題別本文と索引には、出典パス、リンク、記録ID、発言番号を含め、原記録への参照や引用を置かない。[主題別本文を整理する手順](../../repository/operations/SUBJECT_ORGANIZATION.md)

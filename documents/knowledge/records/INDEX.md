@@ -1,9 +1,10 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-06-10-41-56
+- updated_at: 2026-12-06-11-54-39
 
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
+- [DevArtifacts record intake rules](RECORDS.md) — Local thread names, intake paths and numbering, catalog placement and provenance notes.
 - [Legacy records](legacy-format/) — Records from the previous record management system. **Do not investigate, view, or perform any operation on this directory or its contents unless the user explicitly instructs you to do so.** This restriction also applies to repository-wide searches and bulk operations.
 
 ## Development philosophy

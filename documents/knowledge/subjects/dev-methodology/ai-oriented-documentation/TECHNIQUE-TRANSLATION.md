@@ -1,6 +1,6 @@
 # Translation技法
 
-- updated_at: 2026-12-06-10-49-31
+- updated_at: 2026-12-06-11-54-39
 
 **AOD方法論のTranslation技法は、AI向けの開発文書を、文書群の構造と各文の内容を保ったまま人間向けに全文翻訳する技法である。** 対象は仕様書、設計文書、運用手順書と、それらを案内する索引である。
 
@@ -10,7 +10,7 @@ AI向けの文書を正本とし、その言語・記法はAIによる情報の�
 
 日本語版は対象文書群の入口に `ja/` を一つ置く。正本の相対パスを `P` とすると、訳文のパスは `ja/P` である。各階層の `INDEX.md` を含む全文書に一対一で訳文を置き、ディレクトリ名・ファイル名・大文字小文字を保つ。`ja/` は翻訳の出力先とし、正本の列挙から除く。
 
-たとえば正本が `INDEX.md`、`models/INDEX.md`、`models/RECORD_MODEL.md` なら、訳文はそれぞれ `ja/INDEX.md`、`ja/models/INDEX.md`、`ja/models/RECORD_MODEL.md` になる。同じ相対パスで元の文書も特定できる。
+たとえば正本が `INDEX.md`、`operations/INDEX.md`、`operations/SUBJECT_ORGANIZATION.md` なら、訳文はそれぞれ `ja/INDEX.md`、`ja/operations/INDEX.md`、`ja/operations/SUBJECT_ORGANIZATION.md` になる。同じ相対パスで元の文書も特定できる。
 
 ## AIが参照する範囲
 
