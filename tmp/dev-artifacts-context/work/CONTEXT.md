@@ -28,7 +28,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。
 
-**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を使い、原記録はその直下の `records/` に置く。終了後もWorkドキュメントが必要ならそのまま残す。不要なら、手順2で必要な資料を反映したうえで、原記録だけをリポジトリ本体の `records/` に移管し、残りの作業文書は削除する。[終了後の移管・削除](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了後に作業文書を削除する)保存と参照には[AOD方法論のRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md)を使う。現在の判断と経緯の説明は作業文書に置く。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
+**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を使い、原記録はその直下の `records/` に置く。終了後もWorkドキュメントが必要ならそのまま残す。不要なら、手順2で必要な資料を反映したうえで、原記録だけをリポジトリ本体の `records/works/<work-type>/<work-name>/` に移管し、残りの作業文書は削除する。[終了後の移管・削除](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了後に作業文書を削除する)保存と参照には[AOD方法論のRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md)を使う。現在の判断と経緯の説明は作業文書に置く。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
 
 **Work Issue本文の合意事項。** 必須項目はWork Identityと目的、達成条件、Workドキュメントの入口リンク一つ。報告Issueを起点とした場合はその参照を添え、範囲や制約は契約の意味に関わる場合に示す。引き受けた内容や参照先が変わったら本文を書き換える。日々の進捗や更新履歴はWorkドキュメントに残す。
 

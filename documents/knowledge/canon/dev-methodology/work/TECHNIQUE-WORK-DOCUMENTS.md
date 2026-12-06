@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS開発技法
 
-- updated_at: 2026-12-06-14-59-20
+- updated_at: 2026-12-06-15-00-57
 
 **Workドキュメントは、一件のWorkの現在地・固有の知識・原記録を管理する文書群である。** WORK-DOCUMENTS開発技法は、担当者が作業を再開し、判断の根拠を辿れるように、何をどこに保存・更新するかを定める。文書群は管理用リポジトリのGitで管理し、GitHubで共有する。Work Issueの本文から、そのWorkの索引へ直接リンクする。[WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md)・[AODの技法一覧](../ai-oriented-documentation/INDEX.md)
 
@@ -39,5 +39,8 @@ Work直下と、その中で文書をまとめる各フォルダにはNAVIGATION
 ## 終了後に作業文書を削除する
 
 1. **削除前の版を確かめる。** 終了手順2で必要と判断した資料や知識がプロジェクト文書に反映され、終了時点の作業文書が共有先のGitコミットから開けることを確認する。[Workの終了手順](LIFECYCLE.md#成果を確かめ仕事を終える)
-2. **原記録を移管する。** 当該Workの `records/` に収録した原記録一式を、管理用リポジトリが原記録の保管先として定める `records/` に移す。原文・添付資料・出典・収録範囲を保ち、移管先の索引から該当するthreadと各取り込み回を辿れるようにする。移管先に同名の記録があれば双方を識別できる配置にし、移管元と照合する。移管を確認できるまでは作業文書の削除を保留する。収録した原記録がない場合は、そのまま次へ進む。[AODのRECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md)
+2. **原記録を移管する。** 管理用リポジトリの原記録の保管先を `records/` と表す。Workの `documents/works/<work-type>/<work-name>/records/` の内容を、同じWork Identityに対応する `records/works/<work-type>/<work-name>/` の直下に移す。原文・添付資料・出典・収録範囲を保ち、リポジトリ本体の索引からWorkの索引、thread、各取り込み回を順に辿れるようにする。移管先に同名の記録があれば双方を識別できる配置にし、移管元と照合する。移管を確認できるまでは作業文書の削除を保留する。収録した原記録がない場合は、そのまま次へ進む。[AODのRECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md)
+
+   たとえば `fix/character-position` の原記録の索引 `documents/works/fix/character-position/records/INDEX.md` は、移管後は `records/works/fix/character-position/INDEX.md` になる。各threadはこの索引と同じ階層に置く。
+
 3. **残りの作業文書を削除する。** `documents/works/<work-type>/<work-name>/` に残る `INDEX.md`、`STATE.md`、`context/` などは別の場所に複製せず、フォルダごと削除する。削除したパスを案内する現行の索引・文書を更新し、移管と削除とともにGitの共有先へ反映する。Work Issue本文の参照も更新する。Work Issueから終了時の版を、リポジトリ本体の索引から移管した原記録を開けることを確認する。[Work Issueの本文を更新する](TECHNIQUE-WORK-ISSUE.md#work-issueの本文を更新する)
