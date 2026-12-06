@@ -1,8 +1,8 @@
 # DevArtifactsにおける原記録
 
-- updated_at: 2026-12-06-10-41-56
+- updated_at: 2026-12-06-11-42-28
 
-スレッドと範囲の選択、原資料の収録と照合、取り込み結果の報告にはAODを使う。新しい取り込み回を作るときは、原記録の索引を開き、以下のリポジトリ固有の取り決めを使う。[AODの取り込み手順](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[DevArtifactsの原記録の索引](../../../knowledge/records/INDEX.md)
+DevArtifactsで原記録を取り込むときは、AODのRECORDS技法と、このリポジトリの取り決めを使う。[取り込み手順](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[記録スレッドの索引](../../../knowledge/records/INDEX.md)
 
 ## スレッドと取り込み回
 
@@ -12,8 +12,8 @@
 
 ## 収録したフォルダと編集者による注記
 
-収録する各フォルダは、元の構成・索引・リンクごと保存する。編集者によるリンクや新しい目録は収録した原資料の外に置き、取り込み回の索引から目録へ案内する。記録者が作成する索引・目録・出典注記にはAODのNotation技法を適用する。照合に使う引用文や識別子は原表記を保つ。[Notation技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md)
+収録したフォルダを案内する目録を追加したら、取り込み回の索引からその目録へリンクする。収録したフォルダと編集者が加える情報の扱いは、RECORDS技法に従う。[原記録の保存](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)
 
-記録を案内する索引・目録・出典注記を作成または編集したときは、そのファイルの最終編集時刻をタイトル直後の `updated_at` に記す。取り込み日と原資料の日時は、それぞれの出来事の時点を示す。 [Versioning技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
+記録者が作成する索引・目録・出典注記にNotation技法とVersioning技法を適用する。[Notation技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md)・[Versioning技法](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
 
 出典の注記では、原資料の日時と取り込み日を区別し、転記に伴う書式の変更があれば明記する。取り込み後に誤りが見つかった場合は、[AODのRECORDS技法の訂正規則](../../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#取り込み後に誤りが見つかったとき)に従う。

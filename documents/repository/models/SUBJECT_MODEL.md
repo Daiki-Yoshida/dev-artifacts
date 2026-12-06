@@ -1,24 +1,22 @@
 # Subject model
 
-- updated_at: 2026-12-06-10-49-31
+- updated_at: 2026-12-06-11-42-28
 
-A subject organizes knowledge from records into a standalone Japanese Markdown document about one topic in development philosophy or methodology. Preserve what was said, why, under which conditions and with what force. The record preserves the original exchange and its history.
+A subject organizes knowledge from records into a standalone document about one topic in development philosophy or methodology. Rephrase, reorder or select material to the extent needed to organize it. Give each topic the space needed to explain it.
 
-Organization is the primary purpose. Rephrase, reorder or select material to the extent needed to organize it. Give a topic the space needed to explain it. Select context for a consuming AI and reduce token cost when deriving `artifacts/`. A distributed methodology must let an AI judge applicability at its entry point and labels, then reach the relevant instructions within the pack.
-
-Apply AOD Versioning to every document maintained under `documents/knowledge/subjects/`, including philosophy and methodology texts, indexes and reference documents. When creating or editing a file, record its last edit time in `updated_at` immediately after the title. [Versioning](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
+Apply Versioning to every document maintained under `documents/knowledge/subjects/`, including philosophy and methodology texts, indexes and reference documents. For the language and format of subject texts and indexes, follow the repository’s AOD application policy. [Versioning](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md) · [Editing subjects](../AOD_APPLICATION.md#knowledge-and-distribution)
 
 ## Structure and naming
 
 This section is the canonical reference for folder layout and document naming under `documents/knowledge/subjects/`. When adding or changing a convention, specify which subjects and document types it covers.
 
-- `INDEX.md` introduces development philosophy as the governing values and judgment criteria, and methodology as their practical application to a specific responsibility.
-- `dev-philosophy/` holds SERA's index, the meanings and relationships of its four philosophies, and their naming. The index routes in order to `scb/`, `eic/`, `rtc/`, `ajf/`. Each has its own folder and index.
-- `dev-methodology/` introduces methodologies and their common application principles. Name each methodology folder by what it achieves, its conditions of use and its responsibility. Its entry label identifies the activity it applies to and what it governs so a reader can decide whether to open it.
+- `INDEX.md` directs readers seeking development judgment criteria to `dev-philosophy/` and those seeking procedures for a particular responsibility to `dev-methodology/`.
+- `dev-philosophy/` covers the four philosophies, their relationships and their naming. Its index links to each philosophy’s folder index in the order `scb/`, `eic/`, `rtc/`, `ajf/`.
+- The entry point in `dev-methodology/` presents the common application principles and a label for each methodology. Give each methodology a folder named for its purpose, conditions of use and responsibility. Its label identifies the activity it applies to and what it governs. [Methodology scope and application](../../knowledge/subjects/dev-methodology/METHODOLOGY.md) · [Label](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-LABEL.md#ラベルに書くこと)
 
 In the AOD subject folder, name each technique document `TECHNIQUE-<NAME>.md`, using the uppercase English technique name. For example, the History technique is in `TECHNIQUE-HISTORY.md`.
 
-Within a philosophy or methodology, group material needed to answer the same question. Separate topics that can usefully be understood independently. The index identifies which questions each document addresses.
+Within a philosophy or methodology, group material needed to answer the same question. Separate topics that can usefully be understood independently.
 
 ## Meaning and evidence
 
