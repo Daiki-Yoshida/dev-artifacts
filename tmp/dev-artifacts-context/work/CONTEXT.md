@@ -4,11 +4,11 @@
 
 ## 現在の再開地点
 
-Work方法論の文書運用には、行為が該当する場面でAODを使う。Work側では一件一Issue、作業文書の配置、現在地と原記録の書き分けを定める。Work直下の索引の記入例、Gitの改訂履歴と当時のIssue本文の保存の使い分けは作業文書の本文にある。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Workの連絡と作業文書](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md)・[Work方法論の用語集](../../../documents/knowledge/canon/dev-methodology/work/glossary/INDEX.md)
+Work固有の用語は、その対象を扱う開発技法の本文で定義する。一件の責務の命名はWORK-IDENTITY、専用Issueの作成・更新はWORK-ISSUE、作業文書とWork Recordsの管理はWORK-DOCUMENTSが担う。乖離への判断後の手順は仮決定、専用worktreeの配置と実行資源の帰属は暫定の標準である。[Work方法論の入口](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)
 
-2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、Workの `context/` が使う索引とラベルの手順を、独立したAI指向文書運用方法論（`ai-oriented-documentation`）に整理した。Work側は適用先・達成条件・進捗・Work Recordsを扱う。[共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
-2026-12-02時点で、Workドキュメントの主な読み手をAIとし、人間への説明は求められたときにAIがまとめる方針を確認した。AIはWork直下の `INDEX.md` から、作業の再開なら `STATE.md`、知識の探索なら `context/INDEX.md` を開く。各階層の `INDEX.md` には直下の子の名前・知識の範囲・参照先を示す。未知の問いでも、必要な子索引と本文を選び、複数の領域にまたがる場合は両方を辿れる。情報の所在や範囲を変えた際は、対応する索引も更新する。[確定した共通仕様](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-02時点で、Workドキュメントの主な読み手をAIとし、人間への説明は求められたときにAIがまとめる方針を確認した。AIはWork直下の `INDEX.md` から、作業の再開なら `STATE.md`、知識の探索なら `context/INDEX.md` を開く。各階層の `INDEX.md` には直下の子の名前・知識の範囲・参照先を示す。未知の問いでも、必要な子索引と本文を選び、複数の領域にまたがる場合は両方を辿れる。情報の所在や範囲を変えた際は、対応する索引も更新する。[確定した共通仕様](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 索引の配置・名称と読み書きの手順は共通規則である。各WorkがSERAに従って決めるのは、具体的な情報の分割・統合、階層の深さ、フォルダ・本文ファイル・ラベルの命名である。設計案に登場するセーブ機能のフォルダ構成は、この区別を説明する一例である。[具体的な構成例](WORK-DOCUMENTS-DRAFT.md)
 
@@ -16,21 +16,21 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 2026-11-30、旧配布版の運用を現行のWork初稿に移植した。ユーザーはこれを土台に仕様を改善したいと述べた。
 
-[Work方法論の索引](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)から、[Work Identityの制定](../../../documents/knowledge/canon/dev-methodology/work/IDENTITY.md)、[開始から実行・終了まで](../../../documents/knowledge/canon/dev-methodology/work/LIFECYCLE.md)、[作業場所とリポジトリ](../../../documents/knowledge/canon/dev-methodology/work/WORKSPACE.md)、[実行資源の帰属と寿命](../../../documents/knowledge/canon/dev-methodology/work/RESOURCES.md)、[乖離が見えたときの判断](../../../documents/knowledge/canon/dev-methodology/work/DIVERGENCE.md)を読める。引継ぎは担当交代時に、乖離への対処はその兆しが見えた時点で扱う。再チェックの時期を決めるのは主体である。
+[Work方法論の索引](../../../documents/knowledge/canon/dev-methodology/work/INDEX.md)から、[Work Identityの制定](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md)、[開始から実行・終了まで](../../../documents/knowledge/canon/dev-methodology/work/LIFECYCLE.md)、[作業場所とリポジトリ](../../../documents/knowledge/canon/dev-methodology/work/WORKSPACE.md)、[実行資源の帰属と寿命](../../../documents/knowledge/canon/dev-methodology/work/RESOURCES.md)、[乖離が見えたときの判断](../../../documents/knowledge/canon/dev-methodology/work/DIVERGENCE.md)を読める。引継ぎは担当交代時に、乖離への対処はその兆しが見えた時点で扱う。再チェックの時期を決めるのは主体である。
 
 乖離にどう対処するかは、Work Identityの初回制定と同じく、その時点の主体がSERAに基づいて判断する。この判断方針は決定済み。対処を選んだ後に何を行うかを示す三つのプロトコルは仮決定で、以下は現時点の案である。実体修正では現契約に照らした検証後に残件を更新する。契約修正では変更前の履行状況を保存し、変更の成立時に達成条件を更新してから再開する。脱皮では新しいWork Identityを定め、新旧の責務と仕掛かりの行き先を記し、再開できることを確かめて元のWorkの継続・終了を反映する。[判断後のプロトコル](../../../documents/knowledge/canon/dev-methodology/work/DIVERGENCE.md)
 
 ## ユーザーと確認した方針
 
-**コンテキストの構造と運用。** 各WorkはSERA哲学に従って、`context/` 内の情報をどう分割・統合するか、フォルダ・本文ファイル・ラベルをどう名付けるかを決める。方法論で共有するのは、知識をフォルダで構造化し、フォルダと文書のラベルを本文より先に提示し、AIが必要な範囲だけ取得できるようにする運用である。知識の範囲や所在を変えたら案内も更新する。`context/` 自体とその配下の各フォルダに `INDEX.md` を置くことは共通規則である。AIがフォルダを探索するときはこの索引を先に読み、直下のラベルから次の参照先を選ぶ。[コンテキストの共通仕様](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+**コンテキストの構造と運用。** 各WorkはSERA哲学に従って、`context/` 内の情報をどう分割・統合するか、フォルダ・本文ファイル・ラベルをどう名付けるかを決める。方法論で共有するのは、知識をフォルダで構造化し、フォルダと文書のラベルを本文より先に提示し、AIが必要な範囲だけ取得できるようにする運用である。知識の範囲や所在を変えたら案内も更新する。`context/` 自体とその配下の各フォルダに `INDEX.md` を置くことは共通規則である。AIがフォルダを探索するときはこの索引を先に読み、直下のラベルから次の参照先を選ぶ。[コンテキストの共通仕様](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 **WorkとIssueの対応。** 一つのWorkに一つのGitHub Issueを対応させる。依頼者と担当者が目的と進捗を一か所で追え、情報の錯綜を減らせることが理由である。Workを立てるときは専用のWork Issueを新設する。報告Issueは報告と記録の役割を終えたら閉じ、そこから生まれたWorkは新しいIssueで扱う。軽微な件は通常のIssueでコメント・改善・クローズまで完結できる。Work Issueのタイトル接頭辞は `[WorkIssue]` に決定した。
 
-**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。Work Recordsはdev-artifactsの原記録と同じ役割を担い、当時の発言や資料を原文のまま各Workの `records/` に保存する。現在の判断と経緯の説明は作業文書に置く。終了後も原記録を同じ場所に保管し、移管しない。原記録の取り込みには[AODのRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を適用する。取り込み回の正確な書式とファイル構成は[Work方法論が採用した配置](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#work-recordsに原記録を保存する)で確認する。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
+**Workドキュメントの配置。** 管理用リポジトリの `documents/works/<work-type>/<work-name>/` を開始から終了後まで使う。Work Recordsはdev-artifactsの原記録と同じ役割を担い、当時の発言や資料を原文のまま各Workの `records/` に保存する。現在の判断と経緯の説明は作業文書に置く。終了後も原記録を同じ場所に保管し、移管しない。原記録の取り込みには[AODのRECORDS技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を適用する。取り込み回の正確な書式とファイル構成は[Work方法論が採用した配置](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#work-recordsに原記録を保存する)で確認する。新機能の開発や文書編集もWorkに含まれるため、調査・検証を前提とする `investigation/`・`verification/` を共通構成に置く案はユーザーが退けた。Work Issueが指す `INDEX.md`、再開地点を示す `STATE.md`、用件に応じて読む `context/`、原記録の `records/` を基礎として採用した。
 
 **Work Issue本文の合意事項。** 必須項目はWork Identityと目的、達成条件、Workドキュメントの入口リンク一つ。報告Issueを起点とした場合はその参照を添え、範囲や制約は契約の意味に関わる場合に示す。引き受けた内容や参照先が変わったら本文を書き換える。日々の進捗や更新履歴はWorkドキュメントに残す。
 
-**Work Issueの本文・コメントと作業文書。** ユーザーによれば、旧運用では一件のIssueに約2,000件のコメントが集まり、AIが読み込むたびにコンテキストが破綻していた。Workの情報は用件に応じて選んで読める文書に整理し、コメントは進行状況の報告や例外的な連絡に用いる。修正や追記はIssue本文に反映し、NALを踏まえて古い文言は現行本文から除く。必要な旧版はWorkドキュメントで保存する。確認待ちは `STATE.md` に置く。主題ごとのコンテキストのファイル名は各Workで決める。[Workの連絡と作業文書](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md)
+**Work Issueの本文・コメントと作業文書。** ユーザーによれば、旧運用では一件のIssueに約2,000件のコメントが集まり、AIが読み込むたびにコンテキストが破綻していた。Workの情報は用件に応じて選んで読める文書に整理し、コメントは進行状況の報告や例外的な連絡に用いる。修正や追記はIssue本文に反映し、NALを踏まえて古い文言は現行本文から除く。必要な旧版はWorkドキュメントで保存する。確認待ちは `STATE.md` に置く。主題ごとのコンテキストのファイル名は各Workで決める。[WORK-ISSUE開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md)・[WORK-DOCUMENTS開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md)
 
 ユーザーがWorkで想定しているのは、Git・GitHubを使い、IssueとWorkドキュメントで作業単位を管理する方法である。Issueを立てる手順、接頭辞の決め方、コメントの運用仕様、Workドキュメントのフォルダ構成とパスを、担当者が同じ取り決めで運用できるところまで定めたいという意向。Issueコメントの書式は今後具体化する。
 

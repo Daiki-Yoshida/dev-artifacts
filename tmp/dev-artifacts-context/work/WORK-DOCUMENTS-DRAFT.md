@@ -1,6 +1,6 @@
 # WorkドキュメントをAIが読み書きするための設計案
 
-主な読み手は、以前の会話を持っていないAIである。後から生まれた問いにも使えるよう、このWorkで何を知り、何を決め、どこまで確かめたかをリポジトリに残す。各階層の索引名は `INDEX.md` に統一する。以下の主題の分け方と本文ファイル名は、一つのWorkでの実現例である。[AI指向文書運用方法論の共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+主な読み手は、以前の会話を持っていないAIである。後から生まれた問いにも使えるよう、このWorkで何を知り、何を決め、どこまで確かめたかをリポジトリに残す。各階層の索引名は `INDEX.md` に統一する。以下の主題の分け方と本文ファイル名は、一つのWorkでの実現例である。[AI指向文書運用方法論の共通手順](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 ## 入口には、このWorkが何を扱っているかを書く
 

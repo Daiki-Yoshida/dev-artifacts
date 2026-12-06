@@ -1,6 +1,6 @@
 # AI指向文書運用方法論の作業コンテキスト
 
-2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 ## 本文に含める内容を決めるComposition技法
 
@@ -38,8 +38,8 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 
 以下は書式と取得範囲を確かめるための例である。
 
-- [Work Issueの作成](../../../documents/knowledge/canon/dev-methodology/work/LIFECYCLE.md#仕事の入口を用意する) — 現行の手順。報告Issueを受けてWorkを立てる際の専用Issueの用意と、作業文書への接続。
-- [Work Issueの更新](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#work-issueの本文を更新する) — 現行の手順。達成条件が変わったときに書き換える本文と、旧版の保存先。
+- [Work Issueの作成](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#work-issueを新設する) — 現行の手順。報告Issueを受けてWorkを立てる際の専用Issueの用意と、作業文書への接続。
+- [Work Issueの更新](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#work-issueの本文を更新する) — 現行の手順。達成条件が変わったときに書き換える本文と、旧版の保存先。
 - [Work Issueの必須化をめぐる草案レビュー](../../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/files/DIALOGUE.md#a1) — 当時のAIの回答。専用Issueの利用例は確認できたが、全Workに必須とするかは未決だった時点の説明。
 
 「既存の報告Issueを使ってよいか」「達成条件を変えたら旧本文はどこに残すか」「草案段階ですでに必須だったか」の三つの問いで読み先を比較できる。節を指すときは、読み手が見出しを見つけ、その節の終わりまでを取得できることを確かめる。Markdownのアンカーは位置を示す。節の前後を含めて全文を読むツールでは、見出しの位置と範囲を指定できる読み方が別途必要になる。

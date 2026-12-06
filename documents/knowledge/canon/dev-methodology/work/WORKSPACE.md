@@ -1,12 +1,12 @@
 # 作業場所とリポジトリ
 
-- updated_at: 2026-12-06-14-29-20
+- updated_at: 2026-12-06-14-38-05
 
 **Project Root**は、プロジェクト全体の文書や作業調整を所有する管理用リポジトリ（Management Root Repository）の基準となる作業ツリーのルートである。AIはここからプロジェクトの指示・文書・コマンドを読み、対象のWorkとリポジトリを選ぶ。テストや編集を実行する場所は、その操作が対象とするリポジトリのcheckoutでよい。
 
 ## Workドキュメントと専用worktreeの配置
 
-Workドキュメントは、Workを立てたときから終了後まで、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に置く。調査や文書編集だけで完結するWorkでも文書の配置は同じである。専用のcheckoutが必要な場合は、同じWork Identityで対象リポジトリのworktreeを用意する。以下の `.worktrees/` の配置は暫定の標準である。[作業文書の構成と索引の例](DOCUMENTS.md#workドキュメントに書くこと)
+Workドキュメントは、Workを立てたときから終了後まで、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に置く。調査や文書編集だけで完結するWorkでも文書の配置は同じである。専用のcheckoutが必要な場合は、同じWork Identityで対象リポジトリのworktreeを用意する。以下の `.worktrees/` の配置は暫定の標準である。[作業文書の構成と索引の例](TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと)
 
 ```text
 <project-root>/
