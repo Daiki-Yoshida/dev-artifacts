@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-05-18-44
+- updated_at: 2026-12-07-05-21-13
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The six earlier project cases have been checked against SERA and the current Work and AOD canon. The review found existing procedures for tracking a delegated task and assessing a partial result during execution. One question for discussion is whether the handoff heading makes the guidance on requesting a check from another participant easy to find. [Coverage of the six project cases](context/self-application/WORK-PRACTICE.md)
+The six earlier project cases have been checked against SERA and the current Work and AOD canon. The review found existing procedures for tracking a delegated task and assessing a partial result during execution. The Work Documents guidance for recording a request now links to the in-progress example of asking another participant to verify a revision. [Coverage of the six project cases](context/self-application/WORK-PRACTICE.md)
 
 ## Open distribution decision
 

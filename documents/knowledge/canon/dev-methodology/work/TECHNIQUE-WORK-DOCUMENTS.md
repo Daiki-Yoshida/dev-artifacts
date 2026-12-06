@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS開発技法
 
-- updated_at: 2026-12-06-15-26-40
+- updated_at: 2026-12-07-05-21-13
 
 **Workドキュメントは、一件のWorkの現在地・固有の知識・原記録を管理する文書群である。** WORK-DOCUMENTS開発技法は、担当者が作業を再開し、判断の根拠を辿れるように、何をどこに保存・更新するかを定める。文書群は管理用リポジトリのGitで管理し、GitHubで共有する。Work Issueの本文から、そのWorkの索引へ直接リンクする。[WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md)・[AODの技法一覧](../ai-oriented-documentation/INDEX.md)
 
@@ -22,7 +22,7 @@ Correct the enemy's landing position on the reported step. The displayed feet mu
 - [Records](records/INDEX.md) — Original reports, test output and the discussion that set the scope.
 ```
 
-**`STATE.md`** に確認済みの結果、残件、誰に何を依頼しているか、次に行う作業を書く。返答が得られたら結論を該当箇所に反映し、確認待ちの項目を外す。たとえば「旧形式のセーブで初回読み込みを確認する」が済んだら、確認した版と結果を示し、次の作業に更新する。入口には再開時の読み先を示せば、進捗の変更は一か所で共有できる。
+**`STATE.md`** に確認済みの結果、残件、誰に何を依頼しているか、次に行う作業を書く。返答が得られたら結論を該当箇所に反映し、確認待ちの項目を外す。たとえば「旧形式のセーブで初回読み込みを確認する」が済んだら、確認した版と結果を示し、次の作業に更新する。入口には再開時の読み先を示せば、進捗の変更は一か所で共有できる。[検証を依頼する相手に対象の版と確認内容を伝える例](LIFECYCLE.md#作業の一部を依頼する)
 
 **`context/`** には、Work固有の前提・判断・未決事項を置く。知識の整理・参照・更新には、WORK-DOCUMENTSの子技法であるWORK-CONTEXTを使う。[WORK-CONTEXT開発技法](TECHNIQUE-WORK-CONTEXT.md)
 

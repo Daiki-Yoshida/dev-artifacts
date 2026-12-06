@@ -1,10 +1,10 @@
 # Work方法論
 
-- updated_at: 2026-12-07-01-49-42
+- updated_at: 2026-12-07-05-21-13
 
 Git・GitHubを使い、一件の仕事を立て、管理し、引き継ぎ、終える方法を扱う。Workドキュメントの整備にはAOD方法論を用いる。
 
-- [Workを進め、終える](LIFECYCLE.md) — 方法論の適用範囲と前提、専用Issueの新設から実装・検証・統合、引継ぎ、終了までの流れ。
+- [Workを進め、終える](LIFECYCLE.md) — 方法論の適用範囲と前提、専用Issueの新設から実装・検証・統合、終了までの流れ。進行中の検証依頼と担当交代時の引継ぎも扱う。
 - [WORK-IDENTITY開発技法](TECHNIQUE-WORK-IDENTITY.md) — Workを立てるとき、一件として引き受ける責務を名に表し、複数のリポジトリや担当者をまたいで同じ仕事を識別する。
 - [WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md) — Work専用Issueの新設と終了時のClose、タイトル・本文・コメントの使い分け、契約変更や索引と達成条件が食い違ったときの本文更新を扱う。
 - [WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md) — 一件のWorkの現在地・固有の知識・原記録の配置と、終了後に作業文書を削除する場合の原記録の移管を扱う。

@@ -1,6 +1,6 @@
 # Work practices under review
 
-- updated_at: 2026-12-07-05-18-44
+- updated_at: 2026-12-07-05-21-13
 
 The six cases below were compared with the current Japanese canon. The review found an existing way to act in each case. A shared procedure would need a purpose that these provisions and project-specific decisions leave unmet. This is a research finding for discussion. [Scope of a methodology](../../../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論を適用する範囲) · [AJF on necessity](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#aon)
 
@@ -8,7 +8,7 @@ The six cases below were compared with the current Japanese canon. The review fo
 
 In a feasibility investigation, the executor received a bounded assignment and returned a conditional recommendation. The author changed the line of communication during the same Work. Under SCB, responsibility for the whole can remain with the original holder while another party takes on part of it. The agreement determines whether the executor may proceed to a prototype. [SCB on delegation](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d2-3) · [SCB on agreement](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d3-2) · [Earlier scope guidance](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/operation/SCOPE_AND_AUTHORITY.md)
 
-Work already requires the participant to record who was asked to do what in `STATE.md`, then update the conclusion and next action on reply. For a check performed elsewhere, the lifecycle gives an example of sharing the revision and request with the other participant. These provisions work while the original holder continues their own tasks. The example currently sits under the heading for a change of assignee, which can make it harder to find. [Work state](../../../../../knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと) · [Sharing a revision](../../../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#担当が替わるときに引き継ぐ)
+The participant records who was asked to do what in `STATE.md`, then updates the conclusion and next action on reply. The same paragraph links to a lifecycle example in which the original holder continues the Work and shares the revision and requested check with another participant. [Work state](../../../../../knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと) · [Requesting a check during a Work](../../../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#作業の一部を依頼する)
 
 ## Accepting a result within its observed scope
 
