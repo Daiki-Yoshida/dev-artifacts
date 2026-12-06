@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-05-21-13
+- updated_at: 2026-12-07-05-36-32
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The six earlier project cases have been checked against SERA and the current Work and AOD canon. The review found existing procedures for tracking a delegated task and assessing a partial result during execution. The Work Documents guidance for recording a request now links to the in-progress example of asking another participant to verify a revision. [Coverage of the six project cases](context/self-application/WORK-PRACTICE.md)
+The author is considering how to define development environment guidance. The earlier distribution, its migration audit and three historical evaluations have been reviewed. The open decision is which responsibilities to group together, particularly static repository ownership and the execution interface. The methodology name is open. [Development environment research](context/development-environment/INDEX.md)
 
 ## Open distribution decision
 
