@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS開発技法
 
-- updated_at: 2026-12-06-15-05-24
+- updated_at: 2026-12-06-15-16-31
 
 **Workドキュメントは、一件のWorkの現在地・固有の知識・原記録を管理する文書群である。** WORK-DOCUMENTS開発技法は、担当者が作業を再開し、判断の根拠を辿れるように、何をどこに保存・更新するかを定める。文書群は管理用リポジトリのGitで管理し、GitHubで共有する。Work Issueの本文から、そのWorkの索引へ直接リンクする。[WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md)・[AODの技法一覧](../ai-oriented-documentation/INDEX.md)
 
@@ -26,7 +26,7 @@ Correct the enemy's landing position on the reported step. The displayed feet mu
 
 **`context/`** には、Work固有の前提・判断・未決事項を置く。知識の整理・参照・更新には、WORK-DOCUMENTSの子技法であるWORK-CONTEXTを使う。[WORK-CONTEXT開発技法](TECHNIQUE-WORK-CONTEXT.md)
 
-**`records/`** には、このWorkの対話・資料・検証出力の原記録を置く。保存と参照にはAOD方法論のRECORDS技法を用いる。[RECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md)
+**`records/`** には、このWorkの対話・資料・検証出力の原記録を置く。保存と参照にはAOD方法論のRECORDS技法を用いる。作業を再開する担当者が、要約では読み取れない合意の範囲や検証条件に立ち返るためにも使う。[RECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md)・[WORK-CONTEXTでの再開手順](TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する)
 
 AIが使う作業文書の正本にはNotation技法を適用する。索引、`STATE.md`、判断に使う `context/` の文書にはVersioning技法で版を示す。たとえば達成条件をプロジェクトの仕様書に基づいて変更した場合、判断を記す作業文書には仕様書への参照と参照時の `updated_at` を残す。Gitで管理する作業文書の改訂はHistory技法に従い、旧版をGitの履歴から辿れるようにする。Gitで共有する版を更新したら、後任にその版と次の作業を伝える。[Notation技法](../ai-oriented-documentation/TECHNIQUE-NOTATION.md)・[Versioning技法](../ai-oriented-documentation/TECHNIQUE-VERSIONING.md)・[History技法](../ai-oriented-documentation/TECHNIQUE-HISTORY.md)・[担当交代時の共有](LIFECYCLE.md#担当が替わるときに引き継ぐ)
 
