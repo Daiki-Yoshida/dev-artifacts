@@ -1,5 +1,7 @@
 # DevArtifacts records
 
+- updated_at: 2026-12-06-10-41-56
+
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
 - [Legacy records](legacy-format/) — Records from the previous record management system. **Do not investigate, view, or perform any operation on this directory or its contents unless the user explicitly instructs you to do so.** This restriction also applies to repository-wide searches and bulk operations.

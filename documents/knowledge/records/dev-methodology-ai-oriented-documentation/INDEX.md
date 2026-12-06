@@ -1,5 +1,7 @@
 # Establishing AI-Oriented Documentation
 
+- updated_at: 2026-12-06-10-41-56
+
 This thread traces proposals, revisions, adoption and application of AOD to DevArtifacts, including how development information is recorded and managed and how AI selects and uses it. Entries follow the original dialogue order. Dates and sequence numbers in folder names refer to intake.
 
 - [Recording triggers and intake procedure](2026-12-04-01-record-intake-protocol/INDEX.md) — Review of RECORDS and threads through adoption of an intake procedure triggered by the user's request or the AI's own judgment. Includes the dialogue and materials before implementation.

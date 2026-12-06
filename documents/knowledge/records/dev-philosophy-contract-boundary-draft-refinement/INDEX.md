@@ -1,5 +1,7 @@
 # Refining the contract and boundary philosophy draft
 
+- updated_at: 2026-12-06-10-41-56
+
 User statements on the scope of the six chapters, terminology, chapter titles and the decision to treat the system as a whole as a principle.
 
 - [Scope of the contract and boundary philosophy and the order for addressing other schools of thought](2026-11-28-01-system-scope/INDEX.md) — Message identifying the six chapters as the contract and boundary philosophy and specifying the order for addressing other schools of thought.

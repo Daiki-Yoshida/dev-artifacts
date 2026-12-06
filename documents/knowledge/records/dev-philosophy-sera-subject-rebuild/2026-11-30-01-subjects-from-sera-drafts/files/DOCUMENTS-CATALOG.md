@@ -1,5 +1,7 @@
 # Preserved documents
 
+- updated_at: 2026-12-06-10-41-56
+
 - [SERA development philosophy](documents/knowledge/subjects/dev-philosophy/INDEX.md) — Preserved version of `knowledge/subjects/dev-philosophy/INDEX.md`.
 - [History of system names and numbering](documents/knowledge/subjects/dev-philosophy/NAMING.md) — Preserved version of `knowledge/subjects/dev-philosophy/NAMING.md`.
 - [Responsibilities and relationships of the four systems](documents/knowledge/subjects/dev-philosophy/SERA.md) — Preserved version of `knowledge/subjects/dev-philosophy/SERA.md`.

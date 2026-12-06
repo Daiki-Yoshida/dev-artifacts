@@ -1,5 +1,7 @@
 # Foundations of contracts and boundaries
 
+- updated_at: 2026-12-06-10-41-56
+
 Discussion from virtual groupings and subjects through contract formation and fulfillment to boundary robustness and redefinition.
 
 - [Virtual groupings, subjects, responsibilities, levels, operation and actuality](2026-11-28-01-subject-and-responsibility/INDEX.md) — Dialogue on subjects, responsibilities, levels and how operation relates to actuality.

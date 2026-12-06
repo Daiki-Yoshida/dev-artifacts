@@ -1,5 +1,7 @@
 # Earlier drafts and supplements for the four SERA philosophies
 
+- updated_at: 2026-12-06-10-41-56
+
 On November 26, 2026, the four philosophy texts were provisionally adopted as a basis for considering methodologies. This intake contains the working drafts covered by that decision. Two supplements from the same point in time document the divisions between the systems and the terminology then in use. The provisional decision applied to the four texts as they stood at that time.
 
 ```yaml

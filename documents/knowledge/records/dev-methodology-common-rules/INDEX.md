@@ -1,5 +1,7 @@
 # Common methodology rules
 
+- updated_at: 2026-12-06-10-41-56
+
 This thread traces what methodologies should define in common and how SERA informs those decisions.
 
 - [Intake on 2026-11-30](2026-11-30-01-methodology-prerequisites/INDEX.md) — From preliminary research through discussion of methodology-specific dependencies, the common foundation and the primary purpose of specifying practical procedures.

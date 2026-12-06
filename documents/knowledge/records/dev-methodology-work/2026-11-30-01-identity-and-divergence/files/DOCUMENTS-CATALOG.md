@@ -1,5 +1,7 @@
 # Preserved documents
 
+- updated_at: 2026-12-06-10-41-56
+
 - [Responding to divergence](documents/knowledge/subjects/dev-methodology/work/DIVERGENCE.md) — Preserved version of `knowledge/subjects/dev-methodology/work/DIVERGENCE.md`.
 - [Defining Work Identity](documents/knowledge/subjects/dev-methodology/work/IDENTITY.md) — Preserved version of `knowledge/subjects/dev-methodology/work/IDENTITY.md`.
 - [Work methodology (initial draft)](documents/knowledge/subjects/dev-methodology/work/INDEX.md) — Preserved version of `knowledge/subjects/dev-methodology/work/INDEX.md`.

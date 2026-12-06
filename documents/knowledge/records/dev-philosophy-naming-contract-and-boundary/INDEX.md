@@ -1,5 +1,7 @@
 # Naming, meaning and boundary surfaces
 
+- updated_at: 2026-12-06-10-41-56
+
 How naming binds meaning and contract, and how to choose, split or merge contracts in boundary surface theory.
 
 - [Owner dialogue on naming, meaning and contracts](2026-11-28-01-naming-and-meaning/INDEX.md) — Dialogue on the meaning and contract conveyed by naming, with contemporary proposals and supplementary material.

@@ -1,6 +1,6 @@
 # Records in DevArtifacts
 
-- updated_at: 2026-12-06-10-27-19
+- updated_at: 2026-12-06-10-41-56
 
 Use AOD to select the thread and scope, capture and verify the sources, and report the intake. For a new intake, open the records index and use the repository conventions below. [AOD intake procedure](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む) · [DevArtifacts records index](../../knowledge/records/INDEX.md)
 
@@ -13,5 +13,7 @@ Create the intake under `documents/knowledge/records/<thread-name>/YYYY-MM-DD-NN
 ## Captured folders and editorial notes
 
 Preserve each captured folder with its original structure, indexes and links. Keep editorial links and new catalogs outside the captured material and link catalogs from the intake index. Apply AOD Notation to the indexes, catalogs and provenance notes that the recorder creates. Preserve quoted source wording and identifiers used for comparison. [Notation](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md)
+
+When creating or editing an index, catalog or provenance note for records, put the file’s last edit time in `updated_at` immediately after its title. The intake date and the dates of the original material identify separate events. [Versioning](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
 
 In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. For errors found after intake, follow the [AOD RECORDS correction rules](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#取り込み後に誤りが見つかったとき).

@@ -1,5 +1,7 @@
 # Captured materials — Earlier drafts and supplements for the four SERA philosophies
 
+- updated_at: 2026-12-06-10-41-56
+
 - [First philosophy: Subject, Contract and Boundary (SCB)](A3_PHILOSOPHY_DRAFT.md) — Working draft.
 - [SERA development philosophy](A3_PHILOSOPHY_SYSTEMS.md) — Names and responsibility boundaries of the four systems.
 - [Fourth philosophy: Actualization, Judgment and Fulfillment (AJF)](A3_PURPOSE_NECESSITY_DRAFT.md) — Working draft.

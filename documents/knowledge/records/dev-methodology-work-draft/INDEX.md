@@ -1,5 +1,7 @@
 # Early Work methodology drafts
 
+- updated_at: 2026-12-06-10-41-56
+
 From the proposal for an independent methodology to the detail and prior knowledge needed for a first-time reader to apply it.
 
 - [Drafting Work as an independent methodology](2026-11-28-01-work-draft-request/INDEX.md) — Proposal for an independent Work methodology, with responsibilities and open questions identified by the AI.

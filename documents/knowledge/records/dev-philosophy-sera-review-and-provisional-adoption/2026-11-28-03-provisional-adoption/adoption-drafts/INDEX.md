@@ -1,5 +1,7 @@
 # Four provisionally adopted texts — Provisional adoption of the four SERA texts
 
+- updated_at: 2026-12-06-10-41-56
+
 - [First philosophy: Subject, Contract and Boundary (SCB)](A3_PHILOSOPHY_DRAFT.md) — Working draft.
 - [Fourth philosophy: Actualization, Judgment and Fulfillment (AJF)](A3_PURPOSE_NECESSITY_DRAFT.md) — Working draft.
 - [Second philosophy: Environment, Independence and Control (EIC)](A3_STATE_CONTROL_DRAFT.md) — Working draft.

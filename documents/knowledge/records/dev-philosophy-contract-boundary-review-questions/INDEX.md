@@ -1,5 +1,7 @@
 # Review questions for the contract and boundary philosophy
 
+- updated_at: 2026-12-06-10-41-56
+
 Reassessment of whether Q01–Q08 follow from the system and how the findings on Q01 and Q02 informed the draft.
 
 - [Owner statement on the universal scope of philosophy and its concrete expression in methodology](2026-11-28-01-philosophy-and-method-scope/INDEX.md) — User statement on Q05 distinguishing the universality of philosophy from the specificity of methodology.

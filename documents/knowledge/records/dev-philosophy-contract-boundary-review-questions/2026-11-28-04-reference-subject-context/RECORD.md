@@ -1,5 +1,7 @@
 # Context-relative reference subjects and the tree structure of the two boundary walls — Philosophy dialogue source bundle
 
+- updated_at: 2026-12-06-10-41-56
+
 ```yaml
 intake_date: "2026-11-28"
 previous_intake_date: "2026-11-14"

@@ -1,5 +1,7 @@
 # Review and provisional adoption of the four SERA texts
 
+- updated_at: 2026-12-06-10-41-56
+
 Comparison with earlier artifacts, refinement of applicability conditions, and the provisional decision with the texts it covered.
 
 - [Review of earlier artifacts and three possible additions](2026-11-28-01-legacy-artifact-review/INDEX.md) — Dialogue and research materials on inheritance from earlier artifacts and three possible additions.

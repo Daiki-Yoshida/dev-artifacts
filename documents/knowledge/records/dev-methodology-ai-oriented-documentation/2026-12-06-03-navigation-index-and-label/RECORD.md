@@ -1,5 +1,7 @@
 # Record of NAVIGATION, Label and the format of hierarchical indexes
 
+- updated_at: 2026-12-06-10-41-56
+
 ```yaml
 intake_date: "2026-12-06"
 time_zone: JST

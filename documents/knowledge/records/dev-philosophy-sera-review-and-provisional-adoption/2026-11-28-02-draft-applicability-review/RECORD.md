@@ -1,5 +1,7 @@
 # Reviewing the four philosophy drafts and refining their applicability conditions
 
+- updated_at: 2026-12-06-10-41-56
+
 ```yaml
 intake_date: "2026-11-28"
 previous_intake_date: "2026-11-26"

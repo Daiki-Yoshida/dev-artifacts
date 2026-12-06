@@ -1,5 +1,7 @@
 # Naming SERA and its four systems
 
+- updated_at: 2026-12-06-10-41-56
+
 Alignment of philosophy names, full and abbreviated names for each system, and adoption of the collective name and numbering.
 
 - [Aligning the names of two development philosophies](2026-11-28-01-philosophy-name-alignment/INDEX.md) — User request to align the names of the two philosophies.

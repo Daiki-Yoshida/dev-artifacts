@@ -1,5 +1,7 @@
 # Actualization and judgment
 
+- updated_at: 2026-12-06-10-41-56
+
 Correction of AON's role, derivation of responsibility for actualization from SCB, and adoption of the abbreviation RJF used at the time.
 
 - [Correction of AON's role in the third philosophy](2026-11-28-01-aon-position-correction/INDEX.md) — Dialogue correcting AON's role in what was then the third philosophy.
