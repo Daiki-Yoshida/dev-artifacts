@@ -1,7 +1,7 @@
-# Rebuilding subjects from SERA drafts
+# Rebuilding the SERA philosophy texts
 
-- updated_at: 2026-12-06-10-41-56
+- updated_at: 2026-12-06-12-25-06
 
-Discussion and contemporary texts from rebuilding the philosophy subjects on the four drafts.
+How the four drafts became the basis for revising the SERA philosophy texts, with copies of the resulting texts.
 
-- [Rebuilding the development philosophy subjects from SERA drafts](2026-11-30-01-subjects-from-sera-drafts/INDEX.md) — Dialogue comparing and rebuilding the subjects from the drafts, with the resulting philosophy texts.
+- [Rebuilding the philosophy texts from the SERA drafts](2026-11-30-01-subjects-from-sera-drafts/INDEX.md) — Comparison of the philosophy texts with the four drafts, the decision to rebuild them, and the resulting texts.

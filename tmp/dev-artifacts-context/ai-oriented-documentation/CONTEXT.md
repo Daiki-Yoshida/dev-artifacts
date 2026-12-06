@@ -1,6 +1,6 @@
 # AI指向文書運用方法論の作業コンテキスト
 
-2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立したsubjectを置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/DOCUMENTS.md#コンテキストを構造化しラベルから読む)
 
 ## AI向けの正本を書くNotation技法
 
@@ -92,7 +92,7 @@ Workから引き継いだのは、問いが生まれる前に知識の範囲を�
 
 ## 参照する版
 
-Gitの改称マージ `c59e474` の第一親 `9ba7a43`（2026-11-26）で、配布物とそのもとになったsubjectを照合した。再構成直前の `8b466a6` でも、`artifacts/documentation/` と `documents/knowledge/subjects/documentation/` はそれぞれ同じGitツリーである。9月21日の `396d033` には前身の `artifacts/documentation-strategy/` があり、9月24日にArtifact v2が正式配布物になった。[9月の配布索引](https://github.com/Daiki-Yoshida/dev-artifacts/blob/396d0335e741da20b97e0158105cae00ee5944c7/artifacts/documentation-strategy/INDEX.md)・[改称直前の配布索引](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/documentation/INDEX.md)・[対応するsubject](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/documents/knowledge/subjects/documentation/INDEX.md)
+Gitの改称マージ `c59e474` の第一親 `9ba7a43`（2026-11-26）で、配布物とそのもとになった方法論の本文を照合した。再構成直前の `8b466a6` でも、配布物と本文の各フォルダは、それぞれ照合した版と同じGitツリーである。9月21日の `396d033` には前身の `artifacts/documentation-strategy/` があり、9月24日にArtifact v2が正式配布物になった。[9月の配布索引](https://github.com/Daiki-Yoshida/dev-artifacts/blob/396d0335e741da20b97e0158105cae00ee5944c7/artifacts/documentation-strategy/INDEX.md)・[改称直前の配布索引](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/documentation/INDEX.md)・[当時の方法論の本文](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/documents/knowledge/subjects/documentation/INDEX.md)
 
 ## 改称直前に配布していた手順
 

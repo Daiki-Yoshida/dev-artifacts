@@ -1,6 +1,6 @@
-# Saving and pushing the subject organization rules
+# Publishing the editing rules
 
-- updated_at: 2026-12-06-10-41-56
+- updated_at: 2026-12-06-12-25-06
 
 ```yaml
 intake_date: "2026-11-30"

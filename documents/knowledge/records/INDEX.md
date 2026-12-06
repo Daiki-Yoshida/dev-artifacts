@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-06-11-54-39
+- updated_at: 2026-12-06-12-25-06
 
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
@@ -27,7 +27,7 @@ Original discussions and source materials preserved for later reference. Choose 
 - [Recording and truth](dev-philosophy-recording-and-truth/INDEX.md) — Sources and interpretation, changes in the subject, resuming from a record, and the boundary between philosophy and methodology for explanation.
 - [Source drafts of the four SERA philosophies](dev-philosophy-sera-drafts/INDEX.md) — Working drafts provisionally adopted for all four texts, plus materials on system names, responsibilities and SCB terminology.
 - [Review and provisional adoption of the four SERA texts](dev-philosophy-sera-review-and-provisional-adoption/INDEX.md) — Comparison with earlier artifacts, refinement of applicability conditions, and the provisional decision with the texts it covered.
-- [Rebuilding subjects from SERA drafts](dev-philosophy-sera-subject-rebuild/INDEX.md) — Discussion and contemporary texts from rebuilding the philosophy subjects on the four drafts.
+- [Rebuilding the SERA philosophy texts](dev-philosophy-sera-subject-rebuild/INDEX.md) — How the four drafts became the basis for revising the SERA philosophy texts, with copies of the resulting texts.
 - [Naming SERA and its four systems](dev-philosophy-system-naming/INDEX.md) — Alignment of philosophy names, full and abbreviated names for each system, and adoption of the collective name and numbering.
 - [Truth, source, interpretation and NAL](dev-philosophy-truth-source-and-interpretation/INDEX.md) — Discussion and supplementary materials on sources, interpretation, the weight of misinformation and NAL.
 - [Unrealized groupings and collective bearers](dev-philosophy-unrealized-units-and-collective-recognition/INDEX.md) — Discussion on capturing a grouping before it exists in practice and recognizing a collective bearer.
@@ -46,4 +46,4 @@ Original discussions and source materials preserved for later reference. Choose 
 ## Repository knowledge management
 
 - [Designing DevArtifacts records](record-model-redesign/INDEX.md) — Discussion establishing threads and capture scope, with the record model and intake procedure from that time.
-- [Designing DevArtifacts subjects](subject-model-redesign/INDEX.md) — How the role, structure and writing rules for organizing records into subject texts were established and saved.
+- [Establishing editing rules for the DevArtifacts canon](subject-model-redesign/INDEX.md) — How the authors established the initial rules for organizing material from records into philosophy and methodology texts.

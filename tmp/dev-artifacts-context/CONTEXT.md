@@ -39,7 +39,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 ## 現ブランチで確認した仕様
 
 - **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/knowledge/records/RECORDS.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
-- **CANON** — 上位区分は `dev-philosophy/` と `dev-methodology/`。創案者は日本語の本文を直接読み、配布先の都合から独立して意味を検討・改訂する。原記録から取り入れた箇所は編集時に原文と照合し、本文・索引には原記録への参照や引用を置かない。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/canon/CANON.md)・[編集と検証の手順](../../documents/knowledge/canon/EDITING.md)
+- **CANON** — 上位区分は `dev-philosophy/` と `dev-methodology/`。創案者は日本語の本文を直接読み、配布先の都合から独立して意味を検討・改訂する。原記録から取り入れた箇所は編集時に原文と照合し、本文・索引には原記録への参照や引用を置かない。旧構成では、各主題の本文から根拠となる原記録を参照できた。[主題別本文の編集規則](../../documents/knowledge/canon/CANON.md)・[編集と検証の手順](../../documents/knowledge/canon/EDITING.md)
 - **AI 向け配布物** — 旧版はパック全体を配り、AI は小さな索引からタスクに必要な文書を選んで読んだ。現ブランチの `artifacts/` は `.gitkeep` のみ。`install.sh` の取得元は公開中の `main`。再構成版の索引、分割単位、言語をどうするかは、この対話では未決。[旧版の配布モデル](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md)・[現ブランチの配布処理](../../install.sh)
 
 ## 開発哲学の読了範囲と、設計判断で参照する箇所
@@ -59,7 +59,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 **確認した存在理由。** 原記録を読む順番は議論が進んだ順番であり、ある主題を理解するのに適した順番とは限らない。複数の場に分かれた定義・反論・訂正・採否を原文に照らして組み立て、哲学・方法論そのものを、特定の配布用途から独立して読める本文として持つのが `canon/` の役割。同じ条件を変えたらなぜ答えが変わるかまで、その本文から説明できることが目安になる。ここがあれば、配布時には「どの意味が成り立つか」をその都度解釈し直さず、「このAIの作業にはそのうち何が必要か」を選べる。配布文で失われた条件と、本文作成時の解釈の誤りも別々に検証できる。[設置時のユーザー原文](../../documents/knowledge/records/legacy-format/2026-09-21-records-subjects-model/RECORD.md)・[現行の定義](../../documents/knowledge/canon/CANON.md)・[検証手順](../../documents/knowledge/canon/EDITING.md)
 
-**2026-11-29 採用（records → subjects）。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/knowledge/canon/CANON.md)・[執筆と検証の手順](../../documents/knowledge/canon/EDITING.md)に反映した。今後この作業を再開するときは、この二文書を使う。
+**2026-11-29、原記録から本文を整理する規則を採用。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/knowledge/canon/CANON.md)・[執筆と検証の手順](../../documents/knowledge/canon/EDITING.md)に反映した。今後この作業を再開するときは、この二文書を使う。
 
 この規則を定めた対話と採用時の文書は `1b09ed1` で保存した。[対話の収録範囲と採用版](../../documents/knowledge/records/subject-model-redesign/2026-11-29-01-subject-organization-rules/RECORD.md)
 
@@ -67,11 +67,11 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 **ユーザーが示した方針（canon → artifacts）。** ここでは利用先のAIへの伝達を目的とした取捨選択と変形が主になる。AIが一つの作業で読み込むコンテキストを絞り、可読性とトークン消費を考慮して言語・表現・構造・ファイル分割や読み順を選ぶ。NALへの対処として、現在使う判断を直接示し、不要な不採用案を否定のために持ち込まない。判断を変える前提・条件・例外や、具体的な誤解を解くために必要な対比は、配布パック内で理解できる形で残す。具体的にどの言語やファイル配置を採るかは今後の設計事項。
 
-**開発哲学の subjects に着手。** 四哲学が共有する基礎から読むため、初回はSERAの入口とSCB第0・1章を対象にした。入口では既存の指針をどの基準で採るか、第0章では外部理論との語義の比較と体系内部の矛盾の検討、第1章ではAとその外側を区別することと境界の成立を扱った。照合には[SCB草案の第0・1章](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/files/A3_PHILOSOPHY_DRAFT.md)、[匿名レビューへの応答](../../documents/knowledge/records/dev-philosophy-anonymous-contract-review/2026-11-28-01-anonymous-review-reassessment/files/USER_MESSAGES.md)、[命名と境界に関する発言](../../documents/knowledge/records/dev-philosophy-naming-contract-boundary-equivalence/2026-11-28-01-naming-contract-equivalence/files/USER_MESSAGES.md)、[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)を用いた。
+**開発哲学の本文に着手。** 四哲学が共有する基礎から読むため、初回はSERAの入口とSCB第0・1章を対象にした。入口では既存の指針をどの基準で採るか、第0章では外部理論との語義の比較と体系内部の矛盾の検討、第1章ではAとその外側を区別することと境界の成立を扱った。照合には[SCB草案の第0・1章](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/files/A3_PHILOSOPHY_DRAFT.md)、[匿名レビューへの応答](../../documents/knowledge/records/dev-philosophy-anonymous-contract-review/2026-11-28-01-anonymous-review-reassessment/files/USER_MESSAGES.md)、[命名と境界に関する発言](../../documents/knowledge/records/dev-philosophy-naming-contract-boundary-equivalence/2026-11-28-01-naming-contract-equivalence/files/USER_MESSAGES.md)、[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)を用いた。
 
 ### 当初の進め方と改稿の経過
 
-既存の subjects を生かし、[11月26日の四草案](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/RECORD.md)の各章が答える問いを基準にする進め方で合意した。SCB第0〜6章、EIC第1〜5章、RTC第1〜6章、AJF第1〜3章の照合を踏まえ、今回は次の箇所を改稿した。
+既存の哲学本文を生かし、[11月26日の四草案](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/RECORD.md)の各章が答える問いを基準にする進め方で合意した。SCB第0〜6章、EIC第1〜5章、RTC第1〜6章、AJF第1〜3章の照合を踏まえ、今回は次の箇所を改稿した。
 
 - SCB第2・4章では、歯車を自作する場合と市販品を使う場合で、製造の担い手と時計設計者に残る判断を確かめた。日時計と目印の例では、個人の定義との乖離、各当事者間で成立した二つの契約の履行、両用途を守るための共通契約を区別した。元の対話には個別の二契約が成立しているという前提も、欲求自体のフラクタル性への言及もある。[歯車の製造](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-01-subject-and-responsibility/files/USER_MESSAGES.md)・[棒の共用と欲求](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-02-desire-and-contract-renewal/files/USER_MESSAGES.md)
 - EIC第3章では、保存領域を共有して干渉が起きる場合に、各環境の責務から分離を検討し、共用が必要な状態とその条件を定める過程を補った。RTC第5章では、誤りという評価と、案の内容が受け手の内で情報Pとして成立することを区別した。AJF第2章ではAONが扱う追加の容易さに、費用と手間の両方を含めた。[EICの清潔さと内部自由](../../documents/knowledge/records/dev-philosophy-environment-and-independence/2026-11-28-03-environment-and-reproducibility/files/USER_MESSAGES.md)・[誤情報の重さと鍵](../../documents/knowledge/records/dev-philosophy-truth-source-and-interpretation/2026-11-28-01-original-truth-and-nal/files/USER_MESSAGES.md)・[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)
@@ -86,7 +86,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 再構成は `934114e`、草案との再照合後の補足は `5ded7a6`。後者では、仮決定の対象時点を索引に明示し、SCBの語義と適用条件は本文で定めることを用語索引に記した。D1.1では「認識の撮影では、実体を完全に表現することはできず、捉え方を誤ることもある」という草案の主張の強さを本文に反映した。[SCB用語索引](../../documents/knowledge/canon/dev-philosophy/scb/GLOSSARY.md)・[SCB D1.1](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d1-1)
 
-| 補足の照合先 | subjects での扱い |
+| 補足の照合先 | 哲学本文での扱い |
 | --- | --- |
 | [歯車の製造と材質の選定](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-01-subject-and-responsibility/files/USER_MESSAGES.md)、[日時計と目印の当事者間の契約](../../documents/knowledge/records/dev-philosophy-contract-boundary-foundations/2026-11-28-02-desire-and-contract-renewal/files/USER_MESSAGES.md) | SCBのD2.3・D4.3に、具体例の当事者と引き受けた範囲を補足。 |
 | [本質・仮想的存在に関する対話](../../documents/knowledge/records/dev-philosophy-essence-and-virtual-entities/2026-11-28-01-external-dialogue-source/files/SOURCE.md) | マグカップと植木鉢の例、意味・機能・本質をめぐる他の思想との接点をSCBの比較文書に整理。 |
@@ -114,6 +114,6 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ## 開発方法論に移るための事前調査（2026-11-29）
 
-開発哲学の補足を含む `5ded7a6` を対象ブランチにpushした時点で、[方法論のsubjects](../../documents/knowledge/canon/dev-methodology/INDEX.md)にあるのは索引のみ。現行の方法論名を冠するrecordsは5スレッド・8件の取り込みで、うち4件がWorkの草案化と読後の指摘に当たる。
+開発哲学の補足を含む `5ded7a6` を対象ブランチにpushした時点で、[開発方法論の本文群](../../documents/knowledge/canon/dev-methodology/INDEX.md)にあるのは索引のみ。現行の方法論名を冠するrecordsは5スレッド・8件の取り込みで、うち4件がWorkの草案化と読後の指摘に当たる。
 
 **個別方法論の検討材料。** 方法論名を冠する残りの記録には、[契約適合と利用者の成果を検証する判断](../../documents/knowledge/records/dev-methodology-contract-and-outcome-verification/2026-11-28-01-contract-and-outcome-checks/files/RECORD.md)、[プロジェクト所有の書き込み先に関する提案](../../documents/knowledge/records/dev-methodology-project-root-write-boundary/2026-11-28-01-root-write-proposal/files/ISSUE_199_BODY.md)、[YAGNIとカプセル化に関する発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01-guideline-scope/DIALOGUE.md)がある。とくに、要否が未確定な将来のためにどこまで先行設計・実装するかは、[四哲学を仮決定した際に方法論へ委ねた問い](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)である。
