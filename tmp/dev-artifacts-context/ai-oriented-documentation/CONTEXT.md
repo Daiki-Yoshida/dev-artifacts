@@ -4,7 +4,7 @@
 
 ## 本文に含める内容を決めるComposition技法
 
-2026-12-06、読み手と文書の目的に沿って何を書くかを扱う技法名としてCompositionを採用した。本文ではRTCのNAL・Positive-firstとAJFのAONを、作成・改訂で使う手順にした。伝える内容を保ったまま記法を選び、表現を圧縮する責務はNotationが担う。[Composition技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-COMPOSITION.md)
+2026-12-06、読み手と文書の目的に沿って何を書くかを扱う技法名としてCompositionを採用した。具体的な記述規則はRTCのNALを扱う。必要な内容を直接示し、ユーザーが明示した場合や、否定・撤回自体が重要な経緯である場合はその記述を残す。伝える内容を保ったまま記法を選び、表現を圧縮する責務はNotationが担う。[Composition技法](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-COMPOSITION.md)
 
 ## AI向けの正本を書くNotation技法
 
