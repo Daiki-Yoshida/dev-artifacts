@@ -1,6 +1,6 @@
 # Knowledge maintenance terms
 
-- updated_at: 2026-12-06-11-54-39
+- updated_at: 2026-12-06-12-09-00
 
 ## Record
 
@@ -22,7 +22,7 @@ One capture in an AOD record thread. Japanese: 取り込み回. [Scope of a capt
 
 ## Subject
 
-A standalone, topic-organized account of knowledge from records. It preserves the reasoning, scope and status of the claims it explains. Japanese usage: `subjects/` の主題別本文. [Subject editing rules](../../knowledge/subjects/SUBJECTS.md)
+A Japanese text that sets out one topic in the development philosophy or methodologies. These texts constitute the philosophy and methodologies themselves. The author discusses and revises their current content here, and they are the source for AI-facing artifacts. Japanese usage: `subjects/` の主題別本文. [Subject editing rules](../../knowledge/subjects/SUBJECTS.md)
 
 In the name of the SCB philosophy (Subject / Contract / Boundary), “subject” means the standpoint from which something is perceived, defined and judged (主体). [Subject in SCB](../../knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d2-1)
 
@@ -38,7 +38,7 @@ A project that receives and uses DevArtifacts artifacts. Its AI receives only th
 
 ## Canonical document
 
-The document used to check or revise the current guidance. For repository maintenance, the English document is canonical and the corresponding file under `ja/` is its Japanese translation. To establish what was expressed at a particular time, RTC refers to the original expression (原本). [Translation in AOD](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-TRANSLATION.md) · [Originals and interpretation in RTC](../../knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md#original-and-meaning)
+The document used to check or revise the current guidance. For maintenance documents under `documents/repository/`, the English document is canonical and the corresponding file under `ja/` is its Japanese translation. To establish what was expressed at a particular time, RTC refers to the original expression (原本). [Translation in AOD](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-TRANSLATION.md) · [Originals and interpretation in RTC](../../knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md#original-and-meaning)
 
 - `canonical document` / `正本`
 

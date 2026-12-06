@@ -31,7 +31,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 | 場所 | 引き継ぐ役割 |
 | --- | --- |
 | `documents/knowledge/records/` | 取り込み対象の議論や資料を当時の原文のまま残す。誤解や訂正も、そのやり取りの一部として保存する。 |
-| `documents/knowledge/subjects/` | 原記録で語られた内容を、意味・適用範囲・主張の強さを保ちながら体系として整理する。重複はまとめられる。反例や留保が結論に効くなら、その関係を残す。 |
+| `documents/knowledge/subjects/` | 創案者の母語である日本語で記述した開発哲学・開発方法論の実体。議論して定めた内容を直接反映し、原記録を材料にする場合は原文の意味・条件・採否を保つ。 |
 | `artifacts/` | subjects をもとに、AI が作業で使う文書を作る。その判断に不要な情報を省き、必要な前提・条件・例外を一緒に読めるよう文脈を組む。 |
 
 開発哲学と開発方法論という軸の導入を受けて、三者の役割を引き継ぎつつ、具体仕様を見直したいというのがユーザーの意図。旧仕様の個々の命名・分割・参照・配布規則を続けるかは、それぞれに判断する。
@@ -39,7 +39,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 ## 現ブランチで確認した仕様
 
 - **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/knowledge/records/RECORDS.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
-- **体系化した知識** — 上位区分は `dev-philosophy/` と `dev-methodology/`。本文・索引には原記録への参照や引用を置かず、編集・検証時に原記録と照合する。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/subjects/SUBJECTS.md)・[編集と検証の手順](../../documents/knowledge/subjects/SUBJECT_ORGANIZATION.md)
+- **体系化した知識** — 上位区分は `dev-philosophy/` と `dev-methodology/`。創案者は日本語の本文を直接読み、配布先の都合から独立して意味を検討・改訂する。原記録から取り入れた箇所は編集時に原文と照合し、本文・索引には原記録への参照や引用を置かない。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/subjects/SUBJECTS.md)・[編集と検証の手順](../../documents/knowledge/subjects/SUBJECT_ORGANIZATION.md)
 - **AI 向け配布物** — 旧版はパック全体を配り、AI は小さな索引からタスクに必要な文書を選んで読んだ。現ブランチの `artifacts/` は `.gitkeep` のみ。`install.sh` の取得元は公開中の `main`。再構成版の索引、分割単位、言語をどうするかは、この対話では未決。[旧版の配布モデル](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md)・[現ブランチの配布処理](../../install.sh)
 
 ## 開発哲学の読了範囲と、設計判断で参照する箇所
