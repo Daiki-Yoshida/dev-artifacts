@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-05-40-30
+- updated_at: 2026-12-07-06-17-51
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author chose two separate methodology discussions. Start with B, project and repository ownership and placement. Return to A, Docker, public commands, CI and environment resources, afterward. Both names are provisional. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The discussion of B now concerns the desire that project structure should fulfil. The earlier project kept independent adoption units within one shared history for cross-module review. This case and the earlier workspace guidance inform a proposed definition under SERA. The author is considering the scope before deciding whether A and B warrant independent methodologies. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
