@@ -22,6 +22,8 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 ## ユーザーと確認した方針
 
+**契約の旧版と達成条件の食い違い。** Git管理下のWorkドキュメントの旧本文は共有済みのGit履歴を使い、原資料として当時の形を確かめる必要があるものをRECORDSで保全する。Work IssueとWork直下の索引で達成条件が異なるときは原記録や変更履歴を含む根拠から現在の合意を判断する。判定できない場合は相違と根拠を示してユーザーの判断を求める。[旧版の扱い](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#契約変更前の版を辿れるようにする)・[達成条件の照合](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#達成条件の食い違いを解決する)
+
 **複数のAIによる共有と再開。** 同じWorkの担当者は、Gitで共有した版の主題別本文を参照・更新する。再開時は `STATE.md` から作業地点を、`context/` から必要な判断の前提を確かめる。当時の合意や検証条件が必要なら、Workドキュメントの `records/` にAODのRECORDS技法で収録した該当箇所を照合する。後の判断に効く知識を得た主体が、適用範囲と出典を同じ主題に返す。[WORK-CONTEXTの再開手順](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する)
 
 **終了時のプロジェクト文書。** 既存のAOD文書が何を管理しているかを確かめ、今回のWorkで記述済みの仕様・判断が変わった箇所を更新する。未記載の事項はSERA哲学とAODに基づいて記載の要否を判断する。必要なら適切な文書へ反映し、今回の達成確認にだけ使う情報はWorkに残す。[Workの終了手順](../../../documents/knowledge/canon/dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える)
@@ -34,7 +36,7 @@ Work方法論の議論は、論点が変わっても同じ[記録スレッド](.
 
 **Work Issue本文の合意事項。** 必須項目はWork Identityと目的、達成条件、Workドキュメントの入口リンク一つ。報告Issueを起点とした場合はその参照を添え、範囲や制約は契約の意味に関わる場合に示す。引き受けた内容や参照先が変わったら本文を書き換える。日々の進捗や更新履歴はWorkドキュメントに残す。
 
-**Work Issueの本文・コメントと作業文書。** ユーザーによれば、旧運用では一件のIssueに約2,000件のコメントが集まり、AIが読み込むたびにコンテキストが破綻していた。Workの情報は用件に応じて選んで読める文書に整理し、コメントは進行状況の報告や例外的な連絡に用いる。修正や追記はIssue本文に反映し、NALを踏まえて古い文言は現行本文から除く。必要な旧版はWorkドキュメントで保存する。確認待ちは `STATE.md` に置く。主題ごとのコンテキストのファイル名は各Workで決める。[WORK-ISSUE開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md)・[WORK-DOCUMENTS開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md)
+**Work Issueの本文・コメントと作業文書。** ユーザーによれば、旧運用では一件のIssueに約2,000件のコメントが集まり、AIが読み込むたびにコンテキストが破綻していた。Workの情報は用件に応じて選んで読める文書に整理し、コメントは進行状況の報告や例外的な連絡に用いる。修正や追記はIssue本文に反映し、NALを踏まえて古い文言は現行本文から除く。GitHubのIssue本文自体を後で原文として照合する場合は、書き換え前の本文をWorkの `records/` に収録する。確認待ちは `STATE.md` に置く。主題ごとのコンテキストのファイル名は各Workで決める。[WORK-ISSUE開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md)・[WORK-DOCUMENTS開発技法](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md)
 
 ユーザーがWorkで想定しているのは、Git・GitHubを使い、IssueとWorkドキュメントで作業単位を管理する方法である。Issueを立てる手順、接頭辞の決め方、コメントの運用仕様、Workドキュメントのフォルダ構成とパスを、担当者が同じ取り決めで運用できるところまで定めたいという意向。Issueコメントの書式は今後具体化する。
 
