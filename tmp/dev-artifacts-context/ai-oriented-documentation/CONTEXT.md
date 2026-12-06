@@ -42,7 +42,7 @@ Markdownの一覧で使う標準書式を `- [対象名](参照先) — 短い�
 
 ## 階層索引が案内する範囲（採用）
 
-索引は、その階層の主題を示す見出し、境界が曖昧な場合の範囲説明、直下の項目を選び分けられるラベルの順に書く。主題の詳しい定義や規則・手順は本文が担い、索引は読み先・記述先を選ぶための情報に絞る。[索引と本文の境界](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引と本文に書く情報を分ける)
+索引は、その階層の主題を示す見出し、境界が曖昧な場合の範囲説明、直下の項目を選び分けられるラベルの順に書く。フォルダの主題を短く説明できれば索引で完結する。詳しい定義や手順を記述するときは本文を分け、AIが読み先を選ぶ前にそれらをコンテキストに取り込まずに済むようにする。[索引と本文の境界](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引と本文に書く情報を分ける)
 
 セーブ管理とUIの境界は親索引で示し、対応可否と移行手順は子索引のラベルで区別する例を採用した。[親索引と子索引の記入例](../../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#セーブ管理の親索引と子索引の記入例)
 
