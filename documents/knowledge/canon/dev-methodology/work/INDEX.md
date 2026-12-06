@@ -1,6 +1,6 @@
 # Work方法論
 
-- updated_at: 2026-12-06-14-58-55
+- updated_at: 2026-12-06-15-05-24
 
 Git・GitHubを使い、一件の仕事を立て、管理し、引き継ぎ、終える方法を扱う。Workドキュメントの整備にはAOD方法論を用いる。
 
@@ -8,6 +8,7 @@ Git・GitHubを使い、一件の仕事を立て、管理し、引き継ぎ、�
 - [WORK-IDENTITY開発技法](TECHNIQUE-WORK-IDENTITY.md) — Workを立てるとき、一件として引き受ける責務を名に表し、複数のリポジトリや担当者をまたいで同じ仕事を識別する。
 - [WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md) — Work専用のIssueを新設し、タイトル・本文・コメントを使い分け、契約の変更を本文に反映する。
 - [WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md) — 一件のWorkの現在地・固有の知識・原記録の配置と、終了後に作業文書を削除する場合の原記録の移管を扱う。
+  - [WORK-CONTEXT開発技法](TECHNIQUE-WORK-CONTEXT.md) — WORK-DOCUMENTSの子技法。Work固有の知識を主題ごとに整理し、判断に使う範囲を選んで読み、前提が変わったときに更新する。
 - [作業場所とリポジトリ](WORKSPACE.md) — Workドキュメントの配置と、必要なリポジトリのcheckoutの選び方。専用worktreeの配置は暫定の標準。
 - [Workが使う実行資源](RESOURCES.md) — 資源の識別・起動・片付け。プロジェクト、Work、個々の実行への帰属は暫定の標準。
 - [乖離が見えたとき](DIVERGENCE.md) — 実体の修正、現在の契約の修正、新しい契約への脱皮を扱う。SERAに照らして対処を選んだ後の手順は仮決定。

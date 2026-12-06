@@ -1,6 +1,6 @@
 # AI指向文書運用方法論の作業コンテキスト
 
-2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#コンテキストを構造化しラベルから読む)
+2026-12-03、日本語の正式名を「AI指向文書運用方法論」、英語の正式名を `ai-oriented-documentation` として採用した。開発方法論の下に独立した方法論として本文を置き、Workの `context/` から索引とラベルの共通手順を参照する。旧 `documents-artifacts` の運用は今後の検討材料である。[方法論の入口](../../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)・[Workでの適用](../../../documents/knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md)
 
 ## 本文に含める内容を決めるComposition技法
 

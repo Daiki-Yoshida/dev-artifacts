@@ -1,6 +1,6 @@
 # Workを進め、終える
 
-- updated_at: 2026-12-06-15-00-57
+- updated_at: 2026-12-06-15-05-36
 
 Work方法論は、一件の仕事の引き受け方、記録・管理、引継ぎ、終了の手順を定める。たとえばバグ修正でどの実装を選ぶかは、担当する主体がSERAとプロジェクトの目的・契約に照らして判断する。選んだ実装によってWorkの達成条件が変わるなら、その条件と作業文書をどう更新するかはWork方法論で扱う。
 
@@ -16,7 +16,7 @@ Git・GitHubとフォルダを使えるプロジェクトで実践する。ソ�
 
 今回の目的に対応するWorkがあれば、そのWorkを引き継ぐ。新しい仕事として引き受けるときはWork Identityを定め、専用Issueを開き、作業文書の入口をIssue本文から辿れるようにする。[WORK-IDENTITY開発技法](TECHNIQUE-WORK-IDENTITY.md)・[WORK-ISSUE開発技法](TECHNIQUE-WORK-ISSUE.md#work-issueを新設する)
 
-引き継ぐ担当者は、Work Issueから作業文書の索引を開き、現在の達成条件と `STATE.md` の残件を確かめる。[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)
+引き継ぐ担当者は、Work Issueから作業文書の索引を開き、現在の達成条件と `STATE.md` の残件を確かめる。次の判断に前提や理由が必要なら、`context/INDEX.md` から該当する主題を選ぶ。[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)・[WORK-CONTEXT開発技法](TECHNIQUE-WORK-CONTEXT.md)
 
 ## 作業場所と検証環境を用意する
 
