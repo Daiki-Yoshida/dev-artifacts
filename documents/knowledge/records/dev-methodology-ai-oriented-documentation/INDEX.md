@@ -1,6 +1,6 @@
 # Establishing AI-Oriented Documentation
 
-- updated_at: 2026-12-06-10-41-56
+- updated_at: 2026-12-06-14-22-16
 
 This thread traces proposals, revisions, adoption and application of AOD to DevArtifacts, including how development information is recorded and managed and how AI selects and uses it. Entries follow the original dialogue order. Dates and sequence numbers in folder names refer to intake.
 
@@ -17,3 +17,4 @@ This thread traces proposals, revisions, adoption and application of AOD to DevA
 - [Notation name, definition and standard format](2026-12-06-02-notation-standard/INDEX.md) — Why context use, token cost and reasoning matter, and how earlier practice and published research informed the language, file format and section notation.
 - [NAVIGATION, Label and the format of hierarchical indexes](2026-12-06-03-navigation-index-and-label/INDEX.md) — Index placement, writing and use under NAVIGATION, Label as its child technique, and the conditions for scope descriptions illustrated by parent and child indexes.
 - [Applying AOD in DevArtifacts and documenting technique rules](2026-12-06-04-aod-application-and-technique-rules/INDEX.md) — Repository scope and exceptions, History, hierarchical indexes, technique documents, external strings in translations and correction of records.
+- [Composition and the scope of NAL](2026-12-06-05-composition-and-nal/INDEX.md) — The distinction between Composition and Notation, the reasons for retaining a rejected alternative, and the decision to focus the technique on NAL.
