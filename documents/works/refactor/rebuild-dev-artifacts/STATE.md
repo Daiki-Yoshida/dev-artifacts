@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-05-36-32
+- updated_at: 2026-12-07-05-40-30
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author is considering how to define development environment guidance. The earlier distribution, its migration audit and three historical evaluations have been reviewed. The open decision is which responsibilities to group together, particularly static repository ownership and the execution interface. The methodology name is open. [Development environment research](context/development-environment/INDEX.md)
+The author chose two separate methodology discussions. Start with B, project and repository ownership and placement. Return to A, Docker, public commands, CI and environment resources, afterward. Both names are provisional. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
