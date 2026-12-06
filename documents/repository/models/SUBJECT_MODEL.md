@@ -1,10 +1,12 @@
 # Subject model
 
-- updated_at: 2026-12-06-09-36-47
+- updated_at: 2026-12-06-10-49-31
 
 A subject organizes knowledge from records into a standalone Japanese Markdown document about one topic in development philosophy or methodology. Preserve what was said, why, under which conditions and with what force. The record preserves the original exchange and its history.
 
 Organization is the primary purpose. Rephrase, reorder or select material to the extent needed to organize it. Give a topic the space needed to explain it. Select context for a consuming AI and reduce token cost when deriving `artifacts/`. A distributed methodology must let an AI judge applicability at its entry point and labels, then reach the relevant instructions within the pack.
+
+Apply AOD Versioning to every document maintained under `documents/knowledge/subjects/`, including philosophy and methodology texts, indexes and reference documents. When creating or editing a file, record its last edit time in `updated_at` immediately after the title. [Versioning](../../knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
 
 ## Structure and naming
 
