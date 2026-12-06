@@ -12,7 +12,7 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ユーザーが実現したいのは、他のプロジェクトでも、そこに参加したAIにSERA開発哲学とそれに基づく方法論を渡し、そのAIが実際の開発判断でそれらに従えるようにすること。この対話でAIが草案を読み、SERAを上位に置いて設計の判断を捉え直したことは、利用先で実現したいことの具体例である。
 
-**利用先のAIが dev-artifacts の知識として参照するのは、配布された `artifacts/` だけである。** `records/` の原文に戻り、`subjects/` で体系の意味を照合するのは、dev-artifacts を作成・保守する側の仕事である。利用先での判断に必要な概念、優先順位、条件・例外は、パック内で辿って理解できる形で届ける。再構成案は、この対話や上流の文書を読んでいないAIが、配布物だけからSERAを目の前の選択に適用できるかに照らして考える。[旧仕様の自己完結配布](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md#10-self-contained-delivery)・[配布するツリーを指定する実装](../../install.sh)
+**利用先のAIが dev-artifacts の知識として参照するのは、配布された `artifacts/` だけである。** `records/` の原文に戻り、`canon/` で体系の意味を照合するのは、dev-artifacts を作成・保守する側の仕事である。利用先での判断に必要な概念、優先順位、条件・例外は、パック内で辿って理解できる形で届ける。再構成案は、この対話や上流の文書を読んでいないAIが、配布物だけからSERAを目の前の選択に適用できるかに照らして考える。[旧仕様の自己完結配布](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md#10-self-contained-delivery)・[配布するツリーを指定する実装](../../install.sh)
 
 ## このブランチで最上位に置く開発判断基準
 
@@ -20,9 +20,9 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ### この指示を作業に適用する際の理解
 
-- **問いの立て方。** ユーザーが何を一つの全体として実現したいのかを基点に、SERA自身の定義から考える。哲学に明示されたこと、既存の定義から導けること、ユーザーに属する新しい価値判断、方法論で選べる具体的手段を区別する。[SCB「本体系の前提と読み方」](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-0)
-- **境界と分割。** 独立した責務に契約と内部自由を与えられること自体に価値がある。その階層の責務について契約による分割をまず検討し、一体で担うならその意味・構造上の理由を示す。クラス、インターフェイス、フォルダは具体的な表現の候補。どれを設けるかは、その境界で何を引き受け、内側の何を自由にできるかから判断する。[SCB「境界面理論」](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-5)・[契約と内部自由](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#chapter-3)
-- **必要性と先行設計。** AJFのAONは、同じ目的と責務に照らして「必要なものはすべて。必要なものだけ」を求める。高コストな保証も、引き受けた以上は必要性が残る。ある機構を加えるならどの必要を満たすか、外すなら残る保証を何が支えるかを示す。費用・期限そのものを引き受けた場合はそれも条件に含める。将来の要否が未確定な基盤をどこまで先に設計・実装するかは、利用実態や後から変更する負担などに即して方法論で判断する。[AJF「必要と選択」](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)・[AON採用時のユーザー原文](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)・[YAGNIについての先行発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01-guideline-scope/DIALOGUE.md)・[先行設計を方法論で検討するとした記録](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)
+- **問いの立て方。** ユーザーが何を一つの全体として実現したいのかを基点に、SERA自身の定義から考える。哲学に明示されたこと、既存の定義から導けること、ユーザーに属する新しい価値判断、方法論で選べる具体的手段を区別する。[SCB「本体系の前提と読み方」](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#chapter-0)
+- **境界と分割。** 独立した責務に契約と内部自由を与えられること自体に価値がある。その階層の責務について契約による分割をまず検討し、一体で担うならその意味・構造上の理由を示す。クラス、インターフェイス、フォルダは具体的な表現の候補。どれを設けるかは、その境界で何を引き受け、内側の何を自由にできるかから判断する。[SCB「境界面理論」](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#chapter-5)・[契約と内部自由](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#chapter-3)
+- **必要性と先行設計。** AJFのAONは、同じ目的と責務に照らして「必要なものはすべて。必要なものだけ」を求める。高コストな保証も、引き受けた以上は必要性が残る。ある機構を加えるならどの必要を満たすか、外すなら残る保証を何が支えるかを示す。費用・期限そのものを引き受けた場合はそれも条件に含める。将来の要否が未確定な基盤をどこまで先に設計・実装するかは、利用実態や後から変更する負担などに即して方法論で判断する。[AJF「必要と選択」](../../documents/knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)・[AON採用時のユーザー原文](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)・[YAGNIについての先行発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01-guideline-scope/DIALOGUE.md)・[先行設計を方法論で検討するとした記録](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)
 
 ## ユーザーと確認したこと
 
@@ -31,15 +31,15 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 | 場所 | 引き継ぐ役割 |
 | --- | --- |
 | `documents/knowledge/records/` | 取り込み対象の議論や資料を当時の原文のまま残す。誤解や訂正も、そのやり取りの一部として保存する。 |
-| `documents/knowledge/subjects/` | 創案者の母語である日本語で記述した開発哲学・開発方法論の実体。議論して定めた内容を直接反映し、原記録を材料にする場合は原文の意味・条件・採否を保つ。 |
-| `artifacts/` | subjects をもとに、AI が作業で使う文書を作る。その判断に不要な情報を省き、必要な前提・条件・例外を一緒に読めるよう文脈を組む。 |
+| `documents/knowledge/canon/` | 開発哲学・開発方法論の実体となる日本語の本文群（CANON）。提案・仮決定・採用は、各本文で区別する。議論して定めた内容を直接反映し、原記録を材料にする場合は原文の意味・条件・採否を保つ。 |
+| `artifacts/` | CANONの本文をもとに、AI が作業で使う文書を作る。その判断に不要な情報を省き、必要な前提・条件・例外を一緒に読めるよう文脈を組む。 |
 
 開発哲学と開発方法論という軸の導入を受けて、三者の役割を引き継ぎつつ、具体仕様を見直したいというのがユーザーの意図。旧仕様の個々の命名・分割・参照・配布規則を続けるかは、それぞれに判断する。
 
 ## 現ブランチで確認した仕様
 
-- **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/subjects/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/knowledge/records/RECORDS.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
-- **体系化した知識** — 上位区分は `dev-philosophy/` と `dev-methodology/`。創案者は日本語の本文を直接読み、配布先の都合から独立して意味を検討・改訂する。原記録から取り入れた箇所は編集時に原文と照合し、本文・索引には原記録への参照や引用を置かない。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/subjects/SUBJECTS.md)・[編集と検証の手順](../../documents/knowledge/subjects/SUBJECT_ORGANIZATION.md)
+- **原記録** — 原記録を取り込む場面では、[AODのRECORDS技法の手順](../../documents/knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)を使う。DevArtifactsが採用した配置・接頭辞・採番と旧パスの読み方は[リポジトリ固有の記録規則](../../documents/knowledge/records/RECORDS.md)にある。旧構成では取り込みごとに `YYYY-MM-DD-題名/` を設け、選定した完全な発言群も保存できた。
+- **CANON** — 上位区分は `dev-philosophy/` と `dev-methodology/`。創案者は日本語の本文を直接読み、配布先の都合から独立して意味を検討・改訂する。原記録から取り入れた箇所は編集時に原文と照合し、本文・索引には原記録への参照や引用を置かない。旧構成では subject から根拠の record に戻れる参照を持たせていた。[主題別本文の編集規則](../../documents/knowledge/canon/CANON.md)・[編集と検証の手順](../../documents/knowledge/canon/EDITING.md)
 - **AI 向け配布物** — 旧版はパック全体を配り、AI は小さな索引からタスクに必要な文書を選んで読んだ。現ブランチの `artifacts/` は `.gitkeep` のみ。`install.sh` の取得元は公開中の `main`。再構成版の索引、分割単位、言語をどうするかは、この対話では未決。[旧版の配布モデル](https://github.com/Daiki-Yoshida/dev-artifacts/blob/8b466a6/documents/knowledge/system/ARTIFACT_MODEL.md)・[現ブランチの配布処理](../../install.sh)
 
 ## 開発哲学の読了範囲と、設計判断で参照する箇所
@@ -51,21 +51,21 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 - **RTC（記録）** — 当時の表現、発言者の意図、対象の実態、現在の採否は、それぞれ違う照合先を持つ。後続発言も、当時の意図の補足・誤認の訂正・現在の要求変更のどれに当たるかを内容で読む。誤った案もその評価と経緯ごと保存する意味がある。伝達では受け手が今必要とする意味を直接示し、誤解を解くために効く反例や条件を残す。提示時の省略を原本や体系化した意味の削除へ逆適用しない。再開用の説明は当時の判断へ戻る手掛かりを持つ。[草案第1〜6節](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/files/A3_TRUTH_SOURCE_DRAFT.md)
 - **AJF（実現）** — 何を実現したいかが判断の範囲を定める。AON（All and Only Necessary）は同じ目的・責務に照らして「必要なものはすべて、必要なものだけ」を求める。ある手段の要否を保留しても、引き受けた保証は続く。部分がそれぞれ履行されても、全体には部分同士の接続が必要な場合がある。結果は誰のどの必要をいつ満たしたか、当時の選択がそこへどう寄与したかに照らして扱う。[草案第1〜3節](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/files/A3_PURPOSE_NECESSITY_DRAFT.md)
 
-このブランチでの適用例として、同じやり取りを `records/` に保存し、`subjects/` で説明し、`artifacts/` でAIへ渡す場合を考えられる。原文の往復を保てたか、訂正によって結論が変わる条件を説明できたか、利用側がその条件のもとで判断できたかは、別々に確かめる。哲学が示す関係と、それを満たすために今回提案する具体仕様を区別する。
+このブランチでの適用例として、同じやり取りを `records/` に保存し、`canon/` で説明し、`artifacts/` でAIへ渡す場合を考えられる。原文の往復を保てたか、訂正によって結論が変わる条件を説明できたか、利用側がその条件のもとで判断できたかは、別々に確かめる。哲学が示す関係と、それを満たすために今回提案する具体仕様を区別する。
 
 ## 三層の役割と開発哲学の整備経過
 
 ユーザーは、三者の役割と、利用先のAIが参照するのは `artifacts/` だけであるという理解について「想定とほとんど相違がない」と述べた。続いて、ユーザーは以下の存在理由についても「その通り」と確認した。
 
-**確認した存在理由。** 原記録を読む順番は議論が進んだ順番であり、ある主題を理解するのに適した順番とは限らない。複数の場に分かれた定義・反論・訂正・採否を原文に照らして組み立て、哲学・方法論そのものを、特定の配布用途から独立して読める本文として持つのが `subjects/` の役割。同じ条件を変えたらなぜ答えが変わるかまで、その本文から説明できることが目安になる。ここがあれば、配布時には「どの意味が成り立つか」をその都度解釈し直さず、「このAIの作業にはそのうち何が必要か」を選べる。配布文で失われた条件と、subject作成時の解釈の誤りも別々に検証できる。[設置時のユーザー原文](../../documents/knowledge/records/legacy-format/2026-09-21-records-subjects-model/RECORD.md)・[現行の定義](../../documents/knowledge/subjects/SUBJECTS.md)・[検証手順](../../documents/knowledge/subjects/SUBJECT_ORGANIZATION.md)
+**確認した存在理由。** 原記録を読む順番は議論が進んだ順番であり、ある主題を理解するのに適した順番とは限らない。複数の場に分かれた定義・反論・訂正・採否を原文に照らして組み立て、哲学・方法論そのものを、特定の配布用途から独立して読める本文として持つのが `canon/` の役割。同じ条件を変えたらなぜ答えが変わるかまで、その本文から説明できることが目安になる。ここがあれば、配布時には「どの意味が成り立つか」をその都度解釈し直さず、「このAIの作業にはそのうち何が必要か」を選べる。配布文で失われた条件と、本文作成時の解釈の誤りも別々に検証できる。[設置時のユーザー原文](../../documents/knowledge/records/legacy-format/2026-09-21-records-subjects-model/RECORD.md)・[現行の定義](../../documents/knowledge/canon/CANON.md)・[検証手順](../../documents/knowledge/canon/EDITING.md)
 
-**2026-11-29 採用（records → subjects）。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/knowledge/subjects/SUBJECTS.md)・[執筆と検証の手順](../../documents/knowledge/subjects/SUBJECT_ORGANIZATION.md)に反映した。今後この作業を再開するときは、この二文書を使う。
+**2026-11-29 採用（records → subjects）。** ユーザーが議論上の規則案を了承し、ブランチの[定義と構成](../../documents/knowledge/canon/CANON.md)・[執筆と検証の手順](../../documents/knowledge/canon/EDITING.md)に反映した。今後この作業を再開するときは、この二文書を使う。
 
 この規則を定めた対話と採用時の文書は `1b09ed1` で保存した。[対話の収録範囲と採用版](../../documents/knowledge/records/subject-model-redesign/2026-11-29-01-subject-organization-rules/RECORD.md)
 
 上位は開発哲学と開発方法論に分け、哲学はSERA四体系、方法論は個々の方法論を樹立した時点で名前と配置を定める。各体系の内部では、主題と問いを基点に独立して読める本文を執筆する。全文を書き起こせる一方、意味の省略は重複と主題からの完全な逸脱に限る。採否・理由・条件・例外・主張の強さを保ち、参照や引用で説明を代用しない。完成時は本文単独での理解と、編集者による原記録との照合の両側から確かめる。
 
-**ユーザーが示した方針（subjects → artifacts）。** ここでは利用先のAIへの伝達を目的とした取捨選択と変形が主になる。AIが一つの作業で読み込むコンテキストを絞り、可読性とトークン消費を考慮して言語・表現・構造・ファイル分割や読み順を選ぶ。NALへの対処として、現在使う判断を直接示し、不要な不採用案を否定のために持ち込まない。判断を変える前提・条件・例外や、具体的な誤解を解くために必要な対比は、配布パック内で理解できる形で残す。具体的にどの言語やファイル配置を採るかは今後の設計事項。
+**ユーザーが示した方針（canon → artifacts）。** ここでは利用先のAIへの伝達を目的とした取捨選択と変形が主になる。AIが一つの作業で読み込むコンテキストを絞り、可読性とトークン消費を考慮して言語・表現・構造・ファイル分割や読み順を選ぶ。NALへの対処として、現在使う判断を直接示し、不要な不採用案を否定のために持ち込まない。判断を変える前提・条件・例外や、具体的な誤解を解くために必要な対比は、配布パック内で理解できる形で残す。具体的にどの言語やファイル配置を採るかは今後の設計事項。
 
 **開発哲学の subjects に着手。** 四哲学が共有する基礎から読むため、初回はSERAの入口とSCB第0・1章を対象にした。入口では既存の指針をどの基準で採るか、第0章では外部理論との語義の比較と体系内部の矛盾の検討、第1章ではAとその外側を区別することと境界の成立を扱った。照合には[SCB草案の第0・1章](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/files/A3_PHILOSOPHY_DRAFT.md)、[匿名レビューへの応答](../../documents/knowledge/records/dev-philosophy-anonymous-contract-review/2026-11-28-01-anonymous-review-reassessment/files/USER_MESSAGES.md)、[命名と境界に関する発言](../../documents/knowledge/records/dev-philosophy-naming-contract-boundary-equivalence/2026-11-28-01-naming-contract-equivalence/files/USER_MESSAGES.md)、[AONの採用](../../documents/knowledge/records/dev-philosophy-aon-principle/2026-11-28-01-aon-adoption/files/USER_MESSAGES.md)を用いた。
 
@@ -82,9 +82,9 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ユーザーは、既存の章別本文に修正を重ねる方針を改め、四哲学を草案から作り直すことを選んだ。基準は[草案スレッドの四本文と付属二資料](../../documents/knowledge/records/dev-philosophy-sera-drafts/2026-11-28-01-four-philosophy-drafts/RECORD.md)。補足は現在管理しているスレッドから取り、レガシー管理の記録は照合対象から外す。各体系の本文では、草案の語彙、記述の強さ、条件・反例・順序を維持する。編集経緯や出典管理は本文から除き、採否の違いは保つ。
 
-[哲学の入口](../../documents/knowledge/subjects/dev-philosophy/INDEX.md)から四つの本文に進める。各体系に一つの本文と章索引があり、SCBのD番号と用語参照表を維持した。[四本文の仮決定](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)の対象は当時の本文である。補足した例や他の思想との比較を一括で正式採用した意味にはしない。
+[哲学の入口](../../documents/knowledge/canon/dev-philosophy/INDEX.md)から四つの本文に進める。各体系に一つの本文と章索引があり、SCBのD番号と用語参照表を維持した。[四本文の仮決定](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)の対象は当時の本文である。補足した例や他の思想との比較を一括で正式採用した意味にはしない。
 
-再構成は `934114e`、草案との再照合後の補足は `5ded7a6`。後者では、仮決定の対象時点を索引に明示し、SCBの語義と適用条件は本文で定めることを用語索引に記した。D1.1では「認識の撮影では、実体を完全に表現することはできず、捉え方を誤ることもある」という草案の主張の強さを本文に反映した。[SCB用語索引](../../documents/knowledge/subjects/dev-philosophy/scb/GLOSSARY.md)・[SCB D1.1](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d1-1)
+再構成は `934114e`、草案との再照合後の補足は `5ded7a6`。後者では、仮決定の対象時点を索引に明示し、SCBの語義と適用条件は本文で定めることを用語索引に記した。D1.1では「認識の撮影では、実体を完全に表現することはできず、捉え方を誤ることもある」という草案の主張の強さを本文に反映した。[SCB用語索引](../../documents/knowledge/canon/dev-philosophy/scb/GLOSSARY.md)・[SCB D1.1](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d1-1)
 
 | 補足の照合先 | subjects での扱い |
 | --- | --- |
@@ -96,24 +96,24 @@ AI指向文書運用方法論（`ai-oriented-documentation`）は、内容があ
 
 ## 開発方法論の共通規則についての議論
 
-**開発方法論の責務と適用（2026-12-04）。** 各方法論が規定するのは、対象となる行為のうち、その方法論が引き受けた責務の範囲である。規定のない判断はAIがSERAとプロジェクトの目的・契約に照らして行う。方法論の入口に共通原則を置き、各ラベルで対象行為と規定内容を示す。利用先のAIにも、入口とラベルで適用を判断し、該当する本文だけを開ける形で渡す。たとえば旧セーブの互換性を決めるのはプロジェクトの判断、その結果をWorkの達成条件に反映するのはWork、当時の資料を保全するのはAODに属する。[開発方法論の入口](../../documents/knowledge/subjects/dev-methodology/INDEX.md)・[位置づけを示した対話](../../documents/knowledge/records/dev-methodology-common-rules/2026-12-04-01-methodology-scope/INDEX.md)
+**開発方法論の責務と適用（2026-12-04）。** 各方法論が規定するのは、対象となる行為のうち、その方法論が引き受けた責務の範囲である。規定のない判断はAIがSERAとプロジェクトの目的・契約に照らして行う。方法論の入口に共通原則を置き、各ラベルで対象行為と規定内容を示す。利用先のAIにも、入口とラベルで適用を判断し、該当する本文だけを開ける形で渡す。たとえば旧セーブの互換性を決めるのはプロジェクトの判断、その結果をWorkの達成条件に反映するのはWork、当時の資料を保全するのはAODに属する。[開発方法論の入口](../../documents/knowledge/canon/dev-methodology/INDEX.md)・[位置づけを示した対話](../../documents/knowledge/records/dev-methodology-common-rules/2026-12-04-01-methodology-scope/INDEX.md)
 
 ユーザーは、個別の方法論を具体化する前に、dev-artifactsで「開発方法論」という存在をどう扱うかを決めたい。すべての方法論の基盤はSERA開発哲学である。各方法論には固有の特色・前提・依存先があり得る。その特色を保ちながら、何を共通化する意味があるかをSERAの本文から考える。WorkとLinux開発の例は、この抽象化が適切かを試すために挙がった。
 
-**方法論の主目的（2026-11-30のユーザーの補足）。** 開発哲学は上位の指向・価値観・判断基準を担う。開発方法論はSERAを基盤に、対象の領域で何をどう実行するかを、読者がそのまま実践に移せる手順やプロトコルとして示す文書である。定義・目的・背景と、それを実現する戦略・戦術を説明し、具体的な実行方法を本文の中心に置く。指定する対象や細かさは各方法論が引き受ける責務に応じて選ぶ。読者に前提としてよい体系固有の知識は開発哲学まで。[哲学と方法論が規定する範囲](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d0-5)・[読者と実践書についてのユーザー発言](../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/files/DIALOGUE.md#u2)
+**方法論の主目的（2026-11-30のユーザーの補足）。** 開発哲学は上位の指向・価値観・判断基準を担う。開発方法論はSERAを基盤に、対象の領域で何をどう実行するかを、読者がそのまま実践に移せる手順やプロトコルとして示す文書である。定義・目的・背景と、それを実現する戦略・戦術を説明し、具体的な実行方法を本文の中心に置く。指定する対象や細かさは各方法論が引き受ける責務に応じて選ぶ。読者に前提としてよい体系固有の知識は開発哲学まで。[哲学と方法論が規定する範囲](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d0-5)・[読者と実践書についてのユーザー発言](../../documents/knowledge/records/dev-methodology-work-draft/2026-11-28-03-first-reader-review/files/DIALOGUE.md#u2)
 
 **SERAから考えた三つの論点。** 次の議論で吟味するための案として、ユーザーの了解を得てこのメモに残す。
 
-1. **一つの方法論を立てる単位。** 基点は、その主体が何を一つの全体として実現したいか。実践で続けて行うことだけでは一体にする理由として足りない。固有の責務を引き受け、その内側で実現手段を選べるなら、契約による分割をまず検討する。一体で担う場合には、分けると誰が何を引き受けられなくなるかを考える。RTCが記録と伝達を一体で扱うのは、当時の表現を後の主体が理解し利用できるところまでを引き受けるためである。[全体からの境界探索](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d5-1)・[分割と統合の判断](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d5-4)・[四哲学の責務と関係](../../documents/knowledge/subjects/dev-philosophy/SERA.md)
-2. **判断の所在。** SERAは必要性や責務を考える基盤となる。個別の方法論を定める主体は適用条件や優先方針を選び、現場の実践者にはその条件のもとでなお選べることと判断の基準を伝える。ユーザーがWorkで前提にしたいGit・GitHubは、実践する環境の条件に当たる。Linux開発でのDockerファーストは手段を選ぶ際の優先方針であり、Dockerを使えない現場まで適用範囲に含めるかは別途決める問い。両者を「前提」とだけ書くと、読者は適用できるかと、適用時に何を選ぶべきかを取り違え得る。[契約に相対する内部自由](../../documents/knowledge/subjects/dev-philosophy/scb/PHILOSOPHY.md#d3-4)・[必要と選択](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)
-3. **方法論どうしの関係。** 他の方法論に委ねる責務と、返された結果を受けて全体を引き受けた主体に残る判断を捉える。たとえば引継ぎでは、記録から後任が判断の意味と根拠を辿れるか（RTC）、その版と必要な環境を今も使えるか（EIC）、それらが結びついて実際に続きを担えるか（AJF）は別々に確かめられる。全体に必要な接続も、責務の分担に含める。[記録が担う引継ぎ](../../documents/knowledge/subjects/dev-philosophy/rtc/PHILOSOPHY.md#keeping-and-handing-on)・[環境の独立と依存](../../documents/knowledge/subjects/dev-philosophy/eic/PHILOSOPHY.md#environment-independence)・[部分の履行と全体の充足](../../documents/knowledge/subjects/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
+1. **一つの方法論を立てる単位。** 基点は、その主体が何を一つの全体として実現したいか。実践で続けて行うことだけでは一体にする理由として足りない。固有の責務を引き受け、その内側で実現手段を選べるなら、契約による分割をまず検討する。一体で担う場合には、分けると誰が何を引き受けられなくなるかを考える。RTCが記録と伝達を一体で扱うのは、当時の表現を後の主体が理解し利用できるところまでを引き受けるためである。[全体からの境界探索](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-1)・[分割と統合の判断](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)・[四哲学の責務と関係](../../documents/knowledge/canon/dev-philosophy/SERA.md)
+2. **判断の所在。** SERAは必要性や責務を考える基盤となる。個別の方法論を定める主体は適用条件や優先方針を選び、現場の実践者にはその条件のもとでなお選べることと判断の基準を伝える。ユーザーがWorkで前提にしたいGit・GitHubは、実践する環境の条件に当たる。Linux開発でのDockerファーストは手段を選ぶ際の優先方針であり、Dockerを使えない現場まで適用範囲に含めるかは別途決める問い。両者を「前提」とだけ書くと、読者は適用できるかと、適用時に何を選ぶべきかを取り違え得る。[契約に相対する内部自由](../../documents/knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d3-4)・[必要と選択](../../documents/knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#purpose-and-responsibility)
+3. **方法論どうしの関係。** 他の方法論に委ねる責務と、返された結果を受けて全体を引き受けた主体に残る判断を捉える。たとえば引継ぎでは、記録から後任が判断の意味と根拠を辿れるか（RTC）、その版と必要な環境を今も使えるか（EIC）、それらが結びついて実際に続きを担えるか（AJF）は別々に確かめられる。全体に必要な接続も、責務の分担に含める。[記録が担う引継ぎ](../../documents/knowledge/canon/dev-philosophy/rtc/PHILOSOPHY.md#keeping-and-handing-on)・[環境の独立と依存](../../documents/knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#environment-independence)・[部分の履行と全体の充足](../../documents/knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
 
-2026-12-05、各方法論がその責務の範囲で定めるひとまとまりの実践方法を「開発技法」と呼ぶことを採用した。ユーザーが示した用例は「AOD方法論のRECORDS技法」。技法は他の技法を利用できる。[共通定義](../../documents/knowledge/subjects/dev-methodology/METHODOLOGY.md#開発技法)・[命名の対話](../../documents/knowledge/records/dev-methodology-common-rules/2026-12-05-01-development-technique-naming/INDEX.md)
+2026-12-05、各方法論がその責務の範囲で定めるひとまとまりの実践方法を「開発技法」と呼ぶことを採用した。ユーザーが示した用例は「AOD方法論のRECORDS技法」。技法は他の技法を利用できる。[共通定義](../../documents/knowledge/canon/dev-methodology/METHODOLOGY.md#開発技法)・[命名の対話](../../documents/knowledge/records/dev-methodology-common-rules/2026-12-05-01-development-technique-naming/INDEX.md)
 
 **再開時の問い。** 共通規則案では、方法論の責務と他との接続、適用条件と依存先、実践者に委ねる判断、戦略と実行手順、目的を果たしたかの確認を取り上げた。共通の適用原則は方法論の入口に置いた。各方法論については、その責務に照らしてどの手順や依存先を定めるかを詰める。
 
 ## 開発方法論に移るための事前調査（2026-11-29）
 
-開発哲学の補足を含む `5ded7a6` を対象ブランチにpushした時点で、[方法論のsubjects](../../documents/knowledge/subjects/dev-methodology/INDEX.md)にあるのは索引のみ。現行の方法論名を冠するrecordsは5スレッド・8件の取り込みで、うち4件がWorkの草案化と読後の指摘に当たる。
+開発哲学の補足を含む `5ded7a6` を対象ブランチにpushした時点で、[方法論のsubjects](../../documents/knowledge/canon/dev-methodology/INDEX.md)にあるのは索引のみ。現行の方法論名を冠するrecordsは5スレッド・8件の取り込みで、うち4件がWorkの草案化と読後の指摘に当たる。
 
 **個別方法論の検討材料。** 方法論名を冠する残りの記録には、[契約適合と利用者の成果を検証する判断](../../documents/knowledge/records/dev-methodology-contract-and-outcome-verification/2026-11-28-01-contract-and-outcome-checks/files/RECORD.md)、[プロジェクト所有の書き込み先に関する提案](../../documents/knowledge/records/dev-methodology-project-root-write-boundary/2026-11-28-01-root-write-proposal/files/ISSUE_199_BODY.md)、[YAGNIとカプセル化に関する発言](../../documents/knowledge/records/dev-methodology-yagni-and-encapsulation-horizon/2026-11-28-01-guideline-scope/DIALOGUE.md)がある。とくに、要否が未確定な将来のためにどこまで先行設計・実装するかは、[四哲学を仮決定した際に方法論へ委ねた問い](../../documents/knowledge/records/dev-philosophy-sera-review-and-provisional-adoption/2026-11-28-03-provisional-adoption/files/RECORD.md)である。

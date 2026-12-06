@@ -1,6 +1,6 @@
 # Glossary技法
 
-- updated_at: 2026-12-06-10-49-31
+- updated_at: 2026-12-06-12-21-13
 
 **AOD方法論のGlossary技法は、ある文脈で共有する言葉（ユビキタス言語）を制定し、別の主体がその言葉から同じ対象と範囲を把握できるようにする方法である。** 制定時の対話を知らないAIや人間も、用語集を引いて「いま扱っている事例をこの語で呼べるか」を判断できるようにする。
 
@@ -10,7 +10,7 @@
 
 **推奨配置は `documents/glossary/` とする。** プロジェクトで共有する語は、まずこの用語集にまとめる。文書置き場に別の名前を使うプロジェクトでは、その直下に置く。たとえば `docs/` を使う場合は `docs/glossary/` となる。
 
-**用途や語を共有する範囲を明示的に分けたい場合は、その範囲を扱う階層に `glossary/` を置ける。** どこで境界を引くかは、その文脈を担う主体が目的と責務に照らして決める。たとえばDevArtifactsで、開発方法論の間で用いる「開発技法」と、リポジトリ運営で用いる語をそれぞれの体系で定義したいなら、前者には `documents/knowledge/subjects/dev-methodology/glossary/`、後者には `documents/repository/glossary/` を使える。[SCB哲学における各階層の責務](../../dev-philosophy/scb/PHILOSOPHY.md#d5-4)
+**用途や語を共有する範囲を明示的に分けたい場合は、その範囲を扱う階層に `glossary/` を置ける。** どこで境界を引くかは、その文脈を担う主体が目的と責務に照らして決める。たとえばDevArtifactsで、開発方法論の間で用いる「開発技法」と、リポジトリ運営で用いる語をそれぞれの体系で定義したいなら、前者には `documents/knowledge/canon/dev-methodology/glossary/`、後者には `documents/repository/glossary/` を使える。[SCB哲学における各階層の責務](../../dev-philosophy/scb/PHILOSOPHY.md#d5-4)
 
 各用語集には文脈ごとに英語名のMarkdownファイルを置く。次は、ゲームで共有する語を推奨配置にまとめ、セーブ管理と所持品管理の語をファイルで分ける例である。
 
