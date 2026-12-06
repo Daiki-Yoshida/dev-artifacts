@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-06-12-25-06
+- updated_at: 2026-12-06-12-34-46
 
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
@@ -46,4 +46,4 @@ Original discussions and source materials preserved for later reference. Choose 
 ## Repository knowledge management
 
 - [Designing DevArtifacts records](record-model-redesign/INDEX.md) — Discussion establishing threads and capture scope, with the record model and intake procedure from that time.
-- [Establishing editing rules for the DevArtifacts canon](subject-model-redesign/INDEX.md) — How the authors established the initial rules for organizing material from records into philosophy and methodology texts.
+- [Establishing editing rules for the DevArtifacts canon](subject-model-redesign/INDEX.md) — The initial rules for editing philosophy and methodology texts, their revision to reflect how the author develops those texts, and the decision to name the collection CANON.
