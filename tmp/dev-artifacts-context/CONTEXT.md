@@ -8,6 +8,8 @@ Work方法論の検討は、[Work方法論の作業コンテキスト](work/CONT
 
 AI指向文書運用方法論（`ai-oriented-documentation`）は、内容がある程度固まった段階で、このリポジトリ自身の文書とAIの作業コンテキストにも適用する。制定時からこれらの利用場面を考慮する。[専用コンテキストの自己適用方針](ai-oriented-documentation/CONTEXT.md#自分たちの文書にも適用する方針)
 
+再構成Workの現在地と残件は[Workの再開地点](../../documents/works/refactor/rebuild-dev-artifacts/STATE.md)を参照する。
+
 ## dev-artifacts が果たす目的
 
 ユーザーが実現したいのは、他のプロジェクトでも、そこに参加したAIにSERA開発哲学とそれに基づく方法論を渡し、そのAIが実際の開発判断でそれらに従えるようにすること。この対話でAIが草案を読み、SERAを上位に置いて設計の判断を捉え直したことは、利用先で実現したいことの具体例である。
