@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-06-17-51
+- updated_at: 2026-12-07-18-04-30
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The discussion of B now concerns the desire that project structure should fulfil. The earlier project kept independent adoption units within one shared history for cross-module review. This case and the earlier workspace guidance inform a proposed definition under SERA. The author is considering the scope before deciding whether A and B warrant independent methodologies. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The author is deriving B's purpose from concrete needs. The management-root/component case joins independent ownership of the development environment and product code with a shared entry for AI working across components. The historical presentation supplies a login change that tests both needs. B's wider definition remains open. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 

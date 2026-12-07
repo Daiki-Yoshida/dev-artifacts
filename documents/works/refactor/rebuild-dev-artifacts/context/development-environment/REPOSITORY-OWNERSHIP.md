@@ -1,8 +1,16 @@
 # Project and repository ownership and placement
 
-- updated_at: 2026-12-07-06-17-51
+- updated_at: 2026-12-07-18-04-30
 
 The author is exploring the underlying desire for project structure before deciding what B governs. B and A are working labels for separate discussions. Their standing as independent methodologies is open.
+
+## Why separate repositories share a project entry point
+
+The author identifies the management-root/component structure as one technique. The historical presentation `管理ルートとコンポーネント_設計紹介.pptx` (October 2026, slides 2–11 and speaker notes) illustrates the need with a login change spanning a web application and an API. Someone starting in the backend checkout sees its local instructions first. The shared login contract, the frontend change and the check that both work together can be missed.
+
+The technique addresses two needs at once. Separate Git ownership lets the team maintain the common development environment and project decisions independently of each product's source, tests and releases. Placing the component checkouts under one project entry lets an agent start with the shared goal, find the affected repositories, read the relevant local rules, and bring results from each back to the project-wide check. The entry supplies context and routes work. The selected checkout supplies the execution location. The owning repository records the change and review.
+
+The scope of a tool determines where it belongs. A check spanning components has a project owner, while a component-specific test or migration stays with that component. The presentation describes the cost of maintaining a common entry and keeping its routing accurate (slides 8 and 12–15). Its file names and command examples are historical illustrations.
 
 ## What the earlier project actually kept together
 
@@ -14,4 +22,4 @@ The early workspace guidance assigned independent product history to a component
 
 SCB starts with the whole sought by the subject in the current context. Its division principle gives each responsibility independent meaning and internal freedom, and asks what positive reason supports keeping responsibilities together. A Git history and a directory are ways of realizing particular boundaries. EIC asks whether actual management and changes correspond to the responsibility undertaken. AJF includes the relationships between parts when those relationships are needed to fulfil the purpose of the whole. [SCB on the starting point](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-1) · [SCB on division and integration](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) · [EIC on management and dependencies](../../../../../knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#environment-independence) · [AJF on parts and whole](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
 
-Proposed desire for B: maintain a project as a coherent whole while allowing each part to be maintained and changed within the responsibility it carries. A possible scope is how the project expresses those responsibilities and their relationships in its development structure. Ownership, history, placement and adoption can express different boundaries. Which of them B should prescribe, and whether that warrants an independent methodology alongside A, remain for discussion. Work already uses the project's structure to select a checkout for a particular job. [Work workspace](../../../../../knowledge/canon/dev-methodology/work/WORKSPACE.md)
+For this case, the proposed desire is to let people and AI work across independently maintained parts from a shared understanding of the project, change each part where it is owned, and judge the combined result against the original goal. The open question for B is which relationships the project structure must make visible so a participant can do that. Independent histories and a hierarchical entry are one answer. The scope of B across other techniques and its relationship to A remain for discussion. Work already uses the project's structure to select a checkout for a particular job. [Work workspace](../../../../../knowledge/canon/dev-methodology/work/WORKSPACE.md)
