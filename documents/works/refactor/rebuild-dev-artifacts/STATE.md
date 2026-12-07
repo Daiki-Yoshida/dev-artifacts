@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-18-04-30
+- updated_at: 2026-12-07-18-19-40
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author is deriving B's purpose from concrete needs. The management-root/component case joins independent ownership of the development environment and product code with a shared entry for AI working across components. The historical presentation supplies a login change that tests both needs. B's wider definition remains open. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B discussion](context/development-environment/REPOSITORY-OWNERSHIP.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The author is considering B from the standpoint of entrusting development to an AI. The current proposal concerns how project structure lets the agent identify its development target, the environment it relies on and the responsibilities that apply to its assignment. The management-root/component layout illustrates one technique. B's definition remains open. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B proposal](context/development-environment/REPOSITORY-OWNERSHIP.md#a-proposed-purpose-for-b) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 

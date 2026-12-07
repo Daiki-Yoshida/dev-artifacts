@@ -1,6 +1,6 @@
 # Project and repository ownership and placement
 
-- updated_at: 2026-12-07-18-04-30
+- updated_at: 2026-12-07-18-19-40
 
 The author is exploring the underlying desire for project structure before deciding what B governs. B and A are working labels for separate discussions. Their standing as independent methodologies is open.
 
@@ -22,4 +22,10 @@ The early workspace guidance assigned independent product history to a component
 
 SCB starts with the whole sought by the subject in the current context. Its division principle gives each responsibility independent meaning and internal freedom, and asks what positive reason supports keeping responsibilities together. A Git history and a directory are ways of realizing particular boundaries. EIC asks whether actual management and changes correspond to the responsibility undertaken. AJF includes the relationships between parts when those relationships are needed to fulfil the purpose of the whole. [SCB on the starting point](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-1) · [SCB on division and integration](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) · [EIC on management and dependencies](../../../../../knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#environment-independence) · [AJF on parts and whole](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
 
-For this case, the proposed desire is to let people and AI work across independently maintained parts from a shared understanding of the project, change each part where it is owned, and judge the combined result against the original goal. The open question for B is which relationships the project structure must make visible so a participant can do that. Independent histories and a hierarchical entry are one answer. The scope of B across other techniques and its relationship to A remain for discussion. Work already uses the project's structure to select a checkout for a particular job. [Work workspace](../../../../../knowledge/canon/dev-methodology/work/WORKSPACE.md)
+## A proposed purpose for B
+
+The proposed starting point is a project maintainer who wants to entrust development to an AI. A new agent should be able to use its assignment and the project's structure to identify what it is developing, what it can rely on as its environment, where the project-wide and local contracts apply, and where its changes belong. The maintainer gives those relationships concrete form through the project entry point, the placement of the development target and its supporting tools, and responsibility for maintaining each. This need also arises within a single repository.
+
+For a login change, the web application and API are the development target and the shared verification tool is part of the environment. For an assignment to improve that tool, it becomes the development target and the application and API can supply cases for verification. The same checkout layout serves both assignments. Its usefulness lies in revealing each part's responsibility so the agent can interpret it in light of the requested outcome. [SCB on the subject and its role](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d2-1) · [EIC on the relativity of an environment and on developing it](../../../../../knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#conditions-and-state)
+
+In the management-root/component technique, the common entry connects the project context to the affected components, and separate histories express where each change belongs. This is one way to realize the proposed purpose. The distinction under discussion is between designing a project structure in which an AI can identify and act within these boundaries (B), and providing the operations that run against the selected target (A). The formal definition and the division into methodologies remain open.
