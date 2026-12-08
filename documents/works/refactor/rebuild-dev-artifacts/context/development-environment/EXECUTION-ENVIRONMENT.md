@@ -1,10 +1,12 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-09-03-00-02
+- updated_at: 2026-12-09-03-03-37
 
-The author is considering a single methodology for PWS and the topics provisionally called A. APWS is the working name for this option. Its underlying purpose and formal scope are open.
+The author is considering a single methodology for PWS and the topics provisionally called A. APWS is the working name for this option. Its formal name, scope and techniques remain open.
 
-The author identifies easier handoff to another person or AI as a benefit. A proposed starting point is the desire to manage the project's workspace, environment and development operations alongside the product itself. That need can arise on the first day of a project and throughout its development, including when the same person continues the work.
+## What the project should manage
+
+The author wants the project itself to be part of what it manages. This includes the product under development and the development environment in which the project lives. The project defines and maintains its own structure, how its environment is built, and the rules by which development takes place. For example, changing how the game is built or tested is a change to the game project even when the game code stays the same. Easier handoff to another person or AI is one benefit.
 
 ## Why consider one methodology?
 
