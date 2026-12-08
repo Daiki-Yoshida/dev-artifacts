@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-19-17-47
+- updated_at: 2026-12-08-19-33-27
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The draft specification for TECHNIQUE-PWS-ROOT covers adoption, Git ownership, nested primary checkouts and resolution from the project entry point. Work uses the resulting structure to select a checkout for a particular job. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Technique draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-ROOT.md) · [Design case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+Review the TECHNIQUE-PWS-LAYOUT draft, especially the base for scratch files when working across repositories. Research also suggests two additions to TECHNIQUE-PWS-ROOT for discussion: reconstructing the component checkouts from a fresh root and routing to the owner of component documentation. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Layout draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md) · [Root candidates and evidence](context/development-environment/WORKSPACE-LAYOUT.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
