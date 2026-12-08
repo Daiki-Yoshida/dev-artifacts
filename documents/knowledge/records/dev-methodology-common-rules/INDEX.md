@@ -1,6 +1,6 @@
 # Common methodology rules
 
-- updated_at: 2026-12-08-19-14-19
+- updated_at: 2026-12-08-19-24-06
 
 This thread traces what methodologies should define in common and how SERA informs those decisions.
 
@@ -8,3 +8,4 @@ This thread traces what methodologies should define in common and how SERA infor
 - [Intake on 2026-12-04](2026-12-04-01-methodology-scope/INDEX.md) — The responsibility a methodology governs, AI judgment outside that scope and selection of methodologies from the entry point.
 - [Naming and adopting the development technique](2026-12-05-01-development-technique-naming/INDEX.md) — Discussion of a common name for the practical methods defined by individual methodologies and adoption of "開発技法". The RECORDS technique of AOD is the example.
 - [Naming individual development techniques](2026-12-08-01-technique-naming-convention/INDEX.md) — Adoption of the methodology short name and one-word technique name, with Japanese and English forms and filenames.
+- [Applying the common technique names](2026-12-08-02-applying-technique-names/INDEX.md) — Application to all nine AOD techniques, the PWS management root technique and the four Work techniques.
