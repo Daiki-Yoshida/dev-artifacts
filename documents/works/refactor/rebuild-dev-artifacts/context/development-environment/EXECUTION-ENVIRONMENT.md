@@ -1,16 +1,16 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-09-03-08-34
+- updated_at: 2026-12-09-03-16-05
 
-The author is considering a single methodology for PWS and the topics provisionally called A. APWS is the working name for this option. Its formal name, scope and techniques remain open.
+The author chose "自己包含型プロジェクト管理方法論" (Self-Inclusive Project Management, SIPM, `self-inclusive-project-management`) as the name for the methodology bringing together workspace structure and development environment practices.
 
 ## What the project should manage
 
-The author wants a project to manage the development of its product and to include the project itself within that responsibility. In a game project, implementing and testing a change to the save system is part of the development being managed. The same project also defines and maintains the repository structure, environment and operations used to make and verify that change. A methodology name should convey both. Easier handoff to another person or AI is one benefit.
+The author wants a project to manage the development of its product and to include the project itself within that responsibility. In a game project, implementing and testing a change to the save system is part of the development being managed. The same project also defines and maintains the repository structure, environment and operations used to make and verify that change. Easier handoff to another person or AI is one benefit.
 
 ## Why consider one methodology?
 
-The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. The existing root and layout techniques and a possible `APWS-DOCKER` technique could retain distinct responsibilities within one methodology. Use the author's desired outcome for a project and its developers to assess that grouping. The proposed name and technique prefix remain provisional.
+The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. The existing root and layout techniques and a possible `SIPM-DOCKER` technique could retain distinct responsibilities within one methodology. Use the author's desired outcome for a project and its developers to assess that grouping.
 
 ## Why the author chose Docker
 
@@ -22,7 +22,7 @@ The author also wants to define how projects use `AGENTS.md` and similar AI inst
 
 ## Open design question: PWS and project-provided operations
 
-The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of the new rule and the choice between separate and combined methodologies are open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of this rule within SIPM remains open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
 
 Use a CI signing job to test the boundary. PWS-SECRETS defines what the project protects and the allowed disclosure. A proposed responsibility for A is to provide a signing operation with specified inputs, execution authority, effects and outputs. Permission to request a signature can be distinct from permission to read the key or alter the signing code. Also test independent uses: changing repository ownership while keeping the same public operation, and providing a common local/CI check in a single repository. [PWS-SECRETS](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-SECRETS.md)
 
