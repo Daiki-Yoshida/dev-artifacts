@@ -1,6 +1,6 @@
 # PWS-SECRETS技法
 
-- updated_at: 2026-12-09-02-15-30
+- updated_at: 2026-12-09-02-17-11
 
 **PWS-SECRETS技法**は、プロジェクトがローカルで扱う秘密情報をプロジェクトルートの `./.secrets/` に集約し、意図しない追跡・参照・公開から保護する技法である。
 
@@ -8,7 +8,7 @@
 
 パスワード、トークン、秘密鍵、データの暗号化鍵など、秘密を保つ必要がある値を含むファイルは `<project-root>/.secrets/` に集約する。ディレクトリ全体を一単位として、Git・配布・外部公開の対象とAIのアクセス範囲から外す。
 
-実値を記入する環境変数ファイルは、環境別・端末別の上書き用も含め、元のファイル名のまま `<project-root>/.secrets/<ファイル名>` に置く。ファイル全体が保護対象である。たとえば `.env.local` の配置先は `<project-root>/.secrets/.env.local` である。`.env`、`.env.production`、`.env.development.local`、先頭にドットのない `env.local` にも同じ規則を適用する。
+実値を記入する環境変数ファイルは、環境別・端末別の上書き用も含め、元のファイル名のまま `<project-root>/.secrets/<ファイル名>` に置く。ファイル全体が保護対象である。たとえば `.env.local` の配置先は `<project-root>/.secrets/.env.local` である。`.env`、`.env.production`、`.env.development.local` にも同じ規則を適用する。
 
 見本を使う場合、たとえば `.env.local` 用には、設定項目を保守するリポジトリの `config/.env.local.example` に変数名とダミー値だけを記す。初回は、管理者が保管場所に保護を適用してから、見本を `<project-root>/.secrets/.env.local` としてコピーする。環境を用意する人はそこで実値を記入し、そのパスをアプリケーションの読み込み先に指定する。[PWS-LAYOUT技法の設定置き場](TECHNIQUE-PWS-LAYOUT.md#設定置き場を決める)
 
