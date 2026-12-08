@@ -1,12 +1,12 @@
 # Workspace layout and management root findings
 
-- updated_at: 2026-12-08-19-43-16
+- updated_at: 2026-12-08-19-46-21
 
 ## Directory layout draft
 
 Two game projects put environment tests and maintained scripts in the management repository. One product component has its own test suites and uses its `scripts/` for game code. Both management repositories track design material under `tmp/documents/`. Treat existing tracked material as project data when introducing a scratch directory.
 
-The earlier strategy colocated unit and contract tests with their owners and used a separate top-level location for cross-runtime tests. A later validation fixture used an isolated checkout and wrote its smoke result under `tests/tmp/`. The new draft proposes `tests/` under the owning repository and a single scratch location for a project-scoped task. The scratch base and fixture paths are proposals, not conventions observed consistently in these projects. [Earlier test placement](https://github.com/Daiki-Yoshida/dev-artifacts/blob/e760eb38841650d60739750953c8342b639ce6f0/artifacts/design-principles/PROJECT_STRUCTURE.md#4-test-file-placement) · [Isolated checkout evaluation](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/tests/evaluations/project-root-isolated-checkout/2026-10-12-quick1.md#evidence-summary) · [Directory layout draft](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md)
+The earlier strategy colocated unit and contract tests with their owners and used a separate top-level location for cross-runtime tests. A later validation fixture used an isolated checkout and wrote its smoke result under `tests/tmp/`. The author selected the current project root’s `./tmp/` for scratch files whose location the developer controls. The layout draft also proposes `tests/` and fixture paths under the owning repository. [Earlier test placement](https://github.com/Daiki-Yoshida/dev-artifacts/blob/e760eb38841650d60739750953c8342b639ce6f0/artifacts/design-principles/PROJECT_STRUCTURE.md#4-test-file-placement) · [Isolated checkout evaluation](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/tests/evaluations/project-root-isolated-checkout/2026-10-12-quick1.md#evidence-summary) · [Directory layout draft](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md)
 
 ## Evidence for TECHNIQUE-PWS-ROOT
 
