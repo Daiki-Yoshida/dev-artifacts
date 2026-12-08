@@ -1,8 +1,12 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-09-02-50-46
+- updated_at: 2026-12-09-02-57-13
 
-Methodology A is a working label. Its overall scope and its relationship to PWS remain open.
+The author is considering a single methodology for PWS and the topics provisionally called A. APWS is the working name for this option. Its underlying purpose and formal scope are open.
+
+## Why consider one methodology?
+
+The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. The existing root and layout techniques and a possible `APWS-DOCKER` technique could retain distinct responsibilities within one methodology. Use the author's desired outcome for a project and its developers to assess that grouping. The proposed name and technique prefix remain provisional.
 
 ## Why the author chose Docker
 
