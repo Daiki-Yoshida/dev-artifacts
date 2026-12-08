@@ -1,6 +1,6 @@
 # Workspace structure and repository ownership
 
-- updated_at: 2026-12-08-18-27-02
+- updated_at: 2026-12-08-18-41-44
 
 ## Scope of the PWS discussion
 
@@ -10,7 +10,7 @@ In a game project, developing the backend, developing the frontend and maintaini
 
 ## Why separate repositories share a project entry point
 
-The author identifies the management-root/component structure as one technique. The historical presentation `管理ルートとコンポーネント_設計紹介.pptx` (October 2026, slides 2–11 and speaker notes) illustrates the need with a login change spanning a web application and an API. Someone starting in the backend checkout sees its local instructions first. The shared login contract, the frontend change and the check that both work together can be missed.
+Management Root Layout is the PWS technique for arranging a management root and independent component repositories. The historical presentation `管理ルートとコンポーネント_設計紹介.pptx` (October 2026, slides 2–11 and speaker notes) illustrates the need with a login change spanning a web application and an API. Someone starting in the backend checkout sees its local instructions first. The shared login contract, the frontend change and the check that both work together can be missed.
 
 The technique addresses two needs at once. Separate Git ownership lets the team maintain the common development environment and project decisions independently of each product's source, tests and releases. Placing the component checkouts under one project entry lets an agent start with the shared goal, find the affected repositories, read the relevant local rules, and bring results from each back to the project-wide check. The entry supplies context and routes work. The selected checkout supplies the execution location. The owning repository records the change and review.
 

@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-18-32-45
+- updated_at: 2026-12-08-18-41-44
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The management-root/component technique under Project Workspace Structure (PWS) has a draft for review. It covers adoption, Git ownership, nested primary checkouts and resolution from the project entry point. Work uses the resulting structure to select a checkout for a particular job. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Technique draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-MANAGEMENT-ROOT-COMPONENT.md) · [Design case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The author adopted the name Management Root Layout for the PWS technique. Its operating specification is in draft. It covers adoption, Git ownership, nested primary checkouts and resolution from the project entry point. Work uses the resulting structure to select a checkout for a particular job. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Technique draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-MANAGEMENT-ROOT-LAYOUT.md) · [Design case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
