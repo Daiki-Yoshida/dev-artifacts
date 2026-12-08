@@ -1,8 +1,8 @@
-# WORK-CONTEXT開発技法
+# WORK-CONTEXT技法
 
-- updated_at: 2026-12-08-19-15-07
+- updated_at: 2026-12-08-19-18-59
 
-**WORK-CONTEXTは、WORK-DOCUMENTSの子技法である。一件のWorkで判断に使う知識を主題ごとに整理し、元の会話を持たない担当者やAIが、必要なときに必要な範囲を取り出して使えるようにする。** 同じWorkに参加する人やAIは、Gitで共有された版の `documents/works/<work-type>/<work-name>/context/` を共同で維持する。[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)
+**WORK-CONTEXT技法は、WORK-DOCUMENTS技法の子技法である。一件のWorkで判断に使う知識を主題ごとに整理し、元の会話を持たない担当者やAIが、必要なときに必要な範囲を取り出して使えるようにする。** 同じWorkに参加する人やAIは、Gitで共有された版の `documents/works/<work-type>/<work-name>/context/` を共同で維持する。[WORK-DOCUMENTS技法](TECHNIQUE-WORK-DOCUMENTS.md)
 
 ## 判断に必要な知識を残す
 

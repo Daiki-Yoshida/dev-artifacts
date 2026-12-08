@@ -1,6 +1,6 @@
 # Work practices under review
 
-- updated_at: 2026-12-08-19-15-07
+- updated_at: 2026-12-08-19-18-59
 
 The six cases below were compared with the current Japanese canon. The review found an existing way to act in each case. A shared procedure would need a purpose that these provisions and project-specific decisions leave unmet. This is a research finding for discussion. [Scope of a methodology](../../../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論を適用する範囲) · [AJF on necessity](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#aon)
 
@@ -14,7 +14,7 @@ The participant records who was asked to do what in `STATE.md`, then updates the
 
 In a game project, an executor delivered a fix and tests. Review found that a test could pass even if the town whose reachability mattered was missing. The same Work received a focused follow-up. The integrated result was later accepted, with closure still pending. Another project passed functional checks against a provisional specification before the party responsible for it supplied a different requirement.
 
-AJF relates each observation to the outcome it supports and assigns the remaining judgment according to the agreement. During execution, the lifecycle already requires comparing results with the acceptance criteria and recording the verified scope, evidence and remaining action. WORK-CONTEXT illustrates the same limitation with a test covering a single device and a later question about multiple devices. The responsible party can use these provisions for a returned result, including a request for further evidence. [AJF on fulfilment](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#fulfilment) · [Work in progress](../../../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#作業を進め判断と結果を残す) · [Checking an earlier finding](../../../../../knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する) · [Earlier verification guidance](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/operation/VERIFICATION_AND_DONE.md)
+AJF relates each observation to the outcome it supports and assigns the remaining judgment according to the agreement. During execution, the lifecycle already requires comparing results with the acceptance criteria and recording the verified scope, evidence and remaining action. TECHNIQUE-WORK-CONTEXT illustrates the same limitation with a test covering a single device and a later question about multiple devices. The responsible party can use these provisions for a returned result, including a request for further evidence. [AJF on fulfilment](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#fulfilment) · [Work in progress](../../../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#作業を進め判断と結果を残す) · [Checking an earlier finding](../../../../../knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する) · [Earlier verification guidance](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/operation/VERIFICATION_AND_DONE.md)
 
 ## Additional cases for the existing techniques
 

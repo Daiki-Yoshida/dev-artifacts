@@ -1,8 +1,8 @@
-# WORK-ISSUE開発技法
+# WORK-ISSUE技法
 
-- updated_at: 2026-12-08-19-15-07
+- updated_at: 2026-12-08-19-18-59
 
-**Work Issueは、一件のWorkに一つ対応する専用のGitHub Issueである。** WORK-ISSUE開発技法は、Workを立てたときにその窓口を用意し、担当が替わっても現在の契約と作業文書に辿り着けるようにする方法を定める。[WORK-IDENTITY開発技法](TECHNIQUE-WORK-IDENTITY.md)・[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)
+**Work Issueは、一件のWorkに一つ対応する専用のGitHub Issueである。** WORK-ISSUE技法は、Workを立てたときにその窓口を用意し、担当が替わっても現在の契約と作業文書に辿り着けるようにする方法を定める。[WORK-IDENTITY技法](TECHNIQUE-WORK-IDENTITY.md)・[WORK-DOCUMENTS技法](TECHNIQUE-WORK-DOCUMENTS.md)
 
 ## Work Issueを新設する
 
