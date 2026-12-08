@@ -1,8 +1,8 @@
 # Docker, public commands, CI and environment resources
 
-- updated_at: 2026-12-07-05-40-30
+- updated_at: 2026-12-08-18-27-02
 
-The author reserved these four topics for methodology A and will return to them after discussing B. A is a working label. The formal name and operating rules are open.
+The author reserved these four topics for methodology A and will return to them after discussing Project Workspace Structure (PWS). A is a working label. The formal name and operating rules are open.
 
 ## Where to resume
 

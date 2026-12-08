@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-18-15-38
+- updated_at: 2026-12-08-18-27-02
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author's working definition of B applies SERA to folder, file and repository structure for AI-driven development. Nesting component checkouts under a management root is one technique for combining independent ownership with shared project context. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B proposal](context/development-environment/REPOSITORY-OWNERSHIP.md#a-proposed-purpose-for-b) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+Project Workspace Structure (PWS) now has a canon entry and definition. The management-root/component technique is the concrete case under discussion. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [PWS definition](../../../knowledge/canon/dev-methodology/project-workspace-structure/PWS.md) · [Management-root case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 

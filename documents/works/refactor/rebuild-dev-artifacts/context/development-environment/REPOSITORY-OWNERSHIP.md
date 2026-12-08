@@ -1,12 +1,12 @@
-# Project structure for AI-driven development
+# Workspace structure and repository ownership
 
-- updated_at: 2026-12-08-18-15-38
+- updated_at: 2026-12-08-18-27-02
 
-## A proposed purpose for B
+## Scope of the PWS discussion
 
-The author's working definition of B is to apply SERA to the design and maintenance of a project's folder, file and repository structure for AI-driven development. Establish the boundaries of the responsibilities the project undertakes and give them a place in that structure.
+The author adopted Project Workspace Structure (PWS) for the topic previously called B. The methodology applies to human-only projects as well. AI-driven development is a priority use case, particularly when a change spans repositories. [PWS definition and scope](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/PWS.md)
 
-In a game project, developing the backend, developing the frontend and maintaining the development environment can each answer a distinct need. The project can express those boundaries through the placement and ownership of source, tests, CI configuration and documentation. In the CI example, B concerns which repository maintains the configuration and where to find it. A concerns how the verification runs.
+In a game project, developing the backend, developing the frontend and maintaining the development environment can each answer a distinct need. The project can express those boundaries through the placement and ownership of source, tests, CI configuration and documentation. In the CI example, PWS concerns which repository maintains the configuration and where to find it. The execution-environment discussion (A) concerns how the verification runs.
 
 ## Why separate repositories share a project entry point
 
