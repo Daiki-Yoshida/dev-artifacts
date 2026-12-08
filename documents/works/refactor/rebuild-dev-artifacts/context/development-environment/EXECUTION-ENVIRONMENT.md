@@ -1,8 +1,16 @@
-# Docker, public commands, CI and environment resources
+# Development environment aims and practices
 
-- updated_at: 2026-12-09-02-42-53
+- updated_at: 2026-12-09-02-50-46
 
-Methodology A is a working label for the discussion of how to build a project's development environment. Docker, public commands, CI and environment resources are topics the author has identified so far. Providing established entry points for AI addresses one need. The author's broader aims are still open. Elicit the development situations and outcomes the author cares about before deciding how A relates to PWS.
+Methodology A is a working label. Its overall scope and its relationship to PWS remain open.
+
+## Why the author chose Docker
+
+The author wants the project repository on GitHub to be the source of truth for the development target, including the definition of its development environment. Project-specific dependencies belong to the Docker environment. Git tracks the files that define how to build and run it. A developer can obtain the definition for a given revision without reconstructing the setup of the machine on which it was last used.
+
+## Other questions the author wants to settle
+
+The author also wants to define how projects use `AGENTS.md` and similar AI instructions, what form `README.md` takes, and how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. These examples leave room for other needs. The file formats, the division of responsibilities, and which methodology owns each rule are open.
 
 ## Open design question: PWS and project-provided operations
 
@@ -10,7 +18,7 @@ The author proposes that AI use the project's established entry for operations w
 
 Use a CI signing job to test the boundary. PWS-SECRETS defines what the project protects and the allowed disclosure. A proposed responsibility for A is to provide a signing operation with specified inputs, execution authority, effects and outputs. Permission to request a signature can be distinct from permission to read the key or alter the signing code. Also test independent uses: changing repository ownership while keeping the same public operation, and providing a common local/CI check in a single repository. [PWS-SECRETS](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-SECRETS.md)
 
-## Where to resume
+## Evidence from the earlier distribution
 
 The earlier pack kept project runtimes in a repository-managed execution environment, exposed operations through Make or an equivalent public interface, and had local development and CI use the same final check. It reused shareable resources and kept the identity of a selected mutable resource consistent through startup, verification, stop and cleanup. [Earlier execution model](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/EXECUTION_MODEL.md) · [Commands and CI](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md) · [Host and container resources](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/HOST_AND_CONTAINER.md)
 
