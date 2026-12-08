@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-09-03-20-01
+- updated_at: 2026-12-09-03-30-01
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-[Self-Inclusive Project Management (SIPM)](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) has its own canon directory. The three techniques to absorb from PWS are ROOT (repository ownership and checkout layout), LAYOUT (standard paths) and SECRETS (protection of local secrets). Retire `project-workspace-structure/` after absorbing the techniques and updating their callers, including the Work methodology's reference to ROOT. [Workspace research](context/development-environment/WORKSPACE-LAYOUT.md) · [Development environment questions](context/development-environment/EXECUTION-ENVIRONMENT.md)
+[Self-Inclusive Project Management (SIPM)](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) covers the product, its development and the project’s own environment and rules. Its canon now defines ROOT (independent Git ownership behind one project entry), LAYOUT (paths and tracking for maintained and local files), and SECRETS (custody of local values and authority to use them). ROOT and LAYOUT retain draft status. Work routes checkout selection to the SIPM ownership rules. Docker, project-provided commands, CI, README and agent instruction conventions remain open. [Workspace research](context/development-environment/WORKSPACE-LAYOUT.md) · [Development environment questions](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 

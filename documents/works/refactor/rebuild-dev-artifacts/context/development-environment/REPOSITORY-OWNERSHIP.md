@@ -1,16 +1,16 @@
 # Workspace structure and repository ownership
 
-- updated_at: 2026-12-08-19-17-47
+- updated_at: 2026-12-09-03-30-01
 
-## Scope of the PWS discussion
+## Repository ownership within SIPM
 
-The author adopted Project Workspace Structure (PWS) for the topic previously called B. The methodology applies to human-only projects as well. AI-driven development is a priority use case, particularly when a change spans repositories. [PWS definition and scope](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/PWS.md)
+A game project maintains its backend, frontend and the environment used to develop them. SIPM-ROOT assigns responsibility for each change to an owning Git repository and makes those owners reachable from one project entry. This applies to human-only development as well. For an AI moving between repositories, that entry supplies the shared contract and a route to the relevant local instructions. [SIPM definition](../../../../../knowledge/canon/dev-methodology/self-inclusive-project-management/SIPM.md) · [SIPM-ROOT](../../../../../knowledge/canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md)
 
-In a game project, developing the backend, developing the frontend and maintaining the development environment can each answer a distinct need. The project can express those boundaries through the placement and ownership of source, tests, CI configuration and documentation. In the CI example, PWS concerns which repository maintains the configuration and where to find it. The execution-environment discussion (A) concerns how the verification runs.
+For a CI check, the owner of the integration maintains its configuration. How the project provides a repeatable operation to execute that check is a separate design question within SIPM. [Execution environment discussion](EXECUTION-ENVIRONMENT.md)
 
 ## Why separate repositories share a project entry point
 
-TECHNIQUE-PWS-ROOT arranges independent component checkouts under a management root. The historical presentation `管理ルートとコンポーネント_設計紹介.pptx` (October 2026, slides 2–11 and speaker notes) illustrates the need with a login change spanning a web application and an API. Someone starting in the backend checkout sees its local instructions first. The shared login contract, the frontend change and the check that both work together can be missed.
+SIPM-ROOT arranges independent component checkouts under a management root. The historical presentation `管理ルートとコンポーネント_設計紹介.pptx` (October 2026, slides 2–11 and speaker notes) illustrates the need with a login change spanning a web application and an API. Someone starting in the backend checkout sees its local instructions first. The shared login contract, the frontend change and the check that both work together can be missed.
 
 The technique addresses two needs at once. Separate Git ownership lets the team maintain the common development environment and project decisions independently of each product's source, tests and releases. Placing the component checkouts under one project entry lets an agent start with the shared goal, find the affected repositories, read the relevant local rules, and bring results from each back to the project-wide check. The entry supplies context and routes work. The selected checkout supplies the execution location. The owning repository records the change and review.
 

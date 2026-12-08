@@ -1,8 +1,8 @@
 # 作業場所とリポジトリ
 
-- updated_at: 2026-12-08-19-17-47
+- updated_at: 2026-12-09-03-30-01
 
-一件のWorkを始めるときは、プロジェクト全体の文書と作業調整を担うリポジトリの基準作業ツリー（**Project Root**）から、そのWorkに適用される指示と変更先を確かめる。単一リポジトリでは、そのリポジトリが管理用の役割も担える。管理ルートとコンポーネントを分けた構成では、Project Rootの案内から必要なリポジトリを選ぶ。テストや編集は、その操作が対象とするcheckoutで行う。[PWS-ROOT技法の仕様案](../project-workspace-structure/TECHNIQUE-PWS-ROOT.md)
+一件のWorkを始めるときは、プロジェクト全体の文書と作業調整を担うリポジトリの基準作業ツリー（**Project Root**）から、そのWorkに適用される指示と変更先を確かめる。単一リポジトリでは、そのリポジトリが管理用の役割も担える。管理ルートとコンポーネントを分けた構成では、Project Rootの案内から必要なリポジトリを選ぶ。テストや編集は、その操作が対象とするcheckoutで行う。[SIPM-ROOT技法の仕様案](../self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md)
 
 ## Workドキュメントと専用worktreeの配置
 
