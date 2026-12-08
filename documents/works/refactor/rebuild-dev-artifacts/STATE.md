@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-18-27-02
+- updated_at: 2026-12-08-18-32-45
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-Project Workspace Structure (PWS) now has a canon entry and definition. The management-root/component technique is the concrete case under discussion. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [PWS definition](../../../knowledge/canon/dev-methodology/project-workspace-structure/PWS.md) · [Management-root case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The management-root/component technique under Project Workspace Structure (PWS) has a draft for review. It covers adoption, Git ownership, nested primary checkouts and resolution from the project entry point. Work uses the resulting structure to select a checkout for a particular job. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Technique draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-MANAGEMENT-ROOT-COMPONENT.md) · [Design case](context/development-environment/REPOSITORY-OWNERSHIP.md#why-separate-repositories-share-a-project-entry-point) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 

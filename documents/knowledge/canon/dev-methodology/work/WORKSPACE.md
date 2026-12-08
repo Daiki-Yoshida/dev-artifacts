@@ -1,8 +1,8 @@
 # 作業場所とリポジトリ
 
-- updated_at: 2026-12-06-14-58-55
+- updated_at: 2026-12-08-18-32-45
 
-**Project Root**は、プロジェクト全体の文書や作業調整を所有する管理用リポジトリ（Management Root Repository）の基準となる作業ツリーのルートである。AIはここからプロジェクトの指示・文書・コマンドを読み、対象のWorkとリポジトリを選ぶ。テストや編集を実行する場所は、その操作が対象とするリポジトリのcheckoutでよい。
+一件のWorkを始めるときは、プロジェクト全体の文書と作業調整を担うリポジトリの基準作業ツリー（**Project Root**）から、そのWorkに適用される指示と変更先を確かめる。単一リポジトリでは、そのリポジトリが管理用の役割も担える。管理ルートとコンポーネントを分けた構成では、Project Rootの案内から必要なリポジトリを選ぶ。テストや編集は、その操作が対象とするcheckoutで行う。[PWS方法論における構造の仕様案](../project-workspace-structure/TECHNIQUE-MANAGEMENT-ROOT-COMPONENT.md)
 
 ## Workドキュメントと専用worktreeの配置
 
@@ -22,7 +22,7 @@ Workを立てるとき、作業文書を管理用リポジトリの `documents/w
 
 ## 変更するリポジトリとcheckoutを選ぶ
 
-ゲーム本体を `game`、物理エンジンを `physics` と呼ぶプロジェクトなら、その識別子（repository selector）とWork Identityの組で各変更先を決める。識別子はプロジェクト内でリポジトリを特定する名前で、各リポジトリの基準ブランチ名は別に確認する。通常使う各リポジトリのcheckoutはProject Rootの下に置ける。
+ゲーム本体を `game`、物理エンジンを `physics` と呼ぶプロジェクトなら、その識別子（repository selector）とWork Identityの組で各変更先を決める。識別子はプロジェクト内でリポジトリを特定する名前で、各リポジトリの基準ブランチ名は別に確認する。
 
 既存のcheckoutで作業できるならそれを使う。同じリポジトリに並行して書き込む、別ブランチを安定した場所に残す、独立して破棄できる環境が要る、といった事情があれば専用worktreeを作る。たとえば `physics` だけに分離が要るなら `.worktrees/fix/character-position/physics/` を使い、`game` は既存のcheckoutで扱える。管理用リポジトリ自身のツールや契約を変えるときも、独立した開発・レビューが必要な変更に応じてブランチを選ぶ。
 

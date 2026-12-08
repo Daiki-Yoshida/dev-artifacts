@@ -1,6 +1,6 @@
 # CANONの定義と編集規則
 
-- updated_at: 2026-12-06-14-38-05
+- updated_at: 2026-12-08-18-32-45
 
 **DevArtifactsでは、開発哲学・開発方法論の実体をなす日本語の本文群をCANONと呼び、`documents/knowledge/canon/` に置く。** 創案者は、自分が最も直接に意味を捉えられる日本語で本文を読み、言葉が意図した範囲を表しているかを確かめ、議論しながら本文そのものを改訂する。各主題には、その考え方や実践方法を独立して理解するために必要な理由・条件・例を記す。個々の提案・仮決定・採用の区別は、それぞれの本文で示す。
 
@@ -18,7 +18,7 @@ DevArtifactsは他のプロジェクトのAIに開発哲学と開発方法論を
 - `dev-philosophy/` は、四哲学とその関係・命名を扱う。索引は、各哲学のフォルダの索引へ `scb/`、`eic/`、`rtc/`、`ajf/` の順に案内する。
 - `dev-methodology/` の入口には、共通の適用原則と個々の方法論のラベルを置く。各方法論は、その目的・適用条件・責務に即して名付けたフォルダに置く。ラベルには、その方法論が対象とする行為と規定する範囲を示す。[開発方法論の責務と適用](dev-methodology/METHODOLOGY.md)・[Label技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-LABEL.md#ラベルに書くこと)
 
-Work方法論とAOD方法論では、開発技法の本文に、技法の英語名を大文字にした `TECHNIQUE-<NAME>.md` という名前を付ける。たとえばHistory技法の本文は `TECHNIQUE-HISTORY.md` に置く。
+Work方法論、AOD方法論、PWS方法論では、開発技法の本文に、技法の英語名を大文字にした `TECHNIQUE-<NAME>.md` という名前を付ける。たとえばHistory技法の本文は `TECHNIQUE-HISTORY.md` に置く。
 
 一つの哲学や方法論の中では、同じ問いに答えるために必要な内容をまとめる。独立して理解する意味のある主題は分ける。
 
