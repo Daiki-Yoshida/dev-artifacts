@@ -1,12 +1,12 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-09-03-03-37
+- updated_at: 2026-12-09-03-08-34
 
 The author is considering a single methodology for PWS and the topics provisionally called A. APWS is the working name for this option. Its formal name, scope and techniques remain open.
 
 ## What the project should manage
 
-The author wants the project itself to be part of what it manages. This includes the product under development and the development environment in which the project lives. The project defines and maintains its own structure, how its environment is built, and the rules by which development takes place. For example, changing how the game is built or tested is a change to the game project even when the game code stays the same. Easier handoff to another person or AI is one benefit.
+The author wants a project to manage the development of its product and to include the project itself within that responsibility. In a game project, implementing and testing a change to the save system is part of the development being managed. The same project also defines and maintains the repository structure, environment and operations used to make and verify that change. A methodology name should convey both. Easier handoff to another person or AI is one benefit.
 
 ## Why consider one methodology?
 
