@@ -1,8 +1,8 @@
 # Development environment research
 
-- updated_at: 2026-12-08-19-43-16
+- updated_at: 2026-12-09-02-38-27
 
 - [Workspace structure and repository ownership](REPOSITORY-OWNERSHIP.md) — The design cases behind PWS, including why nesting independent checkouts can help an AI work across components and why one project consolidated repositories.
 - [Workspace layout and management root findings](WORKSPACE-LAYOUT.md) — Observed test, tool and scratch paths, the directory layout draft, and the evidence behind the management root's checkout and documentation ownership rules.
-- [Docker, public commands, CI and environment resources](EXECUTION-ENVIRONMENT.md) — The later discussion (A), earlier execution contracts and evaluation cases to revisit.
+- [Docker, public commands, CI and environment resources](EXECUTION-ENVIRONMENT.md) — The proposed scope of methodology A, the open boundary with PWS, and earlier public operation and CI examples.
 - [Practices in the earlier distribution](EARLIER-PRACTICES.md) — Repository ownership, runtime and command contracts, setup, diagnostics and recovery. Includes historical evaluations and the boundary with current Work guidance.

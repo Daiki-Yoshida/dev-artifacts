@@ -1,8 +1,14 @@
 # Docker, public commands, CI and environment resources
 
-- updated_at: 2026-12-08-18-27-02
+- updated_at: 2026-12-09-02-38-27
 
 The author reserved these four topics for methodology A and will return to them after discussing Project Workspace Structure (PWS). A is a working label. The formal name and operating rules are open.
+
+## Open design question: PWS and project-provided operations
+
+The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of the new rule and the choice between separate and combined methodologies are open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+
+Use a CI signing job to test the boundary. PWS-SECRETS defines what the project protects and the allowed disclosure. A proposed responsibility for A is to provide a signing operation with specified inputs, execution authority, effects and outputs. Permission to request a signature can be distinct from permission to read the key or alter the signing code. Also test independent uses: changing repository ownership while keeping the same public operation, and providing a common local/CI check in a single repository. [PWS-SECRETS](../../../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-SECRETS.md)
 
 ## Where to resume
 
