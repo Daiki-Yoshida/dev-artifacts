@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-07-18-19-40
+- updated_at: 2026-12-08-18-15-38
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author is considering B from the standpoint of entrusting development to an AI. The current proposal concerns how project structure lets the agent identify its development target, the environment it relies on and the responsibilities that apply to its assignment. The management-root/component layout illustrates one technique. B's definition remains open. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B proposal](context/development-environment/REPOSITORY-OWNERSHIP.md#a-proposed-purpose-for-b) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+The author's working definition of B applies SERA to folder, file and repository structure for AI-driven development. Nesting component checkouts under a management root is one technique for combining independent ownership with shared project context. Resume A, on Docker, public commands, CI and environment resources, after B. [Current B proposal](context/development-environment/REPOSITORY-OWNERSHIP.md#a-proposed-purpose-for-b) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
