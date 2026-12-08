@@ -1,6 +1,6 @@
 # WORK-CONTEXT開発技法
 
-- updated_at: 2026-12-06-15-16-45
+- updated_at: 2026-12-08-19-15-07
 
 **WORK-CONTEXTは、WORK-DOCUMENTSの子技法である。一件のWorkで判断に使う知識を主題ごとに整理し、元の会話を持たない担当者やAIが、必要なときに必要な範囲を取り出して使えるようにする。** 同じWorkに参加する人やAIは、Gitで共有された版の `documents/works/<work-type>/<work-name>/context/` を共同で維持する。[WORK-DOCUMENTS開発技法](TECHNIQUE-WORK-DOCUMENTS.md)
 
@@ -12,7 +12,7 @@
 
 ## 主題を分け、索引から選んで読む
 
-`context/` の下に主題ごとのフォルダを設ける。名前、分割・統合の境界、階層の深さは、そのWorkで何を一緒に理解する必要があるかを踏まえ、主体がSERA哲学に従って決める。`context/` と各文書フォルダの `INDEX.md` には、直下の対象を案内するラベルを置く。索引の運用とラベルの書式はAODに従う。[NAVIGATION技法](../ai-oriented-documentation/TECHNIQUE-NAVIGATION.md)・[Label技法](../ai-oriented-documentation/TECHNIQUE-LABEL.md)
+`context/` の下に主題ごとのフォルダを設ける。名前、分割・統合の境界、階層の深さは、そのWorkで何を一緒に理解する必要があるかを踏まえ、主体がSERA哲学に従って決める。`context/` と各文書フォルダの `INDEX.md` には、直下の対象を案内するラベルを置く。索引の運用とラベルの書式はAODに従う。[AOD-NAVIGATION技法](../ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md)・[AOD-LABEL技法](../ai-oriented-documentation/TECHNIQUE-AOD-LABEL.md)
 
 次は、このWorkの `context/INDEX.md` に置くラベルの例である。
 
@@ -26,7 +26,7 @@
 ## 共有された版から作業を再開する
 
 1. **再開地点をつかむ。** 会話を切り替えたAIや別の担当者は、引き継ぐ版のWorkドキュメントを開く。`STATE.md` でどこまで確認できたかと次の作業を確かめ、判断に必要な前提や未決事項を `context/INDEX.md` から選んで読む。再開に十分な根拠が得られれば、そのまま作業に進める。[共有する版と引継ぎ](LIFECYCLE.md#担当が替わるときに引き継ぐ)
-2. **当時の発言や結果が判断を左右するときは、原記録と照合する。** 本文に出典への参照があれば該当箇所を直接開く。所在が分からなければ、Workドキュメントの `records/INDEX.md` から、ラベルを使って該当するthread、取り込み回、発言・資料・検証出力を選ぶ。以前のWorkから引き継いだ原記録が移管済みなら、そのWork Issue本文にある移管先の索引を使う。当時の合意や観測の範囲を確かめ、それが現在の契約や対象の版にも当てはまるかを判断する。[AODのRECORDS技法](../ai-oriented-documentation/TECHNIQUE-RECORDS.md#保存と利用の関係)
+2. **当時の発言や結果が判断を左右するときは、原記録と照合する。** 本文に出典への参照があれば該当箇所を直接開く。所在が分からなければ、Workドキュメントの `records/INDEX.md` から、ラベルを使って該当するthread、取り込み回、発言・資料・検証出力を選ぶ。以前のWorkから引き継いだ原記録が移管済みなら、そのWork Issue本文にある移管先の索引を使う。当時の合意や観測の範囲を確かめ、それが現在の契約や対象の版にも当てはまるかを判断する。[AOD-RECORDS技法](../ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#保存と利用の関係)
 3. **後の判断に使う知識を同じ主題の本文に返す。** 照合で新たに分かったことや訂正、その適用条件と出典を `context/` の該当箇所に反映する。根拠が足りない点は未確認として残す。次の作業や残件も変わった場合は `STATE.md` を更新する。
 
 たとえば引継ぎ時に「保存IDの一意性は確認済み」とだけ書かれ、次の担当AIが端末間同期を扱うとする。元のテスト出力を開き、確認対象が一台の端末内に限られていたと分かれば、保存IDの本文にその範囲と出力への参照を記す。次の担当者は、同一端末内の結果を利用し、端末をまたぐ場合の検証から再開できる。

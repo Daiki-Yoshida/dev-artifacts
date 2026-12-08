@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-07-02-17-05
+- updated_at: 2026-12-08-19-14-19
 
 Original discussions and source materials preserved for later reference. Choose a thread by the sequence of events you want to trace.
 
@@ -35,7 +35,7 @@ Original discussions and source materials preserved for later reference. Choose 
 ## Development methodology
 
 - [Establishing AI-Oriented Documentation](dev-methodology-ai-oriented-documentation/INDEX.md) — Discussions and contemporary materials on AOD's Git and GitHub dependencies, hierarchical indexes and labels, record capture, versioning, shared vocabulary, translation, AI document notation, composition and application in DevArtifacts.
-- [Common methodology rules](dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, and the choice of the term "開発技法".
+- [Common methodology rules](dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, the choice of the term "開発技法", and the convention for naming individual techniques.
 - [Verifying contracts and outcomes](dev-methodology-contract-and-outcome-verification/INDEX.md) — How to check both contract compliance and fulfillment of requirements when adopting a design principle.
 - [Project root writes](dev-methodology-project-root-write-boundary/INDEX.md) — Design proposal on the permitted write boundary and alternatives that fit within it.
 - [Rebuilding the Work methodology](dev-methodology-work/INDEX.md) — Development of Work Identity, responses to divergence, Work Issues and documents, shared context, and the procedure for closing a Work.

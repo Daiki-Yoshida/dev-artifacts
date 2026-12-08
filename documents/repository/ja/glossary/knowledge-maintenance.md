@@ -1,24 +1,24 @@
 # 知識の保守に関する用語
 
-- updated_at: 2026-12-06-12-21-13
+- updated_at: 2026-12-08-19-15-07
 
 ## 原記録
 
-AODのRECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[取り込み元](#取り込み元)・[原記録の保全](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../../../knowledge/records/RECORDS.md)
+AOD-RECORDS技法で保全した原文・原資料。日本語表記は「原記録」。[取り込み元](#取り込み元)・[原記録の保全](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ)・[DevArtifacts固有の記録規則](../../../knowledge/records/RECORDS.md)
 
 ## 取り込み元
 
-ある取り込み回で収録の対象にした会話履歴や、その時点の資料の版。転記の正確さを確かめるときは、原記録を取り込み元と照合する。元のチャットに "30秒"、転記した対話に "3秒" とあれば、転記した箇所を訂正する。[原記録](#原記録)・[RECORDS技法の訂正規則](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#取り込み後に誤りが見つかったとき)
+ある取り込み回で収録の対象にした会話履歴や、その時点の資料の版。転記の正確さを確かめるときは、原記録を取り込み元と照合する。元のチャットに "30秒"、転記した対話に "3秒" とあれば、転記した箇所を訂正する。[原記録](#原記録)・[AOD-RECORDS技法の訂正規則](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#取り込み後に誤りが見つかったとき)
 
 - `intake source` / `取り込み元`
 
 ## 記録スレッド
 
-AODのRECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../../../knowledge/records/RECORDS.md#threads-and-intakes)
+AOD-RECORDS技法で、一続きの経過を辿る単位。日本語表記は「記録スレッド」。[スレッドの範囲](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#threadと配下のフォルダを選ぶ)・[このリポジトリのスレッド接頭辞](../../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## 取り込み回
 
-AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../../../knowledge/records/RECORDS.md#threads-and-intakes)
+AODの記録スレッドに一度に収めた記録。日本語表記は「取り込み回」。[一回に収める範囲](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#記録を始めて取り込む)・[このリポジトリの取り込み回の命名](../../../knowledge/records/RECORDS.md#threads-and-intakes)
 
 ## CANON
 
@@ -40,12 +40,12 @@ DevArtifactsの配布物を受け取って使うプロジェクト。そのAIが
 
 ## 正本
 
-現行の指針を確認・改訂するときに基準とする文書。`documents/repository/` の保守文書では英語の文書が正本で、`ja/` 内の対応するファイルがその日本語訳である。ある時点で何が表現されたかを確かめるとき、RTC哲学では当時の表現である「原本」に立ち返る。[AODのTranslation技法](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-TRANSLATION.md)・[RTCにおける原本と解釈](../../../knowledge/canon/dev-philosophy/rtc/PHILOSOPHY.md#original-and-meaning)
+現行の指針を確認・改訂するときに基準とする文書。`documents/repository/` の保守文書では英語の文書が正本で、`ja/` 内の対応するファイルがその日本語訳である。ある時点で何が表現されたかを確かめるとき、RTC哲学では当時の表現である「原本」に立ち返る。[AOD-TRANSLATION技法](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md)・[RTCにおける原本と解釈](../../../knowledge/canon/dev-philosophy/rtc/PHILOSOPHY.md#original-and-meaning)
 
 - `canonical document` / `正本`
 
 ## 文書フォルダ
 
-開発文書を主題ごとに整理するフォルダ。AODでは、その直下にある対象を案内する `INDEX.md` を置く。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NAVIGATION.md#索引を配置し直下の対象を案内する)・[収録したフォルダの扱い](../../../knowledge/records/RECORDS.md#captured-folders-and-editorial-notes)
+開発文書を主題ごとに整理するフォルダ。AODでは、その直下にある対象を案内する `INDEX.md` を置く。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引を配置し直下の対象を案内する)・[収録したフォルダの扱い](../../../knowledge/records/RECORDS.md#captured-folders-and-editorial-notes)
 
 - `document folder` / `文書フォルダ`

@@ -1,14 +1,14 @@
 # Applying AOD in DevArtifacts
 
-- updated_at: 2026-12-06-12-21-13
+- updated_at: 2026-12-08-19-15-07
 
 DevArtifacts follows AI-Oriented Documentation (AOD) by default, with SERA as its governing philosophy. Apply each technique whenever the work falls within its stated scope. The same rule applies when AOD adds or revises a technique. Each local choice below applies only to the activity and documents it names. [SERA](../knowledge/canon/dev-philosophy/SERA.md) · [AOD methodology](../knowledge/canon/dev-methodology/ai-oriented-documentation/INDEX.md)
 
 ## Knowledge and distribution
 
 - **Records** — Store DevArtifacts records in [documents/knowledge/records/](../knowledge/records/INDEX.md).
-- **Editing the canon** (`documents/knowledge/canon/`). Do not apply Notation to the texts of the canon or their indexes. Write both in Markdown in the author’s native Japanese. These texts constitute the development philosophy and methodologies themselves. The author works directly with these texts to check their meaning, discuss them and revise them. [Canon definition and editing rules](../knowledge/canon/CANON.md)
-- **Preparing a distribution** (`artifacts/`). Apply Notation when deriving a distribution pack from the canon. The consuming project's AI receives only the artifacts. Include the context, dependencies, definitions, conditions, exceptions and instructions it needs within the pack. Select the context for the consuming AI and reduce token cost at distribution time. For a distributed methodology, the entry point and labels must let the AI judge applicability and reach the relevant instructions within the pack. [Notation](../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md)
+- **Editing the canon** (`documents/knowledge/canon/`). Do not apply TECHNIQUE-AOD-NOTATION to the texts of the canon or their indexes. Write both in Markdown in the author’s native Japanese. These texts constitute the development philosophy and methodologies themselves. The author works directly with these texts to check their meaning, discuss them and revise them. [Canon definition and editing rules](../knowledge/canon/CANON.md)
+- **Preparing a distribution** (`artifacts/`). Apply TECHNIQUE-AOD-NOTATION when deriving a distribution pack from the canon. The consuming project's AI receives only the artifacts. Include the context, dependencies, definitions, conditions, exceptions and instructions it needs within the pack. Select the context for the consuming AI and reduce token cost at distribution time. For a distributed methodology, the entry point and labels must let the AI judge applicability and reach the relevant instructions within the pack. [TECHNIQUE-AOD-NOTATION](../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md)
 
 ## Repository maintenance documents
 

@@ -1,6 +1,6 @@
 # Development philosophy, methodologies and techniques
 
-- updated_at: 2026-12-06-12-21-13
+- updated_at: 2026-12-08-19-15-07
 
 ## Development philosophy
 
@@ -16,7 +16,7 @@ A methodology specifies how to carry out a particular responsibility in developm
 
 ## Development technique
 
-A practice defined within a development methodology for achieving a particular purpose. For example, RECORDS is the AOD technique for preserving original conversations and materials so others can return to what was said or consulted at the time. [Definition of a development technique](../../knowledge/canon/dev-methodology/METHODOLOGY.md#開発技法) · [RECORDS](../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md)
+A practice defined within a development methodology for achieving a particular purpose. For example, TECHNIQUE-AOD-RECORDS is the AOD technique for preserving original conversations and materials so others can return to what was said or consulted at the time. [Definition of a development technique](../../knowledge/canon/dev-methodology/METHODOLOGY.md#開発技法) · [TECHNIQUE-AOD-RECORDS](../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md)
 
 - `development-technique` / `開発技法`
 - When the methodology is clear, use `technique` / `技法`.

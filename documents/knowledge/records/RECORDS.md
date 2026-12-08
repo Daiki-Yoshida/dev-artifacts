@@ -1,8 +1,8 @@
 # DevArtifacts record intake rules
 
-- updated_at: 2026-12-06-12-21-13
+- updated_at: 2026-12-08-19-15-07
 
-For a DevArtifacts intake, use AOD RECORDS together with the repository conventions below. [Intake procedure](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#記録を始めて取り込む) · [Record thread index](INDEX.md)
+For a DevArtifacts intake, use TECHNIQUE-AOD-RECORDS together with the repository conventions below. [Intake procedure](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#記録を始めて取り込む) · [Record thread index](INDEX.md)
 
 ## Threads and intakes
 
@@ -12,8 +12,8 @@ Create the intake under `documents/knowledge/records/<thread-name>/YYYY-MM-DD-NN
 
 ## Captured folders and editorial notes
 
-When adding a catalog for a captured folder, link it from the intake index. Follow RECORDS for the treatment of captured folders and editorial additions. [Preserving originals](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#原記録を保つ)
+When adding a catalog for a captured folder, link it from the intake index. Follow TECHNIQUE-AOD-RECORDS for the treatment of captured folders and editorial additions. [Preserving originals](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ)
 
-Apply Notation and Versioning to the indexes, catalogs and provenance notes created by the recorder. [Notation](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-NOTATION.md) · [Versioning](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)
+Apply TECHNIQUE-AOD-NOTATION and TECHNIQUE-AOD-VERSIONING to the indexes, catalogs and provenance notes created by the recorder. [TECHNIQUE-AOD-NOTATION](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md) · [TECHNIQUE-AOD-VERSIONING](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md)
 
-In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. For errors found after intake, follow the [AOD RECORDS correction rules](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-RECORDS.md#取り込み後に誤りが見つかったとき).
+In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. For errors found after intake, follow the [TECHNIQUE-AOD-RECORDS correction rules](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#取り込み後に誤りが見つかったとき).

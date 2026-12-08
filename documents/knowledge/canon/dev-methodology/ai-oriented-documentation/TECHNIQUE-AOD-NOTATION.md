@@ -1,10 +1,10 @@
-# Notation技法
+# AOD-NOTATION技法
 
-- updated_at: 2026-12-06-12-54-42
+- updated_at: 2026-12-08-19-15-07
 
-**AOD方法論のNotation技法は、開発文書の正本を作成・更新するとき、文書の意味を保ちながら、AIのコンテキスト利用・トークン消費・推論に適した言語、ファイル形式、記述形式を選び、その形式で記述する技法である。**
+**AOD-NOTATION技法は、開発文書の正本を作成・更新するとき、文書の意味を保ちながら、AIのコンテキスト利用・トークン消費・推論に適した言語、ファイル形式、記述形式を選び、その形式で記述する技法である。**
 
-対象は、AIが開発中の判断に使う仕様書・設計文書・運用手順書などの正本である。同じ仕様書でも、ある時点の版を原資料として収録する場面では、RECORDS技法の保存規則に従う。人間が内容を確認するための読みやすさは、人間向けの訳文で扱う。[RECORDS技法の適用範囲](TECHNIQUE-RECORDS.md#原記録を保つ)・[Translation技法](TECHNIQUE-TRANSLATION.md)
+対象は、AIが開発中の判断に使う仕様書・設計文書・運用手順書などの正本である。同じ仕様書でも、ある時点の版を原資料として収録する場面では、AOD-RECORDS技法の保存規則に従う。人間が内容を確認するための読みやすさは、人間向けの訳文で扱う。[AOD-RECORDS技法の適用範囲](TECHNIQUE-AOD-RECORDS.md#原記録を保つ)・[AOD-TRANSLATION技法](TECHNIQUE-AOD-TRANSLATION.md)
 
 ## 言語とファイル形式
 
@@ -20,7 +20,7 @@
 
 ## 本文の記法を選ぶ
 
-その節で伝える内容はComposition技法で定める。Notation技法では、その内容を保ちながら、読んだAIが行う判断や操作に応じて記法を選ぶ。[Composition技法](TECHNIQUE-COMPOSITION.md)
+その節で伝える内容はAOD-COMPOSITION技法で定める。AOD-NOTATION技法では、その内容を保ちながら、読んだAIが行う判断や操作に応じて記法を選ぶ。[AOD-COMPOSITION技法](TECHNIQUE-AOD-COMPOSITION.md)
 
 | 節が伝える内容 | 記法 | 記述する関係 |
 | --- | --- | --- |

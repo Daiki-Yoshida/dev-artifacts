@@ -1,14 +1,14 @@
 # CANONの定義と編集規則
 
-- updated_at: 2026-12-08-18-32-45
+- updated_at: 2026-12-08-19-15-07
 
 **DevArtifactsでは、開発哲学・開発方法論の実体をなす日本語の本文群をCANONと呼び、`documents/knowledge/canon/` に置く。** 創案者は、自分が最も直接に意味を捉えられる日本語で本文を読み、言葉が意図した範囲を表しているかを確かめ、議論しながら本文そのものを改訂する。各主題には、その考え方や実践方法を独立して理解するために必要な理由・条件・例を記す。個々の提案・仮決定・採用の区別は、それぞれの本文で示す。
 
-DevArtifactsは他のプロジェクトのAIに開発哲学と開発方法論を配布する。そのために `artifacts/` には、主題別本文から利用先で必要な文脈を選び、必要に応じて圧縮し、AODのNotation技法でAI向けに表現した配布文書を作る。どの配布物に何を収めるかにかかわらず、哲学・方法論そのものを検討するときの対象はこの主題別本文である。
+DevArtifactsは他のプロジェクトのAIに開発哲学と開発方法論を配布する。そのために `artifacts/` には、主題別本文から利用先で必要な文脈を選び、必要に応じて圧縮し、AOD-NOTATION技法でAI向けに表現した配布文書を作る。どの配布物に何を収めるかにかかわらず、哲学・方法論そのものを検討するときの対象はこの主題別本文である。
 
 `records/` は、対話やその時点の資料を原文で保全し、当時の経過に立ち返れるようにする。進行中の議論で定まった内容は本文に直接反映できる。保存済みの草案や議論から本文を整えるときは、原記録に照らして意味と採否を確かめる。
 
-`documents/knowledge/canon/` で管理する全文書にVersioning技法を適用する。開発哲学・開発方法論の本文、索引、参照文書も対象とする。主題別本文と索引に使う言語・形式は、リポジトリのAOD適用方針に従う。[Versioning技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-VERSIONING.md)・[主題別本文の編集](../../repository/AOD_APPLICATION.md#knowledge-and-distribution)
+`documents/knowledge/canon/` で管理する全文書にAOD-VERSIONING技法を適用する。開発哲学・開発方法論の本文、索引、参照文書も対象とする。主題別本文と索引に使う言語・形式は、リポジトリのAOD適用方針に従う。[AOD-VERSIONING技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md)・[主題別本文の編集](../../repository/AOD_APPLICATION.md#knowledge-and-distribution)
 
 ## 配置と命名
 
@@ -16,9 +16,9 @@ DevArtifactsは他のプロジェクトのAIに開発哲学と開発方法論を
 
 - `INDEX.md` は、開発の判断基準を求める読み手を `dev-philosophy/` へ、特定の責務に関する手順を求める読み手を `dev-methodology/` へ案内する。
 - `dev-philosophy/` は、四哲学とその関係・命名を扱う。索引は、各哲学のフォルダの索引へ `scb/`、`eic/`、`rtc/`、`ajf/` の順に案内する。
-- `dev-methodology/` の入口には、共通の適用原則と個々の方法論のラベルを置く。各方法論は、その目的・適用条件・責務に即して名付けたフォルダに置く。ラベルには、その方法論が対象とする行為と規定する範囲を示す。[開発方法論の責務と適用](dev-methodology/METHODOLOGY.md)・[Label技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-LABEL.md#ラベルに書くこと)
+- `dev-methodology/` の入口には、共通の適用原則と個々の方法論のラベルを置く。各方法論は、その目的・適用条件・責務に即して名付けたフォルダに置く。ラベルには、その方法論が対象とする行為と規定する範囲を示す。[開発方法論の責務と適用](dev-methodology/METHODOLOGY.md)・[AOD-LABEL技法](dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-LABEL.md#ラベルに書くこと)
 
-Work方法論、AOD方法論、PWS方法論では、開発技法の本文に、技法の英語名を大文字にした `TECHNIQUE-<NAME>.md` という名前を付ける。たとえばHistory技法の本文は `TECHNIQUE-HISTORY.md` に置く。
+開発技法の本文は所属する方法論のフォルダに置き、技法の英語の正式表記に `.md` を付けてファイル名とする。[開発技法の命名](dev-methodology/METHODOLOGY.md#開発技法の命名)
 
 一つの哲学や方法論の中では、同じ問いに答えるために必要な内容をまとめる。独立して理解する意味のある主題は分ける。
 
