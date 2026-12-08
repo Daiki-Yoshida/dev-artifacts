@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-19-33-27
+- updated_at: 2026-12-08-19-43-16
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-Review the TECHNIQUE-PWS-LAYOUT draft, especially the base for scratch files when working across repositories. Research also suggests two additions to TECHNIQUE-PWS-ROOT for discussion: reconstructing the component checkouts from a fresh root and routing to the owner of component documentation. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Layout draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md) · [Root candidates and evidence](context/development-environment/WORKSPACE-LAYOUT.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+Review the TECHNIQUE-PWS-LAYOUT draft, especially the base for scratch files when working across repositories. The TECHNIQUE-PWS-ROOT draft now covers routing to the repository that maintains component documentation and verifying the normal layout from a fresh management checkout. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Layout draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md) · [Evidence for the root technique](context/development-environment/WORKSPACE-LAYOUT.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
