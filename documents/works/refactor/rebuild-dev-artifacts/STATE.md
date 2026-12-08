@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-08-20-54-45
+- updated_at: 2026-12-09-03-20-01
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The author adopted [PWS-SECRETS](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-SECRETS.md) and the project-root `./.secrets/` directory for local secrets. PWS-LAYOUT specifies placement and the Git ignore pattern. PWS-SECRETS covers protection from tracking, access and publication. The TECHNIQUE-PWS-ROOT draft now covers routing to the repository that maintains component documentation and verifying the normal layout from a fresh management checkout. The separate discussion of Docker, public commands, CI and execution resources (A) follows PWS. [Layout draft](../../../knowledge/canon/dev-methodology/project-workspace-structure/TECHNIQUE-PWS-LAYOUT.md) · [Evidence for the root technique](context/development-environment/WORKSPACE-LAYOUT.md) · [Resume A](context/development-environment/EXECUTION-ENVIRONMENT.md)
+[Self-Inclusive Project Management (SIPM)](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) has its own canon directory. The three techniques to absorb from PWS are ROOT (repository ownership and checkout layout), LAYOUT (standard paths) and SECRETS (protection of local secrets). Retire `project-workspace-structure/` after absorbing the techniques and updating their callers, including the Work methodology's reference to ROOT. [Workspace research](context/development-environment/WORKSPACE-LAYOUT.md) · [Development environment questions](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
 ## Open distribution decision
 
