@@ -1,12 +1,14 @@
 # Rebuild status
 
-- updated_at: 2026-12-09-03-30-01
+- updated_at: 2026-12-11-10-56-27
 
 ## Current position
 
 The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work was opened, the branch already contained the four SERA texts and the AOD and Work methodologies. The Work methodology includes the three-stage closure procedure. The rebuilt `artifacts/` tree contains only `.gitkeep` at the adoption baseline. [SERA](../../../knowledge/canon/dev-philosophy/INDEX.md) · [Methodologies](../../../knowledge/canon/dev-methodology/INDEX.md) · [Closure procedure](../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える) · [Artifacts at adoption](https://github.com/Daiki-Yoshida/dev-artifacts/tree/370f377ef74e5529d7855bab615b11b776d3a0ce/artifacts)
 
 ## Current discussion
+
+The methodology canon now defines adoption conditions and required dependencies. AOD applies to every project with all its techniques. Git and GitHub are required throughout Work. The project scope and common dependencies for SIPM itself are still open. [Adoption rules](../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)
 
 [Self-Inclusive Project Management (SIPM)](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) covers the product, its development and the project’s own environment and rules. Its canon now defines ROOT (independent Git ownership behind one project entry), LAYOUT (paths and tracking for maintained and local files), and SECRETS (custody of local values and authority to use them). ROOT and LAYOUT retain draft status. Work routes checkout selection to the SIPM ownership rules. Docker, project-provided commands, CI, README and agent instruction conventions remain open. [Workspace research](context/development-environment/WORKSPACE-LAYOUT.md) · [Development environment questions](context/development-environment/EXECUTION-ENVIRONMENT.md)
 
