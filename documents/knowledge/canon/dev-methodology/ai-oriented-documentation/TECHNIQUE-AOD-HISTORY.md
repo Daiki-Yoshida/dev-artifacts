@@ -1,6 +1,6 @@
 # AOD-HISTORY技法
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-23-06-29
 
 **AOD-HISTORY技法は、文書の改訂履歴をGitで保全し、現行文書には、読み手がいま判断・実行するために必要な内容を示す技法である。** Gitを使えば、過去の文面を必要とする主体は、その版を選んで参照できる。通常の作業で正本を開くAIには、現在適用する契約・条件・手順が届く。
 
@@ -18,4 +18,4 @@
 
 ## 原記録と版情報
 
-対話や判断時の資料を原資料として収める場面にはAOD-RECORDS技法を適用する。取り込んだ原文に含まれる旧案・撤回・反論も、その時点の記録として保全する。現行の仕様書や手順書で、読み手にそのファイルの最終編集時刻を示す場面にはAOD-VERSIONING技法を適用する。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）・AOD-VERSIONING技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md#本文の先頭に置く版情報`）
+対話や判断時の資料を原資料として収める場面にはAOD-RECORDS技法を適用する。取り込んだ原文に含まれる旧案・撤回・反論も、その時点の記録として保全する。原記録を除く各文書の最終編集時刻はAOD-VERSIONING技法で示す。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）・AOD-VERSIONING技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md#本文の先頭に置く版情報`）

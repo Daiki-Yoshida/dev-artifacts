@@ -1,6 +1,6 @@
 # AOD-NAVIGATION技法
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-23-06-29
 
 **AOD-NAVIGATION技法は、文書群の各階層で入口となる `INDEX.md` の配置・記述・利用方法を定める技法である。** 各入口で、そこから辿れる情報の範囲を示す。読み手は文書群の構造と各部分が扱う情報を把握でき、調査・修正・追記など、そのときの作業に適した参照先や記述先を選べる。
 
@@ -20,8 +20,8 @@ AODの適用対象となる各文書フォルダに `INDEX.md` を置く。た�
 
 各索引は次の順に書く。
 
-1. **見出しにその階層の主題を書く。** 子の索引を直接開いた読み手にも、どの範囲の入口かが伝わる名前を使う。
-2. **境界を判断しにくい場合は、見出しの直後に範囲説明を置く。** 見出しとラベルだけで参照先や追記先を選べるなら省略できる。隣接する領域と迷う場合は、それぞれが何を扱うかを短く示す。
+1. **見出しにその階層の主題を書く。** 子の索引を直接開いた読み手にも、どの範囲の入口かが伝わる名前を使う。タイトル直後に索引自身の `updated_at` を記す。
+2. **境界を判断しにくい場合は、版情報の後に範囲説明を置く。** 見出しとラベルだけで参照先や追記先を選べるなら省略できる。隣接する領域と迷う場合は、それぞれが何を扱うかを短く示す。
 3. **直下の対象をラベルで案内する。** 文書にはそのファイルまたは該当する節へのリンクを置く。子の文書フォルダには扱う範囲を示し、その子の `INDEX.md` へリンクする。配下の文書は子の索引に載せる。資料の置き場を案内するときは、そのフォルダ自体へリンクする。各ラベルは、並んだ候補を選び分けられるように書く。AOD-LABEL技法の書式と記入例（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-LABEL.md#ラベルに書くこと`）
 
 複数のフォルダにまたがる情報を別の観点から探す用途には、専用の一覧を置ける。たとえば製品別に管理している仕様を対応ファイル形式から探す一覧なら、形式名から各製品の対応仕様へ案内する。その一覧を置いたフォルダの `INDEX.md` には、「ファイル形式から各製品の対応仕様を探せる」という一覧自体のラベルを載せる。
@@ -37,6 +37,8 @@ AODの適用対象となる各文書フォルダに `INDEX.md` を置く。た�
 ```markdown
 # Save system
 
+- updated_at: 2026-12-02-03-50-30
+
 This directory covers save data on disk and how the game loads it.
 Player-facing save and load screens are documented under the game UI.
 
@@ -51,6 +53,8 @@ Player-facing save and load screens are documented under the game UI.
 
 ```markdown
 # Save load compatibility
+
+- updated_at: 2026-12-02-04-10-00
 
 - [Supported versions](supported-versions.md) — For each save version, whether loading is direct, requires migration, or is unsupported.
 - [Migration procedure](migration.md) — The order of migration steps and how a failed step affects loading.

@@ -1,6 +1,6 @@
 # DevArtifacts record intake rules
 
-- updated_at: 2026-12-08-19-15-07
+- updated_at: 2026-12-13-23-27-44
 
 For a DevArtifacts intake, use TECHNIQUE-AOD-RECORDS together with the repository conventions below. [Intake procedure](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#記録を始めて取り込む) · [Record thread index](INDEX.md)
 
@@ -16,4 +16,4 @@ When adding a catalog for a captured folder, link it from the intake index. Foll
 
 Apply TECHNIQUE-AOD-NOTATION and TECHNIQUE-AOD-VERSIONING to the indexes, catalogs and provenance notes created by the recorder. [TECHNIQUE-AOD-NOTATION](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md) · [TECHNIQUE-AOD-VERSIONING](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md)
 
-In the provenance note, distinguish source dates from the intake date and identify any formatting changes made during transcription. For errors found after intake, follow the [TECHNIQUE-AOD-RECORDS correction rules](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#取り込み後に誤りが見つかったとき).
+Apply the [AOD-RECORDS rules for protecting sensitive information](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#秘密情報の抽象化置換) before writing the intake. In the provenance note, distinguish source dates from the intake date, identify any formatting changes and locate substitutions or withheld passages without disclosing protected values. For errors found after intake, follow the [TECHNIQUE-AOD-RECORDS correction rules](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#取り込み後に誤りが見つかったとき).

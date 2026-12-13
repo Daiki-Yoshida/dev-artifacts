@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS技法
 
-- updated_at: 2026-12-13-20-39-29
+- updated_at: 2026-12-13-23-13-45
 
 **WORK-DOCUMENTS技法は、Workの契約、履行に必要な情報、履行の経過と結果を文書として記録・保全し、継続して利用できるようにする技法である。** 一件のWorkについて、これらの情報をWork Identityに結び付けて管理する文書群をWorkドキュメントと呼ぶ。
 
@@ -39,9 +39,9 @@ Correct the enemy's landing position on the reported step. The displayed feet mu
 
 **`records/`** には、このWorkの対話・資料・検証出力の原記録を置く。保存と参照にはAOD-RECORDS技法を用いる。作業を再開する担当者が、要約では読み取れない合意の範囲や検証条件に立ち返るためにも使う。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）・WORK-CONTEXT技法での再開手順（参照：`dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する`）
 
-AIが使う作業文書の正本にはAOD-NOTATION技法を適用する。索引、`STATE.md`、判断に使う `context/` の文書にはAOD-VERSIONING技法で版を示す。たとえば達成条件をプロジェクトの仕様書に基づいて変更した場合、判断を記す作業文書には仕様書への参照と参照時の `updated_at` を残す。Gitで管理する作業文書の改訂はAOD-HISTORY技法に従い、旧版をGitの履歴から辿れるようにする。Gitで共有する版を更新したら、後任にその版と次の作業を伝える。AOD-NOTATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md`）・AOD-VERSIONING技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md`）・AOD-HISTORY技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-HISTORY.md`）・担当交代時の共有（参照：`dev-methodology/work/LIFECYCLE.md#担当が替わるときに引き継ぐ`）
+AIが使う作業文書の正本にはAOD-NOTATION技法を適用する。索引、`STATE.md`、`context/` の文書を含む作業文書の版は、AOD-VERSIONING技法の適用範囲に従って示す。たとえば達成条件をプロジェクトの仕様書に基づいて変更した場合、判断を記す作業文書には仕様書への参照と参照時の `updated_at` を残す。Gitで管理する作業文書の改訂はAOD-HISTORY技法に従い、旧版をGitの履歴から辿れるようにする。Gitで共有する版を更新したら、後任にその版と次の作業を伝える。AOD-NOTATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md`）・AOD-VERSIONING技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md`）・AOD-HISTORY技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-HISTORY.md`）・担当交代時の共有（参照：`dev-methodology/work/LIFECYCLE.md#担当が替わるときに引き継ぐ`）
 
-人が進捗を尋ねたら、AIは作業文書から要点を伝える。文書群の全文を日本語版として提供する場合は、AOD-TRANSLATION技法に従う。AOD-TRANSLATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md`）
+Workの索引、`STATE.md`、`context/` を含む作業文書の日本語版をAOD-TRANSLATION技法に従って維持する。Work内の `records/` 配下は翻訳対象外である。人が進捗を尋ねたら、AIは作業文書の正本から要点を伝える。翻訳の適用範囲（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md#翻訳の適用範囲`）
 
 ## 契約変更前の版を辿れるようにする
 
