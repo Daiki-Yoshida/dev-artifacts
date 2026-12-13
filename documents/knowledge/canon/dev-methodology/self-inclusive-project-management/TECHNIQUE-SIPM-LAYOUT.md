@@ -1,6 +1,6 @@
 # SIPM-LAYOUT技法
 
-- updated_at: 2026-12-13-18-14-25
+- updated_at: 2026-12-13-20-21-02
 
 **SIPM-LAYOUT技法（標準ディレクトリ配置技法）**は、製品とその開発に使う設定・テスト・ツールについて、誰が変更を引き受け、何を次の開発でも使うかに合わせて、配置先とGitの追跡範囲を定める技法である。以下は配置手順の仕様案である。必要になった場所から作る。
 
@@ -8,7 +8,7 @@
 
 ## 保守元と配置先を選ぶ
 
-`<project-root>` は今回開発するプロジェクトのルート、`<repo-root>` は対象を保守するリポジトリの作業ツリーのルートを表す。単一リポジトリでは両者が一致する。管理ルート構成では、たとえばサーバー固有のテストはサーバーのGitで、画面とサーバーを通すテストは結合を保守する管理ルートのGitで追跡する。[SIPM-ROOT技法の所有と配置](TECHNIQUE-SIPM-ROOT.md#所有と配置を決める)
+`<project-root>` は今回開発するプロジェクトのルート、`<repo-root>` は対象を保守するリポジトリの作業ツリーのルートを表す。単一リポジトリでは両者が一致する。管理ルート構成では、たとえばサーバー固有のテストはサーバーのGitで、画面とサーバーを通すテストは結合を保守する管理ルートのGitで追跡する。SIPM-ROOT技法の所有と配置（参照：`dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md#所有と配置を決める`）
 
 | 用途 | 新設時の標準パス | 管理方法 |
 | --- | --- | --- |
@@ -18,8 +18,8 @@
 | テスト用の固定入力 | `<repo-root>/tests/<対象名>/fixtures/<ファイル名>` | 複数のテスト群で共有する入力は `<repo-root>/tests/fixtures/<ファイル名>` に置く。どちらもGitで追跡する。 |
 | 繰り返し使う開発用スクリプト | `<repo-root>/scripts/<ファイル名>` | その操作を保守するリポジトリで追跡する。フレームワークが `scripts/` を製品コードに使う場合は、開発用に `tools/scripts/` などを設ける。 |
 | 一時ファイル・一度限りの比較結果 | `<project-root>/tmp/<用途名>/<ファイル名>` | 保存先を指定できる場合はプロジェクトルートの `./tmp/` にまとめ、OSの `/tmp/` の利用はなるべく避ける。 |
-| 追加のGit作業ツリー | `<project-root>/.worktrees/` 配下 | 配置先を親の追跡から除外し、各作業ツリーの変更は所有元のGitで管理する。一件のWorkに割り当てる手順はWork方法論に従う。[Workドキュメントと専用worktreeの配置](../work/WORKSPACE.md#workドキュメントと専用worktreeの配置) |
-| ローカルで保護する実値・鍵 | `<project-root>/.secrets/` 配下 | プロジェクト全体で一カ所に集約する。例は `./.secrets/.env` と `./.secrets/.env.local`。[SIPM-SECRETS技法](TECHNIQUE-SIPM-SECRETS.md) |
+| 追加のGit作業ツリー | `<project-root>/.worktrees/` 配下 | 配置先を親の追跡から除外し、各作業ツリーの変更は所有元のGitで管理する。一件のWorkに割り当てる手順はWork方法論に従う。Workドキュメントと専用worktreeの配置（参照：`dev-methodology/work/WORKSPACE.md#workドキュメントと専用worktreeの配置`） |
+| ローカルで保護する実値・鍵 | `<project-root>/.secrets/` 配下 | プロジェクト全体で一カ所に集約する。例は `./.secrets/.env` と `./.secrets/.env.local`。SIPM-SECRETS技法（参照：`dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md`） |
 
 `<ファイル名>` は拡張子も含む。設定を保守するリポジトリに同じ用途の置き場があればそれを使う。たとえば `deploy/config/` に設定を集めていれば、見本も `deploy/config/.env.example` に置く。ツールが所定のパスを要求する設定はその位置に置く。同種のものをまとめるディレクトリ名には `tests/` や `fixtures/` のように英語の複数形を使い、複数語の用途名は `save-compatibility/` のようにハイフンでつなぐ。
 

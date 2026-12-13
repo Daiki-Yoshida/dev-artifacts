@@ -1,16 +1,16 @@
 # 作業場所とリポジトリ
 
-- updated_at: 2026-12-09-03-30-01
+- updated_at: 2026-12-13-20-21-02
 
-一件のWorkを始めるときは、プロジェクト全体の文書と作業調整を担うリポジトリの基準作業ツリー（**Project Root**）から、そのWorkに適用される指示と変更先を確かめる。単一リポジトリでは、そのリポジトリが管理用の役割も担える。管理ルートとコンポーネントを分けた構成では、Project Rootの案内から必要なリポジトリを選ぶ。テストや編集は、その操作が対象とするcheckoutで行う。[SIPM-ROOT技法の仕様案](../self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md)
+リポジトリで作業するときは、プロジェクト全体の文書と作業調整を担うリポジトリの基準作業ツリー（**Project Root**）から、そのWorkに適用される指示と変更先を確かめる。単一リポジトリでは、そのリポジトリが管理用の役割も担える。管理ルートとコンポーネントを分けた構成では、Project Rootの案内から必要なリポジトリを選ぶ。テストや編集は、その操作が対象とするcheckoutで行う。SIPM-ROOT技法の仕様案（参照：`dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md`）
 
 ## Workドキュメントと専用worktreeの配置
 
-Workを立てるとき、作業文書を管理用リポジトリの `documents/works/<work-type>/<work-name>/` に置く。調査や文書編集だけで完結するWorkでも文書の配置は同じである。専用のcheckoutが必要な場合は、同じWork Identityで対象リポジトリのworktreeを用意する。以下の `.worktrees/` の配置は暫定の標準である。[作業文書の構成と索引の例](TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと)
+WORK-DOCUMENTS技法の適用時は、作業文書を管理用リポジトリの `documents/works/<work-type>/<work-name>/` に置く。調査や文書編集だけで完結するWorkでも文書の配置は同じである。専用のcheckoutが必要な場合は、同じWork Identityで対象リポジトリのworktreeを用意する。以下の `.worktrees/` の配置は暫定の標準である。作業文書の構成と索引の例（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと`）
 
 ```text
 <project-root>/
-├── documents/works/<work-type>/<work-name>/             Work Issueから辿る作業文書
+├── documents/works/<work-type>/<work-name>/             Work Identityに対応する作業文書
 │   ├── INDEX.md                                         Work全体の前提と作業文書への入口
 │   ├── STATE.md                                         現在地・残件・次の作業
 │   ├── context/                                         Work固有の知識をラベルから辿る

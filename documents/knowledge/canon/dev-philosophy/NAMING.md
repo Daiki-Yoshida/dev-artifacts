@@ -1,15 +1,15 @@
 # 体系の命名と番号の経緯
 
-- updated_at: 2026-12-06-10-49-31
+- updated_at: 2026-12-13-20-21-02
 
 番号、責務範囲を示す呼称、真名、略名は同じ体系を指す。真名の第一語は責務範囲を表し、これに続く漢字二文字の概念語が、その責務を成り立たせる関係を表す。個々の略名には各語に対応する英語の頭文字を順に用いる。総称には四つの責務の頭文字を用いる。各体系を一語でまとめて呼び、その一字から扱う対象を思い出せることが、この命名で満たす欲求である。たとえば「SERAの第三哲学」は、三文字目のRから記録の哲学（RTC）を指す。
 
 | 番号 | SERA | 責務範囲 | 真名 | 英語の対応 | 略名 |
 | --- | --- | --- | --- | --- | --- |
-| 第1哲学 | S | [主体](SERA.md#subject) | 主体と契約と境界の哲学 | Subject / Contract / Boundary | **SCB哲学** |
-| 第2哲学 | E | [環境](SERA.md#environment) | 環境と独立と制御の哲学 | Environment / Independence / Control | **EIC哲学** |
-| 第3哲学 | R | [記録](SERA.md#record) | 記録と真実と伝達の哲学 | Record / Truth / Communication | **RTC哲学** |
-| 第4哲学 | A | [実現](SERA.md#actualization) | 実現と判断と充足の哲学 | Actualization / Judgment / Fulfillment | **AJF哲学** |
+| 第1哲学 | S | 主体（参照：`dev-philosophy/SERA.md#subject`） | 主体と契約と境界の哲学 | Subject / Contract / Boundary | **SCB哲学** |
+| 第2哲学 | E | 環境（参照：`dev-philosophy/SERA.md#environment`） | 環境と独立と制御の哲学 | Environment / Independence / Control | **EIC哲学** |
+| 第3哲学 | R | 記録（参照：`dev-philosophy/SERA.md#record`） | 記録と真実と伝達の哲学 | Record / Truth / Communication | **RTC哲学** |
+| 第4哲学 | A | 実現（参照：`dev-philosophy/SERA.md#actualization`） | 実現と判断と充足の哲学 | Actualization / Judgment / Fulfillment | **AJF哲学** |
 
 四体系はいずれも、同じ本質を成す関係を三語で名指した。体系一般に適用する語数の規則は今後の検討に属する。
 
@@ -37,7 +37,7 @@
 
 | 責務 | 改番前 | SERA順 |
 | --- | --- | --- |
-| 主体 | 第1・SCB | [第1・SCB](SERA.md#subject) |
-| 環境 | 第4・EIC | [第2・EIC](SERA.md#environment) |
-| 記録 | 第2・RTC | [第3・RTC](SERA.md#record) |
-| 実現 | 第3・RJF（Realization） | [第4・AJF（Actualization）](SERA.md#actualization) |
+| 主体 | 第1・SCB | 第1・SCB（参照：`dev-philosophy/SERA.md#subject`） |
+| 環境 | 第4・EIC | 第2・EIC（参照：`dev-philosophy/SERA.md#environment`） |
+| 記録 | 第2・RTC | 第3・RTC（参照：`dev-philosophy/SERA.md#record`） |
+| 実現 | 第3・RJF（Realization） | 第4・AJF（Actualization）（参照：`dev-philosophy/SERA.md#actualization`） |

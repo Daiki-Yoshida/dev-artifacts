@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-13-18-14-25
+- updated_at: 2026-12-13-19-22-19
 
 ## Current position
 
@@ -8,7 +8,9 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-The methodology canon now defines adoption conditions and required dependencies. AOD applies to every project with all its techniques. Work and SIPM both require Git and GitHub across all their techniques. SIPM uses GitHub repositories as the source of truth for the product and its development environment. Which projects must adopt SIPM remains open. [Adoption rules](../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)
+Work Identity defines what the holder undertakes and the outcome that fulfils it. One Work can span experiments, branches and repositories. The [Work canon](../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md) distinguishes this definition from the proposed adoption conditions and dependencies. Resume by refining the techniques, including the conditions for dedicated Issues and for managing Work documents in a team. [Work and AOD adoption review](context/self-application/ADOPTION.md)
+
+The methodology canon now defines adoption conditions and required dependencies. AOD applies to every project with all its techniques. SIPM requires Git and GitHub across its techniques and uses GitHub repositories as the source of truth for the product and its development environment. Which projects must adopt SIPM remains open. [Adoption rules](../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)
 
 [Self-Inclusive Project Management (SIPM)](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) covers the product, its development and the project’s own environment and rules. Its canon now defines ROOT (independent Git ownership behind one project entry), LAYOUT (paths and tracking for maintained and local files), and SECRETS (custody of local values and authority to use them). ROOT and LAYOUT retain draft status. Work routes checkout selection to the SIPM ownership rules. Docker, project-provided commands, CI, README and agent instruction conventions remain open. [Workspace research](context/development-environment/WORKSPACE-LAYOUT.md) · [Development environment questions](context/development-environment/EXECUTION-ENVIRONMENT.md)
 

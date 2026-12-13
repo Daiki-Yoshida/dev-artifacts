@@ -1,14 +1,25 @@
 # WORK-ISSUE技法
 
-- updated_at: 2026-12-08-19-18-59
+- updated_at: 2026-12-13-20-21-02
 
-**Work Issueは、一件のWorkに一つ対応する専用のGitHub Issueである。** WORK-ISSUE技法は、Workを立てたときにその窓口を用意し、担当が替わっても現在の契約と作業文書に辿り着けるようにする方法を定める。[WORK-IDENTITY技法](TECHNIQUE-WORK-IDENTITY.md)・[WORK-DOCUMENTS技法](TECHNIQUE-WORK-DOCUMENTS.md)
+**Work Issueは、関係者がWork Identityを手掛かりに、一件の仕事の契約と作業文書を辿るための専用のGitHub Issueである。** WORK-ISSUE技法の適用時は、一件のWorkに一つのWork Issueを対応させる。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）・WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
+
+## 採用条件と採用依存
+
+- **採用条件（案）**　プロジェクトの運用規則と合意の範囲で、専用Issueを新設・更新・Closeでき、本文から関係者を作業文書に案内できること。操作を複数の担当者で分担する場合も含む。
+- **採用依存（案）**　GitHubのIssues機能。本文で案内する作業文書はWORK-DOCUMENTS技法で管理する。
+
+## Issueの操作を分担する
+
+Issueの新設・本文編集・コメント・Closeは、対象のリポジトリとIssueについて、プロジェクトの運用規則や合意でその操作を任された主体が行う。GitHubで操作できても、チームが専用Issueの作成を認めていないリポジトリには作成しない。分担が不明な場合は、対象の操作を保留して確認する。EIC哲学の作用の制御と契約の維持（参照：`dev-philosophy/eic/PHILOSOPHY.md#作用の制御と契約の維持`）
+
+たとえば、専用Issueの新設を管理担当者が担うチームでは、修正を担当する開発者が所定の経路で対象リポジトリと[本文に必要な情報](#work-issueの本文に書くこと)を管理担当者に伝える。管理担当者は同じWorkの専用Issueが既にあるか確かめ、なければ作成し、そのURLを共有する。以後はその一件を使う。更新やCloseを別の担当者に引き継ぐ場合も、対象のURLと変更内容を伝え、実際の反映を確かめる。
 
 ## Work Issueを新設する
 
-通常のGitHub Issueは、不具合の報告、メモ、相談など、プロジェクトが必要とする用途に使える。たとえば「敵が段差で浮いて見える」という報告Issueは、その現象を伝え、記録するためにある。報告・記録の役割を果たした時点で閉じる。軽微な件はWorkを立てず、そのIssueでコメントを交わし、改善を確認して閉じることもできる。
+通常のGitHub Issueは、不具合の報告、メモ、相談など、プロジェクトが必要とする用途に使える。たとえば「敵が段差で浮いて見える」という報告Issueは、その現象を伝え、記録するためにある。報告・記録の役割を果たした時点で、その報告のCloseを任された主体がプロジェクトの手順に従って閉じる。軽微な件はWorkを立てず、そのIssueでコメントを交わし、改善を確認して閉じることもできる。
 
-Workを立てるときに専用Issueを新設し、タイトルに接頭辞 `[WorkIssue]` を付ける。閉じた報告を起点に修正をWorkとして引き受けるなら、新しいWork Issueから元の報告を参照する。元のIssueには報告と当時のやり取りが残る。複数の報告やリポジトリにまたがる一件のWorkも、専用Issueは一つであり、その本文から進捗と結果を記した作業文書を辿れる。
+同じWorkの専用Issueが既にあれば、その一件を使う。新設するときは、プロジェクトがWorkの管理に使うリポジトリを選び、タイトルに接頭辞 `[WorkIssue]` を付ける。閉じた報告を起点に修正をWorkとして引き受けるなら、新しいWork Issueから元の報告を参照する。元のIssueには報告と当時のやり取りが残る。複数の報告やリポジトリにまたがる一件のWorkも、専用Issueは一つであり、その本文から進捗と結果を記した作業文書を辿れる。
 
 ## Work Issueの本文に書くこと
 
@@ -24,9 +35,9 @@ Workを立てるときに専用Issueを新設し、タイトルに接頭辞 `[Wo
 
 ## Work Issueの本文を更新する
 
-本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の契約と必要な留保を直接示す。撤回した条件への言及を残すかはAOD-COMPOSITION技法のNALの規則に従う。[AOD-COMPOSITION技法](../ai-oriented-documentation/TECHNIQUE-AOD-COMPOSITION.md#否定不採用撤回を本文に残す場合)
+本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の契約と必要な留保を直接示す。撤回した条件への言及を残すかはAOD-COMPOSITION技法のNALの規則に従う。AOD-COMPOSITION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-COMPOSITION.md#否定不採用撤回を本文に残す場合`）
 
-GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前に、このWorkの `records/` に当時の本文を保存する。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を広げた場合、その合意と変更前のIssue本文を辿れるようにする。終了後に作業文書を削除する場合は、本文の入口リンクを、終了時の作業文書一式を確認したコミットの `INDEX.md` への固定リンクに更新する。原記録を移管した場合は、リポジトリ本体の `records/works/<work-type>/<work-name>/INDEX.md` への参照も添える。[AOD-RECORDS技法](../ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md)・[Work終了時の保存確認](LIFECYCLE.md#成果を確かめ仕事を終える)
+GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前に、このWorkの `records/` に当時の本文を保存する。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を広げた場合、その合意と変更前のIssue本文を辿れるようにする。終了後に作業文書を削除する場合は、本文の入口リンクを、終了時の作業文書一式を確認したコミットの `INDEX.md` への固定リンクに更新する。原記録を移管した場合は、リポジトリ本体の `records/works/<work-type>/<work-name>/INDEX.md` への参照も添える。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）・Work終了時の保存確認（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
 
 ## 達成条件の食い違いを解決する
 
@@ -42,4 +53,4 @@ Work Issueのコメントは、関係者に届ける進捗報告や例外的な�
 
 ## Work Issueを閉じる
 
-[Workの終了手順](LIFECYCLE.md#成果を確かめ仕事を終える)の最後に、本文のWork Identityで対象の `[WorkIssue]` を特定する。そのIssueから終了時の `STATE.md` に辿れ、成果と根拠、別のWorkへ責務を引き継いだ場合はその引継ぎ先を確認できる状態で閉じる。終了操作はこの一件のIssueに対して行う。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。
+Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）の最後に、本文のWork Identityで対象の `[WorkIssue]` を特定する。そのIssueから終了時の `STATE.md` に辿れ、成果と根拠、別のWorkへ責務を引き継いだ場合はその引継ぎ先を確認できる状態で閉じる。終了操作はこの一件のIssueに対して行う。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。
