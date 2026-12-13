@@ -1,6 +1,6 @@
 # Development environment practices in documents-artifacts
 
-- updated_at: 2026-12-07-05-40-30
+- updated_at: 2026-12-13-21-15-19
 
 ## Scope of the historical comparison
 
@@ -28,5 +28,5 @@ The September pack exposed five files under `development-environment-strategy/`.
 
 - Static Git ownership and the choice of a project entry point can be settled independently of Docker, Make and CI. A project may change its test runtime while keeping its repository layout.
 - Execution, public commands and CI often implement one promise to the caller. For example, a fresh checkout must be able to run the same final check locally and in CI. EIC locates responsibility for making this operation work in the environment that provides it. [EIC on operations and their effects](../../../../../knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#operations-and-effects)
-- The current Work canon already covers choosing the checkout for one Work, the provisional workspace layout and resource ownership, and handing over or removing dedicated resources. A candidate environment methodology could specify how the project supplies the operations that Work uses. AOD owns the documentation and navigation for those operations. [Work workspace](../../../../../knowledge/canon/dev-methodology/work/WORKSPACE.md) · [Work resources](../../../../../knowledge/canon/dev-methodology/work/RESOURCES.md) · [AOD scope](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/AOD.md#適用範囲)
+- The current Work canon already covers choosing the checkout for one Work, dedicated worktree placement and Project, Work and Run resource ownership, and handing over or removing dedicated resources. A candidate environment methodology could specify how the project supplies the operations that Work uses. AOD owns the documentation and navigation for those operations. [Work workspace](../../../../../knowledge/canon/dev-methodology/work/WORKSPACE.md) · [Work resources](../../../../../knowledge/canon/dev-methodology/work/RESOURCES.md) · [AOD scope](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/AOD.md#適用範囲)
 - Scoped cleanup and diagnostics are part of delivering an environment operation. The earlier safety subject also governed activities with a wider scope, including Git history rewrites and changes to remote state. Whether those wider activities belong in another methodology is a separate decision. [Earlier safety scope](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/safety/DESTRUCTIVE_OPERATIONS.md#safety-level)

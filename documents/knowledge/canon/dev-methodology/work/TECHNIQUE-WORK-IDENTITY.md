@@ -1,6 +1,6 @@
 # WORK-IDENTITY技法
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-21-11-50
 
 **Workは、主体がある欲求を満たすために引き受けた一連の活動を、開始から終了まで一つの仕事として扱う単位である。**
 
@@ -46,4 +46,4 @@ SERAの「命名＝契約＝境界」（参照：`dev-philosophy/scb/PHILOSOPHY.
 
 推薦の例なら、実験と実装で使った各ブランチ、比較結果、検証した版を、共通のWork Identityである `feature/recommendation` から辿れるようにする。「Workを進め、終える」（参照：`dev-methodology/work/LIFECYCLE.md`）
 
-作業中に当初の名と実際に引き受けたい責務との乖離が見えたら、その時点の主体がSERAに照らして対処を選ぶ。選択後の手順は、Work方法論の「乖離が見えたとき」（参照：`dev-methodology/work/DIVERGENCE.md`）で扱う。
+作業中に当初の名と実際に引き受けたい責務との乖離が見えたら、その時点の主体がSERAに照らして対処を選ぶ。Workにおける乖離と再定義の例（参照：`dev-methodology/work/DIVERGENCE.md`）

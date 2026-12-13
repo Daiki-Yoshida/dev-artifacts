@@ -1,8 +1,8 @@
 # WORK-CONTEXT技法
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-21-11-50
 
-**WORK-CONTEXT技法は、WORK-DOCUMENTS技法の子技法であり、親の採用条件と採用依存を継承する。一件のWorkで判断に使う知識を主題ごとに整理し、元の会話を持たない担当者やAIが、必要なときに必要な範囲を取り出して使えるようにする。** 同じWorkに参加する人やAIは、Gitで共有された版の `documents/works/<work-type>/<work-name>/context/` を共同で維持する。WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
+**WORK-CONTEXT技法は、WORK-DOCUMENTS技法の子技法であり、親の採用条件と採用依存を継承する。一件のWorkで判断に使う知識を主題ごとに整理し、元の会話を持たない担当者やAIが、必要なときに必要な範囲を取り出して使えるようにする。** Workの担当者は `documents/works/<work-type>/<work-name>/context/` をGitで管理する。複数の主体で作業するときは、共有する版を共同で維持する。WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
 
 ## 判断に必要な知識を残す
 
@@ -35,4 +35,4 @@
 
 後の判断に影響する知識を得た主体は、その主題を扱う本文を開き、現在有効な結論・条件・根拠を更新する。他の担当者も同じ箇所を更新していたら、双方の根拠と適用範囲を照合して共有する版に反映する。たとえば別端末で生成した保存IDが衝突すると確認したら、IDを扱う本文に観測条件と結果を反映する。端末間の同期方式が未決なら、その点は未決として示す。主題を移動・分割したときや、本文で扱う範囲が変わったときは、親のラベルと関係する参照先も一緒に直す。
 
-判断の変更がWorkの契約に及ぶ場合は、Work Identityと達成条件を確かめ、変更が及ぶ文書に合意を反映する。WORK-ISSUE技法の適用時は専用Issueの本文も更新する。Work終了時にプロジェクト文書へ反映する知識は、終了手順2に従って選ぶ。乖離が見えたとき（参照：`dev-methodology/work/DIVERGENCE.md`）・Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
+判断の変更がWorkの契約に及ぶ場合は、Work Identityと達成条件を確かめ、変更が及ぶ文書に現在の契約を反映する。WORK-ISSUE技法の適用時は専用Issueの本文も更新する。Work終了時にプロジェクト文書へ反映する知識は、終了手順2に従って選ぶ。Workにおける乖離と再定義の例（参照：`dev-methodology/work/DIVERGENCE.md`）・Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）

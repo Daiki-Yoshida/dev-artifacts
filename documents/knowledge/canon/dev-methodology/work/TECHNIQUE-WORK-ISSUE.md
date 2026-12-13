@@ -1,13 +1,15 @@
 # WORK-ISSUE技法
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-20-39-29
 
-**Work Issueは、関係者がWork Identityを手掛かりに、一件の仕事の契約と作業文書を辿るための専用のGitHub Issueである。** WORK-ISSUE技法の適用時は、一件のWorkに一つのWork Issueを対応させる。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）・WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
+**WORK-ISSUE技法は、Workの存在と契約、その変更、履行状況と結果を、GitHub Issueを通じて関係する主体に公布・通達する技法である。** 契約を関係者が参照できる形で示し、変更や結果を必要な相手に伝える。その窓口となる専用のGitHub IssueをWork Issueと呼び、一件のWorkに一つ対応させる。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）・WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
 
 ## 採用条件と採用依存
 
-- **採用条件（案）**　プロジェクトの運用規則と合意の範囲で、専用Issueを新設・更新・Closeでき、本文から関係者を作業文書に案内できること。操作を複数の担当者で分担する場合も含む。
-- **採用依存（案）**　GitHubのIssues機能。本文で案内する作業文書はWORK-DOCUMENTS技法で管理する。
+- **採用条件**　Workの契約を外部の関係主体に公布する必要があり、その相手への公布・通達にGitHub Issueを使うことがプロジェクトの規則や合意で認められている場合に、採用を必須とする。
+- **採用依存**　GitHubのIssues機能。専用Issueを新設・更新・Closeでき、本文から関係者をWorkドキュメントの入口に案内できるようにする。
+
+たとえば、`research/recommendation` で推薦方式を比較する。個人で提案を練っている間は、Workドキュメントに候補と比較結果を記録する。チームへの公布が必要になり、GitHub Issueの利用が認められていれば、同じWork Identityで専用Issueを開く。非公開リポジトリでチームに限って知らせる場合も公布に当たる。
 
 ## Issueの操作を分担する
 
@@ -49,8 +51,10 @@ Work Issue本文とWork直下の `INDEX.md` を読んで、何をもって達成
 
 Work Issueのコメントは、関係者に届ける進捗報告や例外的な連絡に使う。たとえば「修正版で表示ずれの解消を確認しました。統合版での確認手順はこちらです」と、相手に関係する変化と該当文書へのリンクを短く書ける。通常の検証を続けられない障害を知らせる場合は、影響と必要な対応を伝える。
 
+Issueの本文やコメントには、関係者に何を公布・通達したかが残る。通達自体を長期に保全する必要があれば、WORK-DOCUMENTS技法に従い、該当する本文やコメントの原文をWorkドキュメントの `records/` に保存する。
+
 連絡がその後の作業に影響するときは、担当者が現在の作業文書に未解決の問いや成立した判断を反映する。Issue本文に関わる変更は本文にも反映する。AIが通常の作業を再開する際は、Issue本文、作業文書の入口、今回の作業に必要な箇所の順で読む。特定の発言を確認する場合だけ、そのコメントを直接開く。
 
 ## Work Issueを閉じる
 
-Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）の最後に、本文のWork Identityで対象の `[WorkIssue]` を特定する。そのIssueから終了時の `STATE.md` に辿れ、成果と根拠、別のWorkへ責務を引き継いだ場合はその引継ぎ先を確認できる状態で閉じる。終了操作はこの一件のIssueに対して行う。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。
+Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）の最後に、本文のWork Identityで対象の `[WorkIssue]` を特定する。関係者に結果を伝え、別のWorkに残件を引き渡した場合はその引継ぎ先も示す。Issueから終了時の `STATE.md` を開いて成果と根拠を確かめられる状態で閉じる。終了操作はこの一件のIssueに対して行う。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。

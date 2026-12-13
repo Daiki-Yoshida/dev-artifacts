@@ -1,21 +1,23 @@
 # Workを進め、終える
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-13-21-15-19
 
 **Work方法論の中心は、Work Identityを定め、その名が表す責務を一件の仕事として開始から終了まで扱うことである。** 主体が何を求め、どこまでを引き受けたかを基準に、調査、実験、実装、検証とその成果を一つのWorkに結び付ける。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）
 
-ほかの技法は、Work Identityに基づく作業管理の利便性と頑健性を高める。Workドキュメントに達成条件・現在地・判断の根拠を保つことで、担当者が替わっても同じ契約に基づいて作業を再開できる。Work Issueは、複数のリポジトリに作業が分かれても、関係者がその契約と作業文書を見つけられる共通の窓口になる。
+すべてのWorkで、契約とその履行を後から確かめられるよう、Workドキュメントに記録を残す。関係する主体への公布・通達には、WORK-ISSUE技法の採用条件に従ってWork Issueを使う。たとえば同じ達成条件を、作業文書には合意した範囲を保全するために、Issue本文にはその範囲を関係者に示すために記す。
 
 たとえばバグ修正でどの実装を選ぶかは、担当する主体がSERAとプロジェクトの目的・契約に照らして判断する。選んだ実装によってWorkの達成条件が変わるなら、その条件と作業文書をどう更新するかはWork方法論で扱う。
 
 ## 採用条件と採用依存
 
-Work Identityは、特定のツールやサービスを前提とせずに定められる。以下は方法論と各技法への**採用条件・採用依存の割り当て案**である。共通の継承規則（参照：`dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存`）に従い、条件を満たす範囲では各技法の採用を必須とする。
+共通の継承規則（参照：`dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存`）に従い、Work方法論の採用範囲と、その中で各技法に加わる条件を区別する。
 
-- **採用条件（案）**　すべてのプロジェクトでWork方法論とWORK-IDENTITY技法を採用する。ソフトウェアの修正にも、原稿や配布資料の編集にも適用できる。
-- **採用依存（案）**　Work方法論全体に必須の外部ツール・サービスはない。作業文書の管理に必要な依存はWORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#採用条件と採用依存`）に、専用Issueの運用に必要な依存はWORK-ISSUE技法（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#採用条件と採用依存`）に定める。
+- **採用条件**　すべてのプロジェクトでWork方法論とWORK-IDENTITY技法を採用する。どの活動を一件のWorkとして引き受けるかは、主体がSERAとその時点のコンテキストに照らして判断する。
+- **採用依存**　Work Identityの制定は外部ツールに依存しない。すべてのWorkでWORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#採用条件と採用依存`）を採用し、GitとAOD方法論を用いる。WORK-CONTEXT技法は親のWORK-DOCUMENTS技法から採用条件・採用依存を継承する。
 
-以下の手順では、作業文書とその共有・保全をWORK-DOCUMENTS技法の適用範囲で、専用Issueの操作をWORK-ISSUE技法の適用範囲で行う。リポジトリや実行資源の操作は、そのWorkで扱う対象について行う。専用worktreeの配置と実行資源の帰属は暫定の標準である。
+WORK-ISSUE技法（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#採用条件と採用依存`）は、外部への公布が必要で、公布先としてGitHub Issueの利用が認められる場合に採用する。
+
+リポジトリや実行資源の操作は、そのWorkで扱う対象について行う。
 
 ## Workの流れ
 
@@ -29,8 +31,8 @@ Work Identityと達成条件を確かめて作業を始める。担当が替わ�
 
 プロジェクトの規則や合意から、Workを管理する場所と操作の分担を確かめる。管理先や分担が定まっていない場合は、該当する共有先への書き込みを保留する。担当が替わるときも、引き継ぐ操作の範囲を確かめる。
 
-- WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと`）では、作業文書の入口を用意し、Work Identity、目的、達成条件を示す。
-- WORK-ISSUE技法（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#issueの操作を分担する`）では、専用Issueを一件用意し、その本文から作業文書の入口へ案内する。
+- すべてのWorkで、WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#workドキュメントに書くこと`）に従って作業文書を用意し、`INDEX.md` にWork Identity、目的、達成条件を記録する。
+- 専用Issueの採用条件を満たしたら、WORK-ISSUE技法（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#issueの操作を分担する`）に従い、専用Issueを一件用意して本文に契約と作業文書の入口を示す。
 
 作業文書を引き継ぐ担当者は、共有された版の `INDEX.md` を開き、現在の達成条件と `STATE.md` の残件を確かめる。次の判断に必要な前提は該当する主題の本文で、当時の合意や検証結果は必要に応じて原記録で確認する。WORK-CONTEXT技法での再開手順（参照：`dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する`）
 
@@ -44,7 +46,7 @@ Project Rootでプロジェクトの規則と対象リポジトリを確認す�
 
 判断・検証・引継ぎ・中断の節目には、結果と残件を作業文書に反映し、当時の発言・資料・検証結果をこのWorkの `records/` に保存する。調査の途中でも、対象の版と取得時点を特定できるようにする。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）
 
-作業の途中で、引き受けたことと実態との間に乖離が見えたときは、主体がSERAに照らして以後の扱いを判断する。判断後の作業については、現在仮決定の手順を参照する。乖離が見えたときの三つのプロトコル（参照：`dev-methodology/work/DIVERGENCE.md`）
+作業の途中で、引き受けたことと実態との間に乖離が見えたときは、主体がSERAに照らして以後の扱いを判断する。マップ生成の改善に見る乖離と再定義の例（参照：`dev-methodology/work/DIVERGENCE.md`）
 
 ### 作業の一部を依頼する
 
@@ -54,7 +56,7 @@ Project Rootでプロジェクトの規則と対象リポジトリを確認す�
 
 引継ぎ元と引継ぎ先で、同じWork Identityについて目的・達成条件・確認済みの成果・残件を確かめ、誰がどの作業を続けるかを明らかにする。
 
-作業文書で引き継ぐ場合、判明したことや判断は手元で書き、区切りでコミットする。pushの時期は、誰がいつその版を必要とするかで選ぶ。Workを引き継ぐ担当者は、そのWorkの達成条件を確かめ、共有された版から作業を再開する。WORK-CONTEXT技法での再開手順（参照：`dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する`）
+判明したことや判断はWorkドキュメントに記し、区切りでコミットする。pushの時期は、誰がいつその版を必要とするかで選ぶ。Workを引き継ぐ担当者は、そのWorkの達成条件を確かめ、共有された版から作業を再開する。WORK-CONTEXT技法での再開手順（参照：`dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md#共有された版から作業を再開する`）
 
 管理用リポジトリで作業文書を共有する場合は、日常の作業調整を関係者が参照する基準ブランチに、プロジェクトの権限・手順に従って反映する。手元の更新、コミット、作業ブランチへのpush、基準ブランチへの反映はそれぞれ別の状態である。基準ブランチにまだ反映できないときは作業中の版を保持し、相手が今開ける版と反映待ちの内容を伝える。
 
@@ -66,7 +68,7 @@ Project Rootでプロジェクトの規則と対象リポジトリを確認す�
 
 1. **Workが達成した範囲と、別のWorkに引き渡した責務を確定する。** 作業中や統合時の検証結果を、Work全体の達成条件と照合する。たとえば、同じ座標変換を使う全場面を引き受けたWorkで、一つの段差だけを検証済みなら、残る場面を確かめる。別のWorkが残件を引き受けた場合は、その内容と引継ぎ先を示す。このWorkが引き続き担う作業は残件として進める。
 
-   WORK-DOCUMENTS技法の適用時は、達成した範囲と引継ぎの結果を `STATE.md` に反映する。必要に応じて成果物やIssue・PR・コミットを参照し、判断に使った検証出力や合意の原文はWorkの `records/` から辿れるようにする。プロジェクト所定の共有先で `STATE.md` を開き、そこから成果と根拠を確認する。たとえば検証出力が手元にしかない場合は、共有先で開けるまで原本を保持し、終了を保留する。WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
+   達成した範囲と引継ぎの結果を `STATE.md` に反映する。必要に応じて成果物やIssue・PR・コミットを参照し、判断に使った検証出力や合意の原文はWorkの `records/` から辿れるようにする。管理用リポジトリで `STATE.md` から成果と根拠を確認する。共有が必要な場合は、所定の共有先でも対象の版と根拠を開けるまで原本を保持し、終了を保留する。WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
 
 2. **Workの成果を、その対象を管理するプロジェクト文書と照合する。** AODで管理するプロジェクト文書の索引から、今回変更した対象の仕様・判断・手順をどの文書が扱うかを確かめ、該当箇所を読む。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引を使って参照先や記述先を選ぶ`）
 

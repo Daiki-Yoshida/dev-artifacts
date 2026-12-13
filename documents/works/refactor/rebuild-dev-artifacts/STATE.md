@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-13-19-22-19
+- updated_at: 2026-12-13-21-15-19
 
 ## Current position
 
@@ -8,7 +8,7 @@ The rebuild is in progress on `refactor/rebuild-dev-artifacts`. When this Work w
 
 ## Current discussion
 
-Work Identity defines what the holder undertakes and the outcome that fulfils it. One Work can span experiments, branches and repositories. The [Work canon](../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md) distinguishes this definition from the proposed adoption conditions and dependencies. Resume by refining the techniques, including the conditions for dedicated Issues and for managing Work documents in a team. [Work and AOD adoption review](context/self-application/ADOPTION.md)
+Every project adopts Work and WORK-IDENTITY. Each Work documents the contract, the information needed to fulfil it, progress and results. A dedicated Issue is required when the contract needs to be communicated to others and the project permits GitHub Issues for that audience. Execution resources belong to a project, a Work or a single run. [Resource ownership](../../../knowledge/canon/dev-methodology/work/RESOURCES.md) · [Work lifecycle](../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md) · [Work and AOD adoption review](context/self-application/ADOPTION.md)
 
 The methodology canon now defines adoption conditions and required dependencies. AOD applies to every project with all its techniques. SIPM requires Git and GitHub across its techniques and uses GitHub repositories as the source of truth for the product and its development environment. Which projects must adopt SIPM remains open. [Adoption rules](../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)
 
