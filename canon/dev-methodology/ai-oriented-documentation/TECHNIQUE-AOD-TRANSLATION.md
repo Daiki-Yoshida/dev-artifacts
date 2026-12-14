@@ -1,6 +1,6 @@
 # AOD-TRANSLATION技法
 
-- updated_at: 2026-12-13-23-14-10
+- updated_at: 2026-12-14-18-38-56
 
 **AOD-TRANSLATION技法は、AI向けの開発文書を、文書群の構造と各文の内容を保ったまま人間向けに全文翻訳する技法である。**
 
@@ -33,7 +33,7 @@ AI向けの文書を正本とし、その言語・記法はAIによる情報の�
 2. **リンクは同じ対象・節を案内する。** 同じ文書群の翻訳対象へのリンクは対応する日本語版へ導く。翻訳対象外の資料や文書群の外へのリンクは元の参照先を保つ。訳文の置き場所や翻訳された見出しに合わせて相対リンクを調整する。訳文の `updated_at` には、訳文ファイル自身の最終編集時刻を記す。AOD-VERSIONING技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-VERSIONING.md`）
 3. **正本と突き合わせて更新する。** 追加・移動・改名・削除を訳文側の同じパスに反映する。各文、構造、リンクを順に照合し、同じ条件で同じ判断になることを確認する。
 
-たとえば、Workの `INDEX.md` に `context/INDEX.md` と `records/INDEX.md` への案内があるとする。Work直下に日本語版を置く場合、`ja/INDEX.md` では両方のラベルを訳す。前者のリンクは `context/INDEX.md` で訳文へ、後者は `../records/INDEX.md` で元の索引へ導く。
+たとえば、Workの `INDEX.md` に `./context/INDEX.md` と `./records/INDEX.md` への案内があるとする。Work直下に日本語版を置く場合、`ja/INDEX.md` では両方のラベルを訳す。前者のリンクは `./context/INDEX.md` で訳文へ、後者は `../records/INDEX.md` で元の索引へ導く。
 
 ## 外部表記を含む文を訳す
 

@@ -1,5 +1,7 @@
 # DevArtifactsのWork
 
-- updated_at: 2026-12-14-17-57-01
+- updated_at: 2026-12-14-18-38-56
 
-- [再構成](refactor/INDEX.md) — DevArtifactsの構造と配布に関わるWork。
+## ./refactor/
+
+- [DevArtifactsの再構成](./refactor/rebuild-dev-artifacts/INDEX.md) — SERAと選定した方法論を他のプロジェクトのAIに届けるための再構成の範囲と進捗。

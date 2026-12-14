@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS技法
 
-- updated_at: 2026-12-13-23-13-45
+- updated_at: 2026-12-14-18-38-56
 
 **WORK-DOCUMENTS技法は、Workの契約、履行に必要な情報、履行の経過と結果を文書として記録・保全し、継続して利用できるようにする技法である。** 一件のWorkについて、これらの情報をWork Identityに結び付けて管理する文書群をWorkドキュメントと呼ぶ。
 
@@ -17,7 +17,9 @@
 
 共有先への書き込みが制限されている場合も、認められた保管先で記録を続ける。保管先を確保できない場合は、制約と保全できていない範囲を明らかにし、プロジェクトの権限に従って保管先を整える。
 
-担当者やAIが替わっても、同じ版の文書から一件のWorkを引き継げるよう、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に作業文書を置く。直下の `INDEX.md` にはWork Identity、目的、達成条件と共通の前提を読み先の判断に必要な範囲で示す。Work直下と、その中で文書をまとめるフォルダの索引は、AOD-NAVIGATION技法に従って整備する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）・Issue本文と索引の達成条件が食い違う場合（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#達成条件の食い違いを解決する`）
+担当者やAIが替わっても、同じ版の文書から一件のWorkを引き継げるよう、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に作業文書を置く。`documents/works/INDEX.md` では `## ./feature/` のように種類を見出しにし、`./feature/recommendation/INDEX.md` のように一件ごとの入口をラベルで案内する。
+
+一件のWork直下の `INDEX.md` にはWork Identity、目的、達成条件と共通の前提を読み先の判断に必要な範囲で示す。Work直下と、その中で文書をまとめるフォルダの索引は、AOD-NAVIGATION技法に従って整備する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）・Issue本文と索引の達成条件が食い違う場合（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#達成条件の食い違いを解決する`）
 
 座標ずれを直すWorkの `INDEX.md` なら、作業を再開する担当者に次の入口を示せる。
 
@@ -28,9 +30,9 @@
 
 Correct the enemy's landing position on the reported step. The displayed feet must match the collision position immediately after landing.
 
-- [State](STATE.md) — Verified scenes, remaining checks and the next action.
-- [Context](context/INDEX.md) — Coordinate conventions and decisions about the affected scenes.
-- [Records](records/INDEX.md) — Original reports, test output and the discussion that set the scope.
+- [State](./STATE.md) — Verified scenes, remaining checks and the next action.
+- [Context](./context/INDEX.md) — Coordinate conventions and decisions about the affected scenes.
+- [Records](./records/INDEX.md) — Original reports, test output and the discussion that set the scope.
 ```
 
 **`STATE.md`** に確認済みの結果、残件、誰に何を依頼しているか、次に行う作業を書く。返答が得られたら結論を該当箇所に反映し、確認待ちの項目を外す。たとえば「旧形式のセーブで初回読み込みを確認する」が済んだら、確認した版と結果を示し、次の作業に更新する。入口には再開時の読み先を示せば、進捗の変更は一か所で共有できる。検証を依頼する相手に対象の版と確認内容を伝える例（参照：`dev-methodology/work/LIFECYCLE.md#作業の一部を依頼する`）

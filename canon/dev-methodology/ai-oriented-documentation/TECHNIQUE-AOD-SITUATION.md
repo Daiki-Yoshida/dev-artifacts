@@ -1,20 +1,37 @@
 # AOD-SITUATION技法
 
-- updated_at: 2026-12-14-06-18-39
+- updated_at: 2026-12-14-20-53-47
 
 **AOD-SITUATION技法は、プロジェクトで認識した状況を一件ずつ文書にし、その存在と現在の状態を、後から関わる主体も把握して判断や活動に利用できるようにする技法である。**
 
 たとえば、セーブ管理の仕様書と実装で保存先が異なることに気づき、その乖離を継続して把握することにした。そこで、保存先の違いを一件のSituationに記し、以後の調査で判明したことを反映する。後で保存処理を変更する主体は、何が食い違い、どこまで確かめられ、何が未決なのかを把握できる。仕様書には現在有効な約束を、原記録には当時の議論や資料を、それぞれの役割に従って保つ。
 
-## 一件のSituationを定める
+## SituationとProject Situations
 
 **Situation** は、プロジェクトで主体が認識した状況のうち、その存在や状態を継続的に把握する価値があると判断した一つのまとまりである。プロジェクトに帰属するSituationの集合を **Project Situations** と呼ぶ。
 
-**現行の `situations/` に一件のSituationが存在すること自体が、その状況を現在も管理していることを表す。**
+**現行の `situations/` に一件のSituationが存在すること自体が、その状況を現在も管理していることを表す。** たとえば、検証環境でDockerを使えないという制約は、その環境での作業を計画するたびに判断に関わる。環境を変更する予定がなくても、制約が続く間は把握しておく価値がある。
 
 「何が起きているか」「どのような事情が今も判断に関わるか」を起点にする。観測した現象や認識した乖離に加え、マップの自動生成を改善したいという欲求や、将来に向けて検討を保留した論点も扱える。検討を保留した事実を記すことで、後の主体は現行の仕様と今後の検討事項を区別できる。
 
-認識した乖離への対処は、主体がSERA開発哲学に照らして決める。たとえば、調査を依頼した主体に乖離の存在と内容を伝えることも対処の一つである。乖離をSituationとして管理する場合は、どの契約と実態がどう食い違っているか、何が未解消か、その根拠を記す。SCB「乖離と再定義」（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-6`）
+## 原記録とWorkとの関係
+
+根拠となる対話・資料・検証出力は、プロジェクトやWorkの既存の `records/` で保全し、Situationから該当する記録を参照する。Situationごとの `records/` は設けない。一回のデバッグで二つの不具合が見つかった場合、両方のSituationから同じ検証記録を参照できる。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）
+
+Situationはプロジェクトが把握しておく状況を、Workは主体が引き受けた仕事を表す。対応するWorkがまだない状況も管理できる。一件のSituationに複数のWorkが関わることも、一件のWorkが複数のSituationに関わることもある。たとえば、調査を引き継ぐための作業状況はそのWorkのコンテキストに記す。調査のWorkが原因を特定して終了しても、不具合が続く間は、その事実と判明した原因をSituationに反映する。Work Identity（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）
+
+## 全件のラベルから参照先を選ぶ
+
+プロジェクトの現状を知りたいときや、次に何に取り組むかを考えるときに、Project Situationsを参照できる。たとえば、セーブ管理の乖離を知ったことが、データ移行への影響を調べるきっかけになる。すでに引き受けている仕事も知りたい場合は、Workの索引と見比べられる。
+
+- **全体を把握する場合**は、`situations/INDEX.md` でTypeを横断して全件のラベルを読む。名称・重要度・概要から、詳しく知りたい状況を選ぶ。
+- **対象が分かっている場合**は、関係するSituationを直接参照できる。たとえば移行手順の検証では、保存先や移行条件に関わる状況を選べる。
+
+詳細が必要な場合は、一件の `INDEX.md` から `SITUATION.md` や補足文書へ進み、判断に必要な範囲で根拠となる原記録を辿る。
+
+## 一件のSituationを定める
+
+発見したことを継続して追う価値があるかを考える。認識した乖離への対処は、主体がSERA開発哲学に照らして決める。たとえば、調査を依頼した主体に乖離の存在と内容を伝えることも対処の一つである。乖離をSituationとして管理する場合は、どの契約と実態がどう食い違っているか、何が未解消か、その根拠を記す。SCB「乖離と再定義」（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-6`）
 
 ### 制定の契機
 
@@ -24,7 +41,7 @@
 
 ## 配置と識別
 
-文書の置き場に `situations/INDEX.md` を用意し、親の `INDEX.md` から案内する。一件の文書群を `situations/<situation-type>/<situation-name>/` に置く。
+文書の置き場に `situations/INDEX.md` を用意し、親の `INDEX.md` から案内する。一件の文書群を `situations/<situation-type>/<situation-name>/` に置く。全件を一つの入口で見比べられるよう、`situations/INDEX.md` にTypeごとの見出しを置き、各Situationの `INDEX.md` を直接案内する。
 
 - **Situation Type**（`<situation-type>`）は状況の性質を表す分類である。
 - **Situation Identity** は一件の境界を表す名前である。種類と、その中で何についての状況かを識別する `<situation-name>` を組み合わせる。たとえば `divergence/save-system-specification` はセーブ管理の仕様と実装の乖離を指す。
@@ -44,12 +61,10 @@ documents/
 └── situations/
     ├── INDEX.md
     ├── divergence/
-    │   ├── INDEX.md
     │   └── save-system-specification/
     │       ├── INDEX.md
     │       └── SITUATION.md
     └── bug/
-        ├── INDEX.md
         └── character-floating/
             ├── INDEX.md
             ├── SITUATION.md
@@ -74,7 +89,9 @@ Situation Typeは、次の七種類を基本分類とする。一件のSituation
 
 ## 状況を記述し、索引から辿れるようにする
 
-Situationとして管理するときは、`situations/INDEX.md` から種類と個々の状況のラベルを辿り、すでに同じ状況を扱っているか確かめる。該当する一件があればその文書を更新し、新たな一件として扱う場合はフォルダと索引、本文を用意する。
+Situationとして管理するときは、`situations/INDEX.md` でTypeを横断してラベルを見比べ、すでに同じ状況を扱っているか確かめる。該当する一件があればその文書を更新し、新たな一件として扱う場合はフォルダと索引、本文を用意する。
+
+一件のラベルは、ほかのTypeの項目と並べても、**何について、どのような状況を追っているか**が分かるように書く。たとえば「セーブ管理の仕様は共有ファイルを定めているが、実装はキャラクターごとに保存する」と書けば、データ移行を扱う主体も自分の作業との関係に気づける。ラベルの書式はAOD-LABEL技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-LABEL.md#ラベルに書くこと`）に従う。
 
 ### SITUATION.mdに書くこと
 
@@ -99,7 +116,7 @@ Situationとして管理するときは、`situations/INDEX.md` から種類と�
 
 **一件の重要度は、次の2か所に同じ値を記す。**
 
-- `situations/<situation-type>/INDEX.md` では、一件のフォルダを案内するラベルの説明を `[4]` や `[unknown]` のように角括弧で囲った値から始め、その後に状況の概要を書く。
+- `situations/INDEX.md` の該当するTypeの見出しの下では、一件のフォルダを案内するラベルの説明を `[4]` や `[unknown]` のように角括弧で囲った値から始め、その後に状況の概要を書く。
 - 一件の `SITUATION.md` では、`updated_at` に続くYAMLブロックに `importance` を記す。
 
 影響の大きさを次の5段階で表す。
@@ -112,10 +129,12 @@ Situationとして管理するときは、`situations/INDEX.md` から種類と�
 | 2 | Low | 影響が限定的である。 |
 | 1 | Minimal | 影響がごく小さい。 |
 
-影響の大きさをまだ判断できない場合は、5段階の評価を保留し、`unknown` と記す。たとえば、長時間のプレイでメモリ使用量が増え、ゲームの継続にどの程度影響するか分からない場合は、`observation/INDEX.md` のラベルと `observation/memory-growth/SITUATION.md` の重要度を次のように書く。
+影響の大きさをまだ判断できない場合は、5段階の評価を保留し、`unknown` と記す。たとえば、長時間のプレイでメモリ使用量が増え、ゲームの継続にどの程度影響するか分からない場合は、`situations/INDEX.md` の `./observation/` に置くラベルと `observation/memory-growth/SITUATION.md` の重要度を次のように書く。
 
 ```markdown
-- [Memory growth](memory-growth/INDEX.md) — [unknown] Memory use increases during long play sessions.
+## ./observation/
+
+- [Memory growth](./observation/memory-growth/INDEX.md) — [unknown] Memory use increases during long play sessions.
 ```
 
 ```yaml
@@ -126,26 +145,21 @@ importance: unknown
 
 **対応の優先度は、各主体が重要度や作業の依存関係、現在の状況に照らして判断する。** たとえば、セーブデータの消失を追う際に、再現に必要なテスト環境の不具合を先に直すことがある。この順序で進めても、データ消失の重要度は変わらない。
 
-### 全件のラベルから参照先を選ぶ
-
-Project Situationsの全体を把握する主な契機は、次の二つである。
-
-- 主体が初めてそのプロジェクトの全体像を把握するとき。
-- 手元のコンテキストに、次に何に取り組むかを決める手掛かりがないとき。
-
-全件を把握するときは、`situations/INDEX.md` から各Typeの索引を辿り、現在管理している全件のラベルを読む。各ラベルの名称・重要度・概要から、詳しく知る必要のある一件を選ぶ。その一件の `INDEX.md` から、判断に必要な範囲で `SITUATION.md` や補足文書、根拠となる原記録を参照する。
-
-すでにプロジェクトの全体像を把握し、次に取り組む対象も分かっている場合は、手元のコンテキストを活用し、必要に応じて関係するSituationを参照する。たとえば、セーブデータの移行手順を検証する方針が決まっていれば、Workを立てるときも再開するときも、保存先や移行条件に関わる情報を選んで確認できる。
-
 ### 索引と本文の例
 
-各階層の `INDEX.md` は直下の対象を案内する。次はセーブ管理の例で、各索引から該当するラベルだけを抜き出したものである。
+セーブ管理の例では、`situations/INDEX.md` に次の見出しとラベルを置く。
 
-| 索引（`situations/` 起点） | ラベルの例 |
-| --- | --- |
-| `INDEX.md` | `- [Divergences](divergence/INDEX.md) — Differences between current specifications and observed behavior.` |
-| `divergence/INDEX.md` | `- [Save location](save-system-specification/INDEX.md) — [4] The game writes per-character files while the specification calls for one shared file.` |
-| `divergence/save-system-specification/INDEX.md` | `- [Save location](SITUATION.md) — Observed behavior, the documented rule and the pending decision on which to change.` |
+```markdown
+## ./divergence/
+
+- [Save location](./divergence/save-system-specification/INDEX.md) — [4] The game writes per-character files while the specification calls for one shared file.
+```
+
+一件の入口 `divergence/save-system-specification/INDEX.md` で本文を案内する。
+
+```markdown
+- [Save location](./SITUATION.md) — Observed behavior, the documented rule and the pending decision on which to change.
+```
 
 `divergence/save-system-specification/SITUATION.md` には、たとえば次のように書ける。
 
@@ -170,21 +184,29 @@ Work `investigation/save-location` is checking how the game selects the file.
 - [Build 42 test output](../../../records/save-system/2026-12-14-01-save-location/INDEX.md)
 ````
 
-確認結果や判断が変わったら、本文と補足文書の該当箇所を更新する。案内する範囲や参照先が変わる場合は索引も更新する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）・AOD-LABEL技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-LABEL.md`）
+## Project Situationsを維持する
 
-## 原記録とWorkとの関係
+### 判明した変化を反映する
 
-根拠となる対話・資料・検証出力は、プロジェクトやWorkの既存の `records/` で保全し、Situationから該当する記録を参照する。Situationごとの `records/` は設けない。一回のデバッグで二つの不具合が見つかった場合、両方のSituationから同じ検証記録を参照できる。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）
+確認結果や判断が変わったら、関係するSituationの本文と補足文書に反映する。ラベルが示す状況や重要度、参照先が変わる場合は、同じ変更で索引も更新する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）
 
-Situationはプロジェクトが把握しておく状況を、Workは主体が引き受けた仕事を表す。対応するWorkがまだない状況も管理できる。一件のSituationに複数のWorkが関わることも、一件のWorkが複数のSituationに関わることもある。たとえば、調査を引き継ぐための作業状況はそのWorkのコンテキストに記す。調査のWorkが原因を特定して終了しても、不具合が続く間は、その事実と判明した原因をSituationに反映する。Work Identity（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）
+たとえば、保留していたセーブデータの同期方式が決まったら、決定内容を仕様書に反映する。旧形式からの移行条件が未決なら、引き続き追う論点が移行条件だと分かるように本文とラベルを改める。追う事情がすべて解消した場合は、その一件の管理を終える。
+
+### 管理している状況を定期的に精査する
+
+Project Situationsの保守では、定期的にラベルを見比べ、必要に応じて本文を現行の仕様や実態、判断の根拠と照合する。
+
+- **現状と一致しているか。** 解消した点と今も残る事情を区別し、状況の説明、重要度、根拠への参照を見直す。
+- **一件の境界が適切か。** 同じ事情を別々に追っている場合や、一件に独立した論点が含まれる場合は、統合・分割や再分類を検討する。
+- **継続して把握する価値があるか。** 今後も判断に関わる事情を残し、役割を終えた一件は[一件の管理を終える](#一件の管理を終える)手順に従って整理する。
 
 ## 認識の変化に応じて再構成する
 
-認識の深化や状況の変化に応じて、Situationを統合・分割・再定義できる。引き続き把握する価値のある情報と、その根拠や経緯を辿れるようにする。SCB「欲求への立ち返りと定義の脱皮」（参照：`dev-philosophy/scb/PHILOSOPHY.md#d6-4`）
+認識の深化や状況の変化に応じて、Situationを統合・分割・再定義できる。引き続き把握する価値のある情報を新しいまとまりに引き継ぎ、根拠や経緯を辿れるようにする。影響する索引と現行文書の参照も同じ変更で更新する。SCB「欲求への立ち返りと定義の脱皮」（参照：`dev-philosophy/scb/PHILOSOPHY.md#d6-4`）
 
 ### 同じ状況を改名・再分類する
 
-継続して把握する状況が同じで、新たな認識に合わせて分類や名前を見直す場合は、同じ一件のSituation Identityを変更する。新しいTypeと名前に合わせて一件のフォルダを移動・改名し、本文に判明事項を反映する。移動元と移動先の索引、現行文書からの参照、移動した文書内のリンクを同じ変更で更新し、根拠まで辿れることを確かめる。
+継続して把握する状況が同じで、新たな認識に合わせて分類や名前を見直す場合は、同じ一件のSituation Identityを変更する。新しいTypeと名前に合わせて一件のフォルダを移動・改名し、本文に判明事項を反映する。`situations/INDEX.md` で該当するTypeの見出しの下にラベルを移し、リンク先と説明を合わせる。現行文書からの参照と移動した文書内のリンクも同じ変更で更新し、根拠まで辿れることを確かめる。
 
 たとえば、段差でキャラクターが浮く現象を `observation/character-floating` として追っていた。接地仕様と照合して不具合だと確認できたら、`bug/character-floating` に移し、これまでの観測結果を引き継ぐ。
 
@@ -212,4 +234,4 @@ situations/bug/coordinate-transformation/
 2. **根拠を辿れることを確かめる。** 削除前の一件をGitの履歴から開けるようにする。参照していた原記録はプロジェクトやWorkの `records/` で引き続き保全する。AOD-HISTORY技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-HISTORY.md`）・AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）
 3. **一件のフォルダを削除する。** 本文と補足文書を含めて削除し、その一件を案内していた索引と現行文書の参照を同じ変更で更新する。翻訳対象の文書は対応する訳文にも変更を反映する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#内容と案内を一緒に更新する`）・AOD-TRANSLATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md`）
 
-たとえば、各地形での検証を終え、今後の回帰テストに必要な条件をテスト手順書に反映したら、継続して追う事情が残っているかを確かめる。もう追う必要がなければ `situations/bug/character-floating/` を削除する。最後の一件を削除した後も、Project Situationsの入口である `situations/INDEX.md` は維持する。
+たとえば、各地形での検証を終え、今後の回帰テストに必要な条件をテスト手順書に反映したら、継続して追う事情が残っているかを確かめる。もう追う必要がなければ `situations/bug/character-floating/` を削除する。一つのTypeに属する最後の一件を削除したら、索引からその見出しも外す。全体で最後の一件を削除した後も、Project Situationsの入口である `situations/INDEX.md` は維持する。

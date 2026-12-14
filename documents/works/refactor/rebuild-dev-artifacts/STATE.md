@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-14-17-51-38
+- updated_at: 2026-12-14-20-53-27
 
 ## Current position
 
@@ -10,10 +10,10 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 ## Current discussion
 
-The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. Start with [Project Situations](../../../situations/INDEX.md) for the current project-wide questions and requests. When the next activity is already clear, select the relevant entry directly.
+The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/discussion/INDEX.md) cover distribution scope, SIPM design and the deferred Work announcement question.
-- [Request labels](../../../situations/request/INDEX.md) cover the intended treatment of delegation in a future methodology on AI reasoning.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution scope, SIPM design and the deferred Work announcement question.
+- [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
 ## Open distribution decision

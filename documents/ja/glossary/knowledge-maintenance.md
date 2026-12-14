@@ -1,6 +1,6 @@
 # 知識の保守に関する用語
 
-- updated_at: 2026-12-14-17-51-38
+- updated_at: 2026-12-14-18-38-56
 
 ## 原記録
 
@@ -46,6 +46,6 @@ DevArtifactsの配布物を受け取って使うプロジェクト。そのAIが
 
 ## 文書フォルダ
 
-開発文書を主題ごとに整理するフォルダ。AODでは、その直下にある対象を案内する `INDEX.md` を置く。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引を配置し直下の対象を案内する)・[収録したフォルダの扱い](../../records/RECORDS.md#captured-folders-and-editorial-notes)
+開発文書を主題ごとに整理するフォルダ。AODでは文書群の入口に `INDEX.md` を置く。分類のための中間フォルダは上位の索引の見出しで示し、その配下の対象を直接案内できる。子フォルダはそれぞれの用途で扱いを決める。たとえば、取り込み回の索引は記録者が保守し、収録した草案に元から含まれていた索引はその草案の一部として保全する。[AODにおける索引の配置](../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引の配置と案内範囲)・[収録したフォルダの扱い](../../records/RECORDS.md#captured-folders-and-editorial-notes)
 
 - `document folder` / `文書フォルダ`

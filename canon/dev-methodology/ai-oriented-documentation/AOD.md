@@ -1,6 +1,6 @@
 # AI指向文書運用方法論
 
-- updated_at: 2026-12-14-04-17-58
+- updated_at: 2026-12-14-18-38-56
 
 **AI指向文書運用方法論**（英語正式名 `ai-oriented-documentation`）は、AIを第一の利用者として、開発情報を文書に記録し、管理し、判断と実践に利用する方法を定める。SERA開発哲学を判断の基盤とする。
 
@@ -41,8 +41,8 @@ AOD-TRANSLATION技法では、翻訳対象外の範囲を明示し、それ以�
 
 索引、用語集、作業文書といった用途は、正本・訳文・原記録のいずれとも組み合わせられる。たとえば、用語集で「セーブスロット」の定義を改めるときはAOD-GLOSSARY技法を使う。変更前の定義を収めた原資料は、当時の意味を確かめるために使える。
 
-同じ `INDEX.md` でも、現行の文書群の入口ではAOD-NAVIGATION技法で直下の構成を示し、AOD-LABEL技法で各項目を案内する。日本語版の `ja/INDEX.md` は正本の索引に対応する訳文である。資料に元から含まれていた `INDEX.md` は資料の一部として保全し、収録範囲や出典は記録者が原記録の外に書く。原記録と記録者の記述の区別（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）
+同じ `INDEX.md` でも、現行の文書群の入口ではAOD-NAVIGATION技法で案内範囲と構成を示し、AOD-LABEL技法で各項目を案内する。日本語版の `ja/INDEX.md` は正本の索引に対応する訳文である。資料に元から含まれていた `INDEX.md` は資料の一部として保全し、収録範囲や出典は記録者が原記録の外に書く。原記録と記録者の記述の区別（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）
 
 ### 文書フォルダと資料の置き場
 
-`documents/` や `docs/` の配下では、子フォルダごとに用途を確かめ、文書フォルダに該当する範囲に索引を置く。たとえば、取り込み回の文書フォルダには索引を置き、試験データを収めた子の `files/` はその索引から資料として案内できる。親が文書フォルダでも、資料の置き場に索引を新設する必要はない。索引の配置と案内（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引を配置し直下の対象を案内する`）
+`documents/` や `docs/` の配下では、子フォルダごとに用途を確かめ、文書群の入口に索引を置く。分類用の中間階層は上位の索引で案内できる。たとえば、取り込み回の文書フォルダには索引を置き、試験データを収めた子の `files/` はその索引から資料として案内できる。親が文書フォルダでも、資料の置き場に索引を新設する必要はない。索引の配置と案内（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引の配置と案内範囲`）

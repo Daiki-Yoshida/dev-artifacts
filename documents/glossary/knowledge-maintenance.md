@@ -1,6 +1,6 @@
 # Knowledge maintenance terms
 
-- updated_at: 2026-12-14-17-51-38
+- updated_at: 2026-12-14-18-38-56
 
 ## Record
 
@@ -46,6 +46,6 @@ The document used to check or revise the current guidance. For maintenance docum
 
 ## Document folder
 
-A folder that organizes development documents by topic. Under AOD it has an `INDEX.md` that guides readers to its immediate contents. Determine each child folder’s role separately. For example, the recorder maintains the index for an intake, while an index already present in a captured draft is preserved as part of that draft. [Index placement in AOD](../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引を配置し直下の対象を案内する) · [Captured folders](../records/RECORDS.md#captured-folders-and-editorial-notes)
+A folder that organizes development documents by topic. Under AOD each entry point has an `INDEX.md`. An index can show an intermediate classification folder as a heading and link directly to the entries inside it. Determine each child folder’s role separately. For example, the recorder maintains the index for an intake, while an index already present in a captured draft is preserved as part of that draft. [Index placement in AOD](../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#索引の配置と案内範囲) · [Captured folders](../records/RECORDS.md#captured-folders-and-editorial-notes)
 
 - `document folder` / `文書フォルダ`
