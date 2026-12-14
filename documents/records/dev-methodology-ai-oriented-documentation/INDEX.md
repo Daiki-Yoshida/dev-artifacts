@@ -1,6 +1,6 @@
 # Establishing AI-Oriented Documentation
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-14-21-28-49
 
 This thread traces proposals, revisions, adoption and application of AOD to DevArtifacts, including how development information is recorded and managed and how AI selects and uses it. Entries follow the original dialogue order. Dates and sequence numbers in folder names refer to intake.
 
@@ -18,3 +18,6 @@ This thread traces proposals, revisions, adoption and application of AOD to DevA
 - [NAVIGATION, Label and the format of hierarchical indexes](./2026-12-06-03-navigation-index-and-label/INDEX.md) — Index placement, writing and use under NAVIGATION, Label as its child technique, and the conditions for scope descriptions illustrated by parent and child indexes.
 - [Applying AOD in DevArtifacts and documenting technique rules](./2026-12-06-04-aod-application-and-technique-rules/INDEX.md) — Repository scope and exceptions, History, hierarchical indexes, technique documents, external strings in translations and correction of records.
 - [Composition and the scope of NAL](./2026-12-06-05-composition-and-nal/INDEX.md) — The distinction between Composition and Notation, the reasons for retaining a rejected alternative, and the decision to focus the technique on NAL.
+- [AOD adoption, scope and record preservation](./2026-12-14-01-adoption-and-preservation/INDEX.md) — Adopting all AOD techniques, applying versioning and translation to different kinds of documents, and protecting sensitive values in original records.
+- [Defining Project Situations](./2026-12-14-02-situation-definition/INDEX.md) — From recognizing divergence to naming Situation, defining seven types, separating importance from priority and tracking the first seven entries in DevArtifacts.
+- [Situation navigation, maintenance and identity](./2026-12-14-03-situation-navigation-and-identity/INDEX.md) — Comparing labels across types, using folder paths as headings, separating optional consultation from maintenance, and defining Situation Identity and references to related entries.
