@@ -1,6 +1,6 @@
 # AOD-SITUATION技法
 
-- updated_at: 2026-12-14-20-53-47
+- updated_at: 2026-12-14-21-22-05
 
 **AOD-SITUATION技法は、プロジェクトで認識した状況を一件ずつ文書にし、その存在と現在の状態を、後から関わる主体も把握して判断や活動に利用できるようにする技法である。**
 
@@ -39,12 +39,22 @@ Situationはプロジェクトが把握しておく状況を、Workは主体が�
 
 たとえば、調査や議論が一区切りついたとき、対処を保留したとき、Workの終了時に残る状況を整理するときが制定の契機になる。複数の現象を発見した場合、詳細な調査を経てから一件の境界を定められる。一方、原因が分かる前から現象を追う価値があれば、観測した範囲でSituationを制定できる。
 
+### Situation Identityを定める
+
+**Situation Identityは、何をどこまで一件の状況として継続して把握するか、その境界を表す名前である。`<situation-type>/<situation-name>` の形式で定める。**
+
+SERAの「命名＝契約＝境界」（参照：`dev-philosophy/scb/PHILOSOPHY.md#d1-2`）を、プロジェクトで追う状況に適用する。主体はその時点の認識と、今後の判断のために把握しておきたい範囲に照らして一件を定める。`<situation-type>`（Situation Type）に状況の性質を表す分類を、`<situation-name>` にその種類の中で対象と範囲を識別できる名前を置く。
+
+| 問い | 回答例 |
+| --- | --- |
+| このSituationのSituation Identityは何か | `divergence/save-system-specification` |
+| この一件で何を追っているか | セーブデータの保存先について、仕様と実装がどのように食い違い、どこまで解消したか。 |
+
+たとえば、保存先の違いで旧データの移行にも影響が出たとする。保存先の乖離が及ぶ範囲を把握したい主体は、その影響を同じ一件に記せる。移行時にどのデータが欠落するかを独立して追いたい主体は、`bug/save-migration` を別の一件として定められる。
+
 ## 配置と識別
 
-文書の置き場に `situations/INDEX.md` を用意し、親の `INDEX.md` から案内する。一件の文書群を `situations/<situation-type>/<situation-name>/` に置く。全件を一つの入口で見比べられるよう、`situations/INDEX.md` にTypeごとの見出しを置き、各Situationの `INDEX.md` を直接案内する。
-
-- **Situation Type**（`<situation-type>`）は状況の性質を表す分類である。
-- **Situation Identity** は一件の境界を表す名前である。種類と、その中で何についての状況かを識別する `<situation-name>` を組み合わせる。たとえば `divergence/save-system-specification` はセーブ管理の仕様と実装の乖離を指す。
+文書の置き場に `situations/INDEX.md` を用意し、親の `INDEX.md` から案内する。Situation Identityをそのまま一件の配置に用い、文書群を `situations/<situation-type>/<situation-name>/` に置く。全件を一つの入口で見比べられるよう、`situations/INDEX.md` にTypeごとの見出しを置き、各Situationの `INDEX.md` を直接案内する。
 
 次は `documents/` を文書の置き場とするゲーム開発の例である。関連する文書と原記録の配置を抜粋した。
 
@@ -65,6 +75,9 @@ documents/
     │       ├── INDEX.md
     │       └── SITUATION.md
     └── bug/
+        ├── save-migration/
+        │   ├── INDEX.md
+        │   └── SITUATION.md
         └── character-floating/
             ├── INDEX.md
             ├── SITUATION.md
@@ -106,9 +119,23 @@ Situationとして管理するときは、`situations/INDEX.md` でTypeを横断
 | 判明事項 | 観測や検証で確認した事実、または主体が決定した内容。決定は誰が何を決めたかを示す。 |
 | 未確定事項 | 未確認の範囲や仮説があれば、どこまでが推測かを明示する。 |
 | 根拠 | 判断や確認に使った仕様書・原記録・検証結果などがあれば、該当箇所への参照。 |
+| 関連するSituation | 別の一件との関係が現状の理解や判断に関わる場合、そのSituation Identityへのリンクと、どの点でどう関わるか。 |
 | 関連するWork | 関係する仕事があれば、そのWork Identityと、当該の状況との関係。 |
 
 ソースコードの該当箇所や再現手順など、詳細を独立して参照する価値があれば補足文書に分ける。分割・命名・階層は主体がSERAに従って定める。
+
+### 関連するSituationを本文から辿れるようにする
+
+関係を知る必要がある側の `SITUATION.md` に、相手のSituation Identityをリンク名として、その一件の `INDEX.md` への参照を置く。相手の文書を開く前に、何が影響を受け、どこまで確認できているかが分かるように書く。双方の理解に必要な関係は、それぞれの本文から辿れるようにする。
+
+たとえば、移行時の欠落が保存先の違いに起因すると疑っている段階なら、`bug/save-migration/SITUATION.md` に次のように書ける。
+
+```markdown
+The migration tool reads only the shared file. The per-character files
+described in [divergence/save-system-specification](../../divergence/save-system-specification/INDEX.md)
+may explain the missing characters. We have yet to verify where those
+characters were saved.
+```
 
 ### 重要度を記録する
 
@@ -188,9 +215,9 @@ Work `investigation/save-location` is checking how the game selects the file.
 
 ### 判明した変化を反映する
 
-確認結果や判断が変わったら、関係するSituationの本文と補足文書に反映する。ラベルが示す状況や重要度、参照先が変わる場合は、同じ変更で索引も更新する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）
+確認結果や判断が変わったら、関係するSituationの本文と補足文書に反映する。他のSituationへの影響が判明したり、想定した因果関係が変わったりした場合は、その関係を記した箇所も更新する。ラベルが示す状況や重要度、参照先が変わる場合は、同じ変更で索引も更新する。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md`）
 
-たとえば、保留していたセーブデータの同期方式が決まったら、決定内容を仕様書に反映する。旧形式からの移行条件が未決なら、引き続き追う論点が移行条件だと分かるように本文とラベルを改める。追う事情がすべて解消した場合は、その一件の管理を終える。
+たとえば、セーブデータの同期方式が決まったら、決定内容を仕様書に反映する。競合時の扱いがまだ決まっておらず、同じ一件で追い続けると判断した場合は、何が決まり何が残ったかを本文とラベルに示す。
 
 ### 管理している状況を定期的に精査する
 
@@ -202,7 +229,9 @@ Project Situationsの保守では、定期的にラベルを見比べ、必要�
 
 ## 認識の変化に応じて再構成する
 
-認識の深化や状況の変化に応じて、Situationを統合・分割・再定義できる。引き続き把握する価値のある情報を新しいまとまりに引き継ぎ、根拠や経緯を辿れるようにする。影響する索引と現行文書の参照も同じ変更で更新する。SCB「欲求への立ち返りと定義の脱皮」（参照：`dev-philosophy/scb/PHILOSOPHY.md#d6-4`）
+認識が深まったときは、Situation Identityが表す境界と、いま継続して把握したい範囲を照らし合わせる。同じ一件として追うか、境界を定め直すか、管理を終えて別の一件を立てるかは、主体がその時点のコンテキストとSERA開発哲学に照らして判断する。SCB「欲求への立ち返りと定義の脱皮」（参照：`dev-philosophy/scb/PHILOSOPHY.md#d6-4`）
+
+統合・分割・再定義を行う場合は、新しいまとまりごとにSituation Identityを定め、引き続き必要な情報と根拠を引き継ぐ。索引や他のSituationの本文など、影響する参照元のリンクと説明を同じ変更で更新する。
 
 ### 同じ状況を改名・再分類する
 
