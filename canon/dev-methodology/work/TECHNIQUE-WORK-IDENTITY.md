@@ -1,6 +1,6 @@
 # WORK-IDENTITY技法
 
-- updated_at: 2026-12-13-21-11-50
+- updated_at: 2026-12-15-00-19-49
 
 **Workは、主体がある欲求を満たすために引き受けた一連の活動を、開始から終了まで一つの仕事として扱う単位である。**
 
@@ -47,3 +47,13 @@ SERAの「命名＝契約＝境界」（参照：`dev-philosophy/scb/PHILOSOPHY.
 推薦の例なら、実験と実装で使った各ブランチ、比較結果、検証した版を、共通のWork Identityである `feature/recommendation` から辿れるようにする。「Workを進め、終える」（参照：`dev-methodology/work/LIFECYCLE.md`）
 
 作業中に当初の名と実際に引き受けたい責務との乖離が見えたら、その時点の主体がSERAに照らして対処を選ぶ。Workにおける乖離と再定義の例（参照：`dev-methodology/work/DIVERGENCE.md`）
+
+## 同じWorkを改名する
+
+同じ一件を新しい名前で続けるときは、変更後のWork Identityから、変更前に得た成果や根拠、引き続き使う資源を辿れるようにする。別のWorkに責務を渡す場合は、引受先の契約にその責務が含まれることを確かめる。責務の引継ぎ（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
+
+1. **変更前の対応を確かめる。** 変更前の契約をGitで保全し、現在の作業文書、専用Issue、各リポジトリのブランチ・専用worktree、実行資源のうち、このWorkに属するものを特定する。移動先に別のWorkの文書や資源があれば、双方を区別できる名前と配置を確定してから移す。変更前の版の保全（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#契約変更前の版を辿れるようにする`）
+2. **文書と公布先を更新する。** `records/` を含む作業文書一式と対応する訳文を新しい配置に移し、Workの索引に現在の契約を示す。一覧のラベル、現行文書からの参照、移動した文書内のリンクを合わせて更新する。原記録には当時の表記を保つ。原記録の移管先は、Workを終えるときのWork Identityで決める。専用Issueを使っている場合は、同じIssueの本文に新しい名前と契約、作業文書の入口を反映する。本文の更新（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#work-issueの本文を更新する`）
+3. **作業先と資源を照合する。** 専用worktreeはプロジェクト所定の操作で新しい配置に移し、移動の前後でGitの登録先、ブランチ、作業中の変更を照合する。旧名で作った資源を引き続き使う場合は、その実際の識別名と用途を作業文書に記し、新しいWork Identityから利用時も撤去時も同じ対象を特定できることを確かめる。移行を保留した対象は現在の場所と残る作業を `STATE.md` に記す。専用worktreeの扱い（参照：`dev-methodology/work/WORKSPACE.md#専用worktreeを扱う場合`）・実行資源の照合（参照：`dev-methodology/work/RESOURCES.md#同じ対象を起動し検証し停止する`）
+
+たとえば、座標ずれの修正範囲を広げ、同じWorkを `fix/character-position` から `fix/coordinate-transform` に改名したとする。旧名で作った検証DBに再現用のデータがあるなら、新しい名前で検証を再開したときにもそのDBを選べるようにし、終了時にはそのDBの引継ぎか撤去を確かめる。

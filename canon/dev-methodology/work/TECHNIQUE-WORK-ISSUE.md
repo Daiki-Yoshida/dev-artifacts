@@ -1,6 +1,6 @@
 # WORK-ISSUE技法
 
-- updated_at: 2026-12-13-20-39-29
+- updated_at: 2026-12-15-00-07-27
 
 **WORK-ISSUE技法は、Workの存在と契約、その変更、履行状況と結果を、GitHub Issueを通じて関係する主体に公布・通達する技法である。** 契約を関係者が参照できる形で示し、変更や結果を必要な相手に伝える。その窓口となる専用のGitHub IssueをWork Issueと呼び、一件のWorkに一つ対応させる。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）・WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
 
@@ -39,7 +39,7 @@ Issueの新設・本文編集・コメント・Closeは、対象のリポジト�
 
 本文を書き換えるのは、引き受けた仕事の内容や参照先が変わったときである。「報告された段差の検証が済んだ」という進捗はWorkドキュメントに記す。「同じ変換処理を使う全ステージを対象にする」と合意したら、Issue本文の対象範囲と達成条件を書き換える。現在の契約と必要な留保を直接示す。撤回した条件への言及を残すかはAOD-COMPOSITION技法のNALの規則に従う。AOD-COMPOSITION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-COMPOSITION.md#否定不採用撤回を本文に残す場合`）
 
-GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前に、このWorkの `records/` に当時の本文を保存する。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を広げた場合、その合意と変更前のIssue本文を辿れるようにする。終了後に作業文書を削除する場合は、本文の入口リンクを、終了時の作業文書一式を確認したコミットの `INDEX.md` への固定リンクに更新する。原記録を移管した場合は、リポジトリ本体の `records/works/<work-type>/<work-name>/INDEX.md` への参照も添える。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）・Work終了時の保存確認（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
+GitHub上のIssue本文そのものを後で照合する必要があるときは、書き換える前に、このWorkの `records/` に当時の本文を保存する。現在の作業文書には変更理由と、根拠となった合意の原文への参照を記す。たとえば対象範囲を広げた場合、その合意と変更前のIssue本文を辿れるようにする。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）・Work終了時の保存確認（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
 
 ## 達成条件の食い違いを解決する
 
@@ -57,4 +57,8 @@ Issueの本文やコメントには、関係者に何を公布・通達したか
 
 ## Work Issueを閉じる
 
-Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）の最後に、本文のWork Identityで対象の `[WorkIssue]` を特定する。関係者に結果を伝え、別のWorkに残件を引き渡した場合はその引継ぎ先も示す。Issueから終了時の `STATE.md` を開いて成果と根拠を確かめられる状態で閉じる。終了操作はこの一件のIssueに対して行う。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。
+Workの終了手順3（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）で、本文のWork Identityから対象の `[WorkIssue]` を特定する。作業文書の撤去前に、以下の操作を行う。
+
+1. 本文の入口を、保全した最終版のコミットにある `INDEX.md` への固定リンクに更新する。原記録を移管した場合は、共有が認められた範囲で本体の `records/works/<work-type>/<work-name>/INDEX.md` への参照も添える。最終版の保全（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#最終版をgitで保全する`）
+2. 関係者に結果を伝える。引き渡した責務があれば引受先を、取りやめた範囲があればその判断を示す。Issueから最終版の `STATE.md` を開き、成果と根拠を確認できることを確かめる。
+3. Closeを任された主体がこの一件を閉じ、GitHub上で `Closed` を確認する。起点の報告Issueや引継ぎ先のWork Issueは、それぞれが担う責務に従って扱う。

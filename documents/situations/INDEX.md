@@ -1,6 +1,6 @@
 # Project Situations
 
-- updated_at: 2026-12-14-19-07-44
+- updated_at: 2026-12-15-00-06-52
 
 These are the situations DevArtifacts currently tracks, grouped by type. The value in brackets gives the importance of each situation. Open an entry for its scope, evidence and related Work.
 
@@ -12,7 +12,6 @@ These are the situations DevArtifacts currently tracks, grouped by type. The val
 - [Project commands and CI](./discussion/sipm-project-commands/INDEX.md) — [4] The roles of Make, scripts and CI in SIPM and the procedure for adding a missing operation are open.
 - [README and agent instructions](./discussion/sipm-project-instructions/INDEX.md) — [3] The respective roles and formats of README.md and AGENTS.md in SIPM are open.
 - [Work announcements without GitHub Issues](./discussion/work-announcement-channels/INDEX.md) — [unknown] The author deferred the choice of a channel when a Work needs to be announced and GitHub Issues cannot be used.
-- [Completed Works in the Work index](./discussion/completed-works/INDEX.md) — [3] How readers of `works/INDEX.md` can identify ongoing Works when documents for completed Works remain in place is open.
 
 ## ./request/
 

@@ -1,6 +1,6 @@
 # WORK-DOCUMENTS技法
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-15-00-07-27
 
 **WORK-DOCUMENTS技法は、Workの契約、履行に必要な情報、履行の経過と結果を文書として記録・保全し、継続して利用できるようにする技法である。** 一件のWorkについて、これらの情報をWork Identityに結び付けて管理する文書群をWorkドキュメントと呼ぶ。
 
@@ -16,6 +16,8 @@
 プロジェクトの規則や合意に従い、記録を保管できる場所と、各資料を共有できる相手を確かめる。個人で進める調査も、保管が認められた管理用リポジトリに記録する。共有する場合は、原記録を含め、その共有先の閲覧者に開示できる内容だけを反映する。
 
 共有先への書き込みが制限されている場合も、認められた保管先で記録を続ける。保管先を確保できない場合は、制約と保全できていない範囲を明らかにし、プロジェクトの権限に従って保管先を整える。
+
+**現行の `documents/works/` に一件のWorkが存在することは、そのWorkが未終了であることを表す。** 中断・回答待ち・終了処理中の一件も含む。
 
 担当者やAIが替わっても、同じ版の文書から一件のWorkを引き継げるよう、管理用リポジトリの `documents/works/<work-type>/<work-name>/` に作業文書を置く。`documents/works/INDEX.md` では `## ./feature/` のように種類を見出しにし、`./feature/recommendation/INDEX.md` のように一件ごとの入口をラベルで案内する。
 
@@ -49,11 +51,38 @@ Workの索引、`STATE.md`、`context/` を含む作業文書の日本語版をA
 
 Git管理下のWorkドキュメントに記した旧契約は、管理用リポジトリのGit履歴から参照する。合意済みの条件がまだ手元の文書だけにある場合は、書き換える前にその版をコミットし、後から参照できるようにする。契約変更の根拠となった対話、外部資料、検証出力や、当時の原資料として照合する必要のある特定の版は、AOD-RECORDS技法で `records/` に保全する。AOD-HISTORY技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-HISTORY.md#現行文書を改訂する`）・AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）
 
-## 終了後に作業文書を削除する
+## 終了時に作業文書を引き継ぎ、撤去する
 
-1. **削除前の版を確かめる。** 終了手順2で必要と判断した資料や知識がプロジェクト文書に反映され、終了時点の作業文書が管理用リポジトリのGitコミットから開けることを確かめる。共有が必要な場合は、所定の共有先でもその版を確認する。Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）
-2. **原記録を移管する。** 管理用リポジトリの原記録の保管先を `records/` と表す。Workの `documents/works/<work-type>/<work-name>/records/` の内容を、同じWork Identityに対応する `records/works/<work-type>/<work-name>/` の直下に移す。原文・添付資料・出典・収録範囲を保ち、リポジトリ本体の索引からWorkの索引、thread、各取り込み回を順に辿れるようにする。移管先に同名の記録があれば双方を識別できる配置にし、移管元と照合する。移管を確認できるまでは作業文書の削除を保留する。収録した原記録がない場合は、そのまま次へ進む。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md`）
+Workの終了手順（参照：`dev-methodology/work/LIFECYCLE.md#成果を確かめ仕事を終える`）の手順3で行う。**引継ぎや保全を確認できない間は、作業文書と一覧のラベルを維持する。** 確認できていない点を `STATE.md` に残し、再開時にその箇所から確かめる。移管済みの原記録は移管先から辿り、追加の記録や判断が生じた場合は差分を反映して保全する版を再確認する。
 
-   たとえば `fix/character-position` の原記録の索引 `documents/works/fix/character-position/records/INDEX.md` は、移管後は `records/works/fix/character-position/INDEX.md` になる。各threadはこの索引と同じ階層に置く。
+### 最終版をGitで保全する
 
-3. **残りの作業文書を削除する。** `documents/works/<work-type>/<work-name>/` に残る `INDEX.md`、`STATE.md`、`context/` などは別の場所に複製せず、フォルダごと削除する。削除したパスを案内する現行の索引・文書を更新し、移管と削除とともにコミットする。共有が必要な場合は所定の共有先にも反映する。作業文書のパスを手掛かりに、Git履歴から削除前の最終版を開けることを確かめる。原記録を移管した場合は、リポジトリ本体の索引から移管先も確認する。WORK-ISSUE技法の適用時は、専用Issueの本文からもその版と移管先を辿れるようにする。Work Issueの本文を更新する（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#work-issueの本文を更新する`）
+手順1・2で確定した結果と引継ぎ先、原記録を含む作業文書一式を、管理用リポジトリのGit履歴に残す。終了後も維持するブランチの履歴や保持するタグからそのコミットを特定し、当時のパスで `INDEX.md`、`STATE.md`、必要な `context/` と根拠を開けることを確かめる。共有する場合は、閲覧を認められた相手が利用できる保管先でも確認する。AOD-HISTORY技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-HISTORY.md#現行文書を改訂する`）
+
+たとえば、Workの作成から撤去までを一つのコミットにまとめて統合する場合、統合先の履歴には撤去直前の文書が残らない。作業ブランチの削除後も最終版を辿れるよう、プロジェクトの規則に従って最終版のコミットを保持するか、最終版の反映と撤去を別々に統合する。
+
+### 原記録を移管する
+
+管理用リポジトリ本体の原記録の置き場を `records/` と表す。Workに収録した原記録があれば、次の順で移管する。原記録がない場合は、現行文書の参照の確認に進む。
+
+1. 移管先の保管・共有範囲を確認し、Workの `documents/works/<work-type>/<work-name>/records/` の内容を、同じWork Identityに対応する `records/works/<work-type>/<work-name>/` の直下に移す。同名の記録があれば双方を識別できるようにする。
+2. 対話・添付資料の原文を保ち、ファイルの内容、各threadと取り込み回の対応、出典・収録範囲を最終版と照合する。移動の影響を受けた記録者の索引や出典案内を直し、本体の原記録の入口からWork Identity、thread、取り込み回を経て実物まで辿れるようにする。AOD-RECORDS技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ`）
+3. 次節に従って現行の参照を更新する。撤去までの間もWorkの索引から移管先を案内し、移管と参照の変更を一緒にコミットする。共有が必要な場合はその共有先でも原記録を開けることを確かめる。
+
+たとえば、本体の原記録が `documents/records/` にある場合、`documents/works/fix/character-position/records/INDEX.md` の移管先は `documents/records/works/fix/character-position/INDEX.md` となる。各threadはこの索引と同じ階層に置く。
+
+### 現行文書から引継ぎ先を確かめる
+
+Work Identityと作業文書のパスを手掛かりに、このWorkを参照する現行文書を探す。関連するSituation、他のWork、プロジェクト文書のそれぞれで、何を確かめるための参照かに応じて更新する。
+
+- 現在の仕様や判断には、手順2で引き継いだ管理先の該当箇所を示す。原記録を根拠にする場合は、移管先の取り込み回や資料を示す。
+- 当時の契約や検証結果を示す必要があれば、Work Identityと関係を記し、保全したGitの版と当時のパスから辿れるようにする。
+- 専用Issueを利用する場合は、WORK-ISSUE技法（参照：`dev-methodology/work/TECHNIQUE-WORK-ISSUE.md#work-issueを閉じる`）に従って本文の参照先を更新する。
+
+たとえば、調査のWorkが終わっても不具合を追うSituationが残るなら、`SITUATION.md` から確認済みの再現条件と移管先の検証出力を辿る。調査時の `context/` にしか書かれていない判断の前提があれば、手順2に戻って引き継ぐ。
+
+### 現行の一覧と作業文書から一件を外す
+
+引継ぎ先の文書と訳文を開き、現行ツリーから撤去するパスへの依存が残っていないことを確かめる。専用資源の整理と、適用時の専用IssueのCloseを済ませたら、対象の `documents/works/<work-type>/<work-name>/` と対応する訳文を撤去する。`documents/works/INDEX.md` とその訳文から一件のラベルを外し、該当する種類に一件も残らなければその見出しも外す。全件が終了しても一覧の入口は維持する。
+
+撤去と索引の更新を一緒にコミットする。作業文書を共有している場合は、日常の作業調整に使う基準ブランチにも反映する。撤去後の版で、現行の文書から引継ぎ先と根拠を辿れ、Gitから終了時の作業文書を開けることを確かめる。AOD-NAVIGATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#内容と案内を一緒に更新する`）・AOD-TRANSLATION技法（参照：`dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md#作成と照合`）

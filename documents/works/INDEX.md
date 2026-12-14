@@ -1,6 +1,8 @@
 # DevArtifacts Works
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-15-00-06-52
+
+This index lists open Works, including those on hold or awaiting a response. Each Work’s `STATE.md` gives its current position and remaining tasks.
 
 ## ./refactor/
 

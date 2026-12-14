@@ -1,6 +1,6 @@
 # 再構成でのAODの適用
 
-- updated_at: 2026-12-14-20-53-27
+- updated_at: 2026-12-15-00-06-52
 
 チャット全体を読まずにWorkを再開したいという欲求から、案内とラベルをAODに切り出した。文書を作成した後に生じた問いを使って、この構成を確かめる。次のエージェントは関係する主題を見つけ、合意内容を把握し、必要な場合だけ根拠を辿れるか。セーブスロットの例は設計の演習だった。今回の再構成で引き受ける責務に合わせてフォルダを選ぶ。[収録した設計例](../../../../../../records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/files/tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md)・[Workコンテキスト](../../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md)・[案内とラベル](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md)
 
@@ -10,7 +10,7 @@
 
 創案者はセッションや個々のWorkをまたいで重要なことをプロジェクトで保持したいと考えている。[Situation](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)は保留した論点や未充足の欲求を含め、何が起きているかを表す。根拠となるやり取りは既存のプロジェクトやWorkの原記録に保つ。Workは引き受けた仕事を表す。その終了だけでは状況が継続しているかは分からない。
 
-[プロジェクトの入口](../../../../../situations/INDEX.md)で種類ごとの見出しの下に全件のラベルを並べ、各Situationの入口へ直接案内する。[七つの基本分類](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#situation-typeの基本分類)を使う。どれにも当てはまらない場合に限り、プロジェクト独自の種類を追加できる。発見したことは依頼者に直接報告できる。継続して把握する価値がある場合、調査後に範囲が明確になることも、原因が不明な段階で明確になることもある。同じ状況を再分類するときは同じ一件として扱う。対象範囲と現状を示し、事実と仮説を区別し、利用できる根拠や関連するWorkを参照する。[Workの原記録の移管](../../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了後に作業文書を削除する)では現行文書の参照の更新もすでに扱っている。
+[プロジェクトの入口](../../../../../situations/INDEX.md)で種類ごとの見出しの下に全件のラベルを並べ、各Situationの入口へ直接案内する。[七つの基本分類](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#situation-typeの基本分類)を使う。どれにも当てはまらない場合に限り、プロジェクト独自の種類を追加できる。発見したことは依頼者に直接報告できる。継続して把握する価値がある場合、調査後に範囲が明確になることも、原因が不明な段階で明確になることもある。同じ状況を再分類するときは同じ一件として扱う。対象範囲と現状を示し、事実と仮説を区別し、利用できる根拠や関連するWorkを参照する。[Workの原記録の移管](../../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了時に作業文書を引き継ぎ撤去する)では現行文書の参照の更新もすでに扱っている。
 
 現行のツリーに存在する一件は、プロジェクトが今も追っている状況を表す。`SITUATION.md` には実際の状態を書く。修正後も経過の確認が必要なことがある。[管理を終えるとき](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#一件の管理を終える)は、必要な情報を引き継ぎ、以前の版をGitで、根拠となる原記録を既存の保管場所で保全し、一件を削除して参照と訳文を更新する。
 
