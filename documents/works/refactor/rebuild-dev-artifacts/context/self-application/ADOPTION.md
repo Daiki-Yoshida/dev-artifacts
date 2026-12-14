@@ -1,12 +1,12 @@
 # Work and AOD adoption review
 
-- updated_at: 2026-12-13-23-13-45
+- updated_at: 2026-12-14-06-24-07
 
 ## Established scope
 
 Under the [common rules](../../../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存), adoption requires fulfilling the contract, creating what it requires when missing and maintaining it. Each technique applies to the objects and actions within its own scope.
 
-Every project adopts [AOD and all its techniques](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/AOD.md#採用に伴う整備と維持). Provide and maintain the documentation, indexes and labels, glossary, human translations of the covered documents and a repository location for original records. [AOD-RECORDS](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ) preserves captured originals in their source language and format. All nine techniques inherit Git. Only operations that use GitHub require it.
+Every project adopts [AOD and all its techniques](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/AOD.md#採用に伴う整備と維持). Provide and maintain the documentation, indexes and labels, glossary, human translations of the covered documents, the Project Situations index and a repository location for original records. [AOD-RECORDS](../../../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-RECORDS.md#原記録を保つ) preserves captured originals in their source language and format. All AOD techniques inherit Git. Only operations that use GitHub require it.
 
 Every project adopts [Work](../../../../../knowledge/canon/dev-methodology/work/LIFECYCLE.md#採用条件と採用依存) and WORK-IDENTITY. The author identified [Work Identity](../../../../../knowledge/canon/dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md) as the core of Work. The full `<work-type>/<work-name>` is the Work Identity, independent of GitHub or branch naming. For example, `feature/recommendation` identifies the Work. Developing the recommendation algorithm describes its purpose. The type groups related work and helps the holder define its boundary. Experiments, successive backend branches and frontend work can all serve one algorithm development Work. If the undertaking ends with a comparison of candidates, that comparison can fulfil a Work of its own. The author leaves this boundary to the holder under SERA. Other techniques make it easier to find the same Work and preserve its contract across handoffs.
 
@@ -32,6 +32,6 @@ When a team assigns Issue operations to a maintainer, the contributor can prepar
 
 If a project restricts writes to its shared repository, retain the records in an authorized location. When none is available, identify what remains unrecorded and arrange permitted storage. This rebuild uses [Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229) and [Work documents](../../INDEX.md).
 
-## Open question on dependencies
+## Applying the dependency rules
 
-Clarify how permitted setup differs from a dependency that the project cannot use. Determine when a project-specific alternative fulfils the methodology's contract, especially if it replaces a required dependency.
+The [common rules](../../../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) use the permissions of the target environment. When a required dependency is unavailable, follow a designated alternative if one exists. Otherwise identify the constraint and the part of the contract that cannot be fulfilled. The [SIPM environment discussion](../../../../../situations/discussion/sipm-execution-environment/INDEX.md) tracks what this means for Docker and the environment a project provides.

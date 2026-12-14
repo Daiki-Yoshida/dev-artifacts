@@ -1,6 +1,6 @@
 # AI指向文書運用方法論
 
-- updated_at: 2026-12-13-23-27-44
+- updated_at: 2026-12-14-06-18-46
 
 ここでは、開発文書の記録・管理・利用を扱うAOD方法論の本文と、個々の開発技法を案内する。
 
@@ -13,4 +13,5 @@
 - [AOD-TRANSLATION技法](TECHNIQUE-AOD-TRANSLATION.md) — AI向け正本の日本語版を作成・維持する。`records/`・`artifacts/` の除外範囲、訳文の照合とAIの参照範囲を示す。
 - [AOD-VERSIONING技法](TECHNIQUE-AOD-VERSIONING.md) — 原記録を除く全文書に最終編集時刻を示し、判断に使った文書の版を記録する方法。
 - [AOD-HISTORY技法](TECHNIQUE-AOD-HISTORY.md) — 現行文書を改訂し、旧版をGitで保全・参照する手順と、過去の事実を本文に残す条件。
+- [AOD-SITUATION技法](TECHNIQUE-AOD-SITUATION.md) — 継続して把握したい状況を一件ごとに整理し、現在の状態と根拠を辿れるようにする。分類と独自Typeの追加条件、重要度、全件のラベルを確認する場面、Workや原記録との関係、制定から再構成・削除までの手順を示す。
 - [AOD-RECORDS技法](TECHNIQUE-AOD-RECORDS.md) — 対話・資料の保全と参照、秘密情報を必ず置換する範囲と明示指定で置換する範囲、収録権限の確認方法。
