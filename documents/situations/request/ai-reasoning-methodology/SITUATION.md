@@ -1,6 +1,6 @@
 # AI reasoning and delegated decisions
 
-- updated_at: 2026-12-14-06-24-07
+- updated_at: 2026-12-14-17-16-56
 
 ```yaml
 importance: 3
@@ -12,4 +12,4 @@ AOD-SITUATION covers how to record and maintain an entry. The scope of advance d
 
 [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild identified this boundary while defining AOD-SITUATION.
 
-[Author’s delegation decision](../../../works/refactor/rebuild-dev-artifacts/context/self-application/AOD.md#project-situations) (`2026-12-14-06-24-07`) · [When to establish a Situation](../../../knowledge/canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#制定の契機) (`2026-12-14-06-18-39`)
+[Author’s delegation decision](../../../works/refactor/rebuild-dev-artifacts/context/self-application/AOD.md#project-situations) (`2026-12-14-06-24-07`) · [When to establish a Situation](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#制定の契機) (`2026-12-14-06-18-39`)

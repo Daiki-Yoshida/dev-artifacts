@@ -1,0 +1,21 @@
+# 自己適用規則
+
+- updated_at: 2026-12-14-17-57-15
+
+DevArtifactsは、自身が開発する開発哲学・開発方法論・開発技法を自身の開発と管理に適用する。[SERA開発哲学](../../canon/dev-philosophy/SERA.md)を判断の基盤とする。指針が改訂されたときも、[CANON](../../canon/INDEX.md)とその[採用・適用の共通規則](../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)に従う。
+
+本文書にはDevArtifacts固有の取り決めだけを記す。固有の規則や例外には、それぞれ対象範囲と理由を明記する。ここに節を設けていない方法論を含め、それ以外の範囲にはCANONを適用する。
+
+## AI指向文書運用方法論（AOD）
+
+DevArtifactsの開発に使う文書に[AOD方法論](../../canon/dev-methodology/ai-oriented-documentation/INDEX.md)を適用する。たとえば、AODを制定する議論自体もAOD-RECORDSで保全する。
+
+### CANON・原記録・配布
+
+- **原記録** — CANONとプロジェクト自身に関する対話・資料の原記録は [documents/records/](../records/INDEX.md) に置く。技法の設計とここでの実践にまたがる一つの議論を [thread](../records/RECORDS.md#threads-and-intakes) で辿れるようにする。
+- **CANONの編集** — [CANON](../../canon/INDEX.md)は開発哲学・開発方法論の実体である。その本文と索引にはAOD-NOTATIONを適用しない。創案者が母語で意図した意味を直接議論・確認・改訂できるよう、どちらも日本語のMarkdownで記す。[CANONの定義と編集規則](../../canon/CANON.md)
+- **配布物の作成** — `artifacts/` に配布パックを作成するときは[AOD-NOTATION](../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md)を適用する。利用先のAIが参照できるのは配布パックだけである。必要な定義・依存先・条件・例外・手順を保ちながらコンテキストを選び、トークン消費を抑える。各方法論の入口とラベルから、AIが適用の要否を判断し、パック内の該当手順に辿り着けるようにする。
+
+### 翻訳の適用範囲
+
+`documents/` のAI向け正本には英語のMarkdownを用いる。索引・用語集・Situation・Workドキュメントを含め、対応する人間向け日本語版を `documents/ja/` に置く。[AOD-TRANSLATION](../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md#翻訳の適用範囲)では、管理用文書を含むすべての `records/` 配下と `artifacts/` を翻訳対象から除く。日本語のCANONは創案者自身の原文である。

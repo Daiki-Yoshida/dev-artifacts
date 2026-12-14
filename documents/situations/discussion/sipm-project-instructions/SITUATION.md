@@ -1,6 +1,6 @@
 # README and agent instructions
 
-- updated_at: 2026-12-14-06-24-07
+- updated_at: 2026-12-14-17-16-56
 
 ```yaml
 importance: 3
@@ -12,4 +12,4 @@ Which instructions each file carries, how the files refer to maintained document
 
 [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild identified both files as subjects for SIPM design.
 
-[Entry documents under consideration](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#other-questions-the-author-wants-to-settle) (`2026-12-09-03-30-01`) · [Current SIPM techniques](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) (`2026-12-13-18-14-25`)
+[Entry documents under consideration](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#other-questions-the-author-wants-to-settle) (`2026-12-09-03-30-01`) · [Current SIPM techniques](../../../../canon/dev-methodology/self-inclusive-project-management/INDEX.md) (`2026-12-13-18-14-25`)

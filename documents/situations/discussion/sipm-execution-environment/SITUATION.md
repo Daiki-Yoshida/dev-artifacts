@@ -1,6 +1,6 @@
 # SIPM execution environment
 
-- updated_at: 2026-12-14-06-24-07
+- updated_at: 2026-12-14-17-16-56
 
 ```yaml
 importance: 4
@@ -12,4 +12,4 @@ The common rules already cover permission to install dependencies and the use of
 
 [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild collected examples of environment constraints and resource lifetimes.
 
-[Why the author chose Docker](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#why-the-author-chose-docker) (`2026-12-09-03-30-01`) · [Conditions and dependencies](../../../knowledge/canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-13-21-22-55`) · [Work resource ownership](../../../knowledge/canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [Current SIPM techniques](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/INDEX.md) (`2026-12-13-18-14-25`)
+[Why the author chose Docker](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#why-the-author-chose-docker) (`2026-12-09-03-30-01`) · [Conditions and dependencies](../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-13-21-22-55`) · [Work resource ownership](../../../../canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [Current SIPM techniques](../../../../canon/dev-methodology/self-inclusive-project-management/INDEX.md) (`2026-12-13-18-14-25`)

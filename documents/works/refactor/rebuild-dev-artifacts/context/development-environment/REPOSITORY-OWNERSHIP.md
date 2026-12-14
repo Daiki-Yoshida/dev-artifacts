@@ -1,10 +1,10 @@
 # Workspace structure and repository ownership
 
-- updated_at: 2026-12-09-03-30-01
+- updated_at: 2026-12-14-17-16-56
 
 ## Repository ownership within SIPM
 
-A game project maintains its backend, frontend and the environment used to develop them. SIPM-ROOT assigns responsibility for each change to an owning Git repository and makes those owners reachable from one project entry. This applies to human-only development as well. For an AI moving between repositories, that entry supplies the shared contract and a route to the relevant local instructions. [SIPM definition](../../../../../knowledge/canon/dev-methodology/self-inclusive-project-management/SIPM.md) · [SIPM-ROOT](../../../../../knowledge/canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md)
+A game project maintains its backend, frontend and the environment used to develop them. SIPM-ROOT assigns responsibility for each change to an owning Git repository and makes those owners reachable from one project entry. This applies to human-only development as well. For an AI moving between repositories, that entry supplies the shared contract and a route to the relevant local instructions. [SIPM definition](../../../../../../canon/dev-methodology/self-inclusive-project-management/SIPM.md) · [SIPM-ROOT](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ROOT.md)
 
 For a CI check, the owner of the integration maintains its configuration. How the project provides a repeatable operation to execute that check is a separate design question within SIPM. [Execution environment discussion](EXECUTION-ENVIRONMENT.md)
 
@@ -24,4 +24,4 @@ The early workspace guidance assigned independent product history to a component
 
 ## Interpretation under SERA
 
-SCB starts with the whole sought by the subject in the current context. Its division principle gives each responsibility independent meaning and internal freedom, and asks what positive reason supports keeping responsibilities together. A Git history and a directory are ways of realizing particular boundaries. EIC asks whether actual management and changes correspond to the responsibility undertaken. AJF includes the relationships between parts when those relationships are needed to fulfil the purpose of the whole. [SCB on the starting point](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-1) · [SCB on division and integration](../../../../../knowledge/canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) · [EIC on management and dependencies](../../../../../knowledge/canon/dev-philosophy/eic/PHILOSOPHY.md#environment-independence) · [AJF on parts and whole](../../../../../knowledge/canon/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)
+SCB starts with the whole sought by the subject in the current context. Its division principle gives each responsibility independent meaning and internal freedom, and asks what positive reason supports keeping responsibilities together. A Git history and a directory are ways of realizing particular boundaries. EIC asks whether actual management and changes correspond to the responsibility undertaken. AJF includes the relationships between parts when those relationships are needed to fulfil the purpose of the whole. [SCB on the starting point](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-1) · [SCB on division and integration](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) · [EIC on management and dependencies](../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#environment-independence) · [AJF on parts and whole](../../../../../../canon/dev-philosophy/ajf/PHILOSOPHY.md#parts-and-whole)

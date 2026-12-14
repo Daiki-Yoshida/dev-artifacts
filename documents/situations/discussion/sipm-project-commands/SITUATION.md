@@ -1,6 +1,6 @@
 # Project commands and CI
 
-- updated_at: 2026-12-14-06-24-07
+- updated_at: 2026-12-14-17-16-56
 
 ```yaml
 importance: 4
@@ -12,4 +12,4 @@ SIPM-SECRETS already separates permission to request signing from permission to 
 
 [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild collected examples of shared local and CI checks and operations spanning repositories.
 
-[Project-provided operations](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#project-provided-operations-under-discussion) (`2026-12-09-03-30-01`) · [Signing example](../../../knowledge/canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md#署名を依頼する場合の例) (`2026-12-13-20-21-02`) · [Operational examples](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#evidence-from-the-earlier-distribution) (`2026-12-09-03-30-01`)
+[Project-provided operations](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#project-provided-operations-under-discussion) (`2026-12-09-03-30-01`) · [Signing example](../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md#署名を依頼する場合の例) (`2026-12-13-20-21-02`) · [Operational examples](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#evidence-from-the-earlier-distribution) (`2026-12-09-03-30-01`)

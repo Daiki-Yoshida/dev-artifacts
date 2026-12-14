@@ -1,0 +1,21 @@
+# Self-application
+
+- updated_at: 2026-12-14-17-51-38
+
+DevArtifacts applies the development philosophy, methodologies and techniques it develops to its own development and maintenance. [SERA](../canon/dev-philosophy/SERA.md) guides decisions. Follow the [canon](../canon/INDEX.md) and its [adoption and application rules](../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) as the guidance evolves.
+
+This document records only decisions specific to DevArtifacts. For each local rule or exception, state what it covers and why. The canon governs the rest, including methodologies with no section here.
+
+## AI-Oriented Documentation (AOD)
+
+Apply [AOD](../canon/dev-methodology/ai-oriented-documentation/INDEX.md) to the documents used to develop DevArtifacts. For example, the discussions that define AOD are themselves preserved under AOD-RECORDS.
+
+### Canon, records and distribution
+
+- **Records** — Keep original discussions and materials about the canon and the project in [documents/records/](records/INDEX.md). Use [threads](records/RECORDS.md#threads-and-intakes) to follow one inquiry across the design of a technique and its use here.
+- **Editing the canon** — The [canon](../canon/INDEX.md) constitutes the philosophy and methodologies themselves. Exclude its texts and indexes from AOD-NOTATION. Write both in Japanese Markdown so the author can discuss, verify and revise the intended meaning directly in their native language. [Canon definition and editing rules](../canon/CANON.md)
+- **Preparing a distribution** — Apply [AOD-NOTATION](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md) when deriving a pack in `artifacts/`. A recipient AI sees only that pack. Select the context and reduce token use while retaining the necessary definitions, dependencies, conditions, exceptions and instructions. For each methodology, the entry point and labels must let the AI determine applicability and reach the relevant procedures inside the pack.
+
+### Translation scope
+
+Use English Markdown for the AI-facing originals in `documents/`. Keep the corresponding Japanese edition for human readers under `documents/ja/`, including indexes, the glossary, Situations and Work documents. [AOD-TRANSLATION](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-TRANSLATION.md#翻訳の適用範囲) excludes every `records/` tree, including its management documents, and `artifacts/`. The Japanese canon is the author’s original text.
