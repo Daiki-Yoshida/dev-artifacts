@@ -1,0 +1,25 @@
+# Practical guidance and relative abstraction in methodologies
+
+- updated_at: 2026-12-16-03-15-34
+
+## Why this matters to DevArtifacts
+
+The author wants other people and AI agents to reproduce concrete practices developed through real projects, including Docker, Make, CI and testing on Linux and WSL. Capturing these practices is a primary purpose of DevArtifacts. SERA makes the reasons and priorities explicit so that another developer can judge a new case and recognize a misapplication. The philosophy governs decisions. The practices retain their practical detail.
+
+## Correction to carry forward
+
+Earlier drafts offered general advice that left the reader unable to act. We overcorrected by treating every methodology and technique as if it had to specify a concrete technology. The author identified this as an error in how we applied SERA.
+
+[SCB D0.5](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d0-5) locates methodology relative to philosophy. [D1.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-3) allows another grouping between any two levels and different meanings at the same level. The subject, purpose and responsibility determine the boundary. A methodology can give concrete effect to a philosophical principle while defining an abstraction that another methodology or technique uses. The names “philosophy”, “methodology” and “technique” do not set a fixed depth of abstraction.
+
+Consider the operator’s ability to withdraw a whole development environment on demand. This contract makes independence from the host concrete and leaves room for different implementations. The [current Docker practice](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする) gives a checkable outcome. Even stopped or dynamically created containers belonging to the target disappear from `docker ps -a`, while persistent data and other environments remain available. A useful abstraction tells its consumer what it can rely on. The implementing practice supplies enough detail to achieve that result.
+
+## How to resume the design discussion
+
+Start from each responsibility and the grouping a subject identifies for it. Then examine how a concrete implementation fulfills those contracts. Work defines how to manage one undertaking and delegates document handling to AOD. In the SIPM case, placement, execution and secret handling can each give a different meaning to the same `compose.yaml`. Sharing a file alone cannot decide which responsibilities belong together.
+
+The author proposes investigating the boundaries first when responsibilities depend on each other’s internal choices. Distinguish expected mutual effects from dependence on internal details. Where the same implementation must serve multiple uses, consider the common contract in [SCB D4.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3) and [EIC on independence and interference](../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉). Whether an interface can express that contract is a hypothesis to test.
+
+[SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six proposed environment practices](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. One option is for Docker-specific guidance to depend on contracts for execution, layout and secret handling. The division of SIPM, the status of Docker as a methodology, and any revisions to SERA or [common methodology rules](../../../../../../canon/dev-methodology/METHODOLOGY.md) remain open. The current canon still places ENVIRONMENT under SIPM.
+
+[Environment discussion](../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-16-01-docker-environment/DIALOGUE.md) · [Discussion of methodology boundaries](../../../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md) (messages 10–20).
