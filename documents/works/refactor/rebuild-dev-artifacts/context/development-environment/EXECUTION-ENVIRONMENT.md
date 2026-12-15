@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-14-17-16-56
+- updated_at: 2026-12-16-01-04-33
 
 The author chose "自己包含型プロジェクト管理方法論" (Self-Inclusive Project Management, SIPM, `self-inclusive-project-management`) as the name for the methodology bringing together workspace structure and development environment practices.
 
@@ -10,11 +10,40 @@ The author wants a project to manage the development of its product and to inclu
 
 ## How placement expresses management
 
-The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. SIPM-ROOT, SIPM-LAYOUT and SIPM-SECRETS cover ownership, file placement and protection within that management scope. Docker is a candidate for a separate technique within SIPM.
+The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. SIPM-ROOT, SIPM-LAYOUT and SIPM-SECRETS cover ownership, file placement and protection within that management scope.
+
+## Technique name and execution platform
+
+The author chose [SIPM-ENVIRONMENT](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md) to cover development environment management and specified Docker for the first version. The name describes the same responsibility if a future version specifies a different platform for Windows or another environment.
 
 ## Why the author chose Docker
 
-The author wants the project repository on GitHub to be the source of truth for the development target, including the definition of its development environment. Project-specific dependencies belong to the Docker environment. Git tracks the files that define how to build and run it. A developer can obtain the definition for a given revision without reconstructing the setup of the machine on which it was last used.
+The author wants developers to retrieve the environment definition that corresponds to a given product revision from Git. Under the [SIPM dependency rules](../../../../../../canon/dev-methodology/self-inclusive-project-management/SIPM.md#採用条件と採用依存), a technique that designates a GitHub repository as the source of truth declares GitHub as its own dependency. Project-specific dependencies belong to the Docker environment. Git tracks the files that define how to build and run it. A developer can obtain the definition for a given revision without reconstructing the setup of the machine on which it was last used.
+
+## Deriving requirements from Docker development
+
+The author estimates that roughly 90% of development takes place in WSL. Another 9% involves Windows, with builds and most other work still in WSL and native tools such as game editors on Windows. The remaining 1% includes restricted environments where delivering an artifact built in WSL may suffice. These estimates explain the design context.
+
+First review the [proposed Docker workflow](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#dockerを使った開発手順仕様案) against actual development and identify the need behind each operation. For example, rebuilding the same revision in a fresh environment can expose reliance on manual changes to the previous machine. Passing output to a Windows editor tests whether native operations can coexist with a shared build environment. Use the resulting requirements to evaluate other execution platforms later.
+
+## Host dependencies and data placement
+
+The author wants a developer to clone the repository on another host and start working independently of the original developer’s memory and machine settings. The project must require no project-specific host dependencies or persistent host changes. Docker, Bash, SSH, Make and tmux are examples of common tools a project may assume are available for operations that use them. Check that the first verification, including setup and diagnostic helpers, can run without the original machine’s settings or caches.
+
+The author gives equal weight to reproducing the environment on another host and [coexisting with other projects on the same host](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#同じホストで複数のプロジェクトを並行して開発できるようにする). A project selects its Java version inside its container, keeps project-created host files under its root and manages scheduled jobs in containers. Making other users guess which project owns a container, volume or network in Docker listings is itself an effect on the shared host. Prefix these names with a recognizable project identifier.
+
+The [three recent projects](./DOCKER-BOUNDARIES.md) helped separate execution from storage. The author agreed to check actual effects at the boundary, allow storage choices within it and preserve everyday development features. For example, installation scripts run in Docker while the editor can use a shared `./node_modules/` under the project root for completion and diagnostics. Check both the effects on shared host settings and the editor experience. The storage table gives examples.
+
+We rendered the map conversion example with `docker compose config`. The volume and network names differed between `maple-game` and `maple-game-save-test`. Both outputs resolved to `./tmp/map-preview/` in the same checkout. Assigning a separate output per run produced distinct paths. We also tested the mounts at runtime.
+
+We ran two isolated Compose projects on one host using a local Alpine image, sample data and the example’s three mounts. The input rejected writes. After we prepared the volume for the container user, that user could write a marker and generate output that the host user could edit, delete and regenerate through the container. The marker survived container replacement. Removing the first environment and its volume left the second running with its data intact. Both host outputs remained. We removed the test resources and temporary files. A fresh clone on another host and integration with the Windows editor still need verification.
+
+## Starting and taking down an environment on demand
+
+The operator chooses when to [bring up or take down the whole environment](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする). Keeping it running across sessions avoids repeated startup and teardown costs. Static review identified two implementations.
+
+- [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) uses the CLI inside `app-dev` to stop local Supabase before removing the Compose runtime.
+- [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) includes the function containers spawned by SAM and helper processes in local AWS teardown. It retains named volumes.
 
 ## Other questions the author wants to settle
 

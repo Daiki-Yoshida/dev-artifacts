@@ -1,6 +1,6 @@
 # 再構成でのAODの適用
 
-- updated_at: 2026-12-15-00-06-52
+- updated_at: 2026-12-15-01-41-40
 
 チャット全体を読まずにWorkを再開したいという欲求から、案内とラベルをAODに切り出した。文書を作成した後に生じた問いを使って、この構成を確かめる。次のエージェントは関係する主題を見つけ、合意内容を把握し、必要な場合だけ根拠を辿れるか。セーブスロットの例は設計の演習だった。今回の再構成で引き受ける責務に合わせてフォルダを選ぶ。[収録した設計例](../../../../../../records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/files/tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md)・[Workコンテキスト](../../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md)・[案内とラベル](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md)
 
@@ -18,7 +18,7 @@
 
 プロジェクトを把握したり、次の活動を考えたりする際には、[Situationの一覧](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#全件のラベルから参照先を選ぶ)を利用できる。全体を知りたいときは全件のラベルを見比べ、必要な詳細を選ぶ。対象が分かっていれば該当する一件を直接参照できる。
 
-[一覧の保守](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#project-situationsを維持する)では、判明した変化を反映し、継続して追う価値と一件の境界を定期的に見直す。たとえば、SIPMの採用範囲が決まれば、未決の論点として扱っている記述を見直す。
+[一覧の保守](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#project-situationsを維持する)では、判明した変化を反映し、継続して追う価値と一件の境界を定期的に見直す。
 
 創案者は[委任](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)を今後のAIの思考に関する方法論で扱う予定である。不具合調査の依頼は報告で完了することもある。別途指示を受ければ、調査後にどの現象をまとめるかが明確になった段階で、発見した内容の記録も行える。創案者は、保留した論点をCANONの規則にせずに把握できる例として、[GitHub Issueを使えない場合のWorkの公布](../../../../../situations/discussion/work-announcement-channels/INDEX.md)を挙げた。
 

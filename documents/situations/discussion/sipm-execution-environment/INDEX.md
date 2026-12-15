@@ -1,5 +1,5 @@
 # SIPM execution environment
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-15-14-12-13
 
-- [SIPM execution environment](./SITUATION.md) — The Docker proposal, host constraints and responsibility for environment resources.
+- [SIPM execution environment](./SITUATION.md) — Review of Docker execution boundaries, rebuilds and resource management, and why other execution platforms are deferred.

@@ -1,17 +1,19 @@
 # SIPMの実行環境
 
-- updated_at: 2026-12-14-21-22-05
+- updated_at: 2026-12-16-02-37-23
 
 ```yaml
 importance: 4
 ```
 
-創案者は開発環境の定義を開発対象と一緒にGitで管理したいと考えている。SIPMではDockerを例に挙げている。Dockerを必須とする条件と、利用できない環境での具体的な手順は未決である。
+SIPM-ENVIRONMENT技法の採用条件はプロジェクトの要求で決まり、初版の実行基盤はDockerである。別のホストでの再現と、同じホスト上での複数プロジェクトの共存を検証する手順を検討する。特に、Docker資源の名前から帰属が分かり、一方の停止や撤去が他方に影響しないことを確認する。各手順がどの要求を満たすかを整理するまで、Dockerを利用できない環境への対応は保留する。
 
-依存先を導入できる範囲と所定の代替手順の扱いは共通規則で定まっている。資源がプロジェクト・Work・一回の実行のどれに帰属するかはWork方法論で定めている。選んだ環境でそれらの資源をどう用意し、解放するかはSIPMでの検討事項である。
+依存先を導入できる範囲と所定の代替手順の扱いは共通規則で定まっている。資源がプロジェクト・Work・一回の実行のどれに帰属するかはWork方法論で定めている。同じホスト上の二つの独立したComposeプロジェクトで、コンテナとボリュームを撤去してもホストの出力が残ることを確認した。一時出力と保存する結果の扱いを手順案で確認する。別のホストでの再現とネイティブエディタとの連携は未検証である。
+
+[開発環境の操作に関する六つの提案](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md)を踏まえ、SIPM-ENVIRONMENTの中で扱う範囲と、独立した責務として分ける範囲を検討する。
 
 [discussion/sipm-project-commands](../sipm-project-commands/INDEX.md) では、ローカルとCIで確認処理をどう共有するかを検討している。どの処理を共有するかによって、双方の環境で用意するツールや資源が変わる。
 
 [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — 環境の制約と資源の利用期間に関する事例を整理した。
 
-[Dockerを選んだ理由](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#創案者がdockerを選んだ理由) (`2026-12-09-03-30-01`) · [採用条件と採用依存](../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-13-21-22-55`) · [Workの実行資源の帰属](../../../../../canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [現行のSIPM技法](../../../../../canon/dev-methodology/self-inclusive-project-management/INDEX.md) (`2026-12-13-18-14-25`)
+[Dockerを選んだ理由](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#創案者がdockerを選んだ理由) (`2026-12-16-01-04-33`) · [採用条件と採用依存](../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-13-21-22-55`) · [Workの実行資源の帰属](../../../../../canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [SIPM-ENVIRONMENT](../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#dockerを使った開発手順仕様案) (`2026-12-16-01-04-33`)
