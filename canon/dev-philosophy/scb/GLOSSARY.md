@@ -1,6 +1,6 @@
 # 主体と契約と境界の哲学（SCB哲学） — 用語と命名の参照表
 
-- updated_at: 2026-12-13-20-21-02
+- updated_at: 2026-12-16-03-36-59
 
 この表は、採用した名称・用語から説明箇所を引くための索引である。各語の意味と適用条件はSCB本文（参照：`dev-philosophy/scb/PHILOSOPHY.md`）で定め、具体例とともに説明する。
 
@@ -16,7 +16,7 @@
 | 第1章 | まとまりと定義（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-1`） | 仮想的なまとまり、認識、定義の一体性、抽象 |
 | 第2章 | 主体・欲求・責務（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-2`） | 主体・担い手・基点主体、欲求と本質、責務の内包 |
 | 第3章 | 契約と内部自由（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-3`） | 契約の内容・成立・履行、内部自由 |
-| 第4章 | 相互作用と実態（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-4`） | 相互作用の意味・運用・共有実態 |
+| 第4章 | 相互作用と実態（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-4`） | 相互作用の意味・運用・共有実態・依存関係と内部自由 |
 | 第5章 | 境界面理論（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-5`） | 境界の双璧、幅と粒度、分割と委譲 |
 | 第6章 | 乖離と再定義（参照：`dev-philosophy/scb/PHILOSOPHY.md#chapter-6`） | 乖離への対処、境界の堅牢性、定義の脱皮 |
 
@@ -47,6 +47,7 @@
 | **契約の履行** | 成立した契約と、対象実態との対応状態。状態を検査・評価する行為と区別する | D3.3（参照：`dev-philosophy/scb/PHILOSOPHY.md#d3-3`） |
 | **内部自由** | ある主体の契約が規定しない内側に成立する契約上の自由。実現可能性や他の契約の制約とはそれぞれに捉える | D3.4（参照：`dev-philosophy/scb/PHILOSOPHY.md#d3-4`） |
 | **運用** | 定義に形作られた主体の行為・相互作用の流れ。実体はこの運用を通じて定義と関わる | D4.2（参照：`dev-philosophy/scb/PHILOSOPHY.md#d4-2`） |
+| **依存関係** | 自身の契約の履行にあたり、他の存在の構成・状態・作用などを必要とする関係。定義した依存関係と実際に履行に必要な条件を照らし合わせる | D4.4（参照：`dev-philosophy/scb/PHILOSOPHY.md#d4-4`） |
 | **境界の双璧** | 主体の欲求が定めるマクロ側の壁と、委譲・依存先へ接続するミクロ側の壁 | D5.2（参照：`dev-philosophy/scb/PHILOSOPHY.md#d5-2`） |
 | **分割の幅** | 基点主体の側から各枝の委譲・依存先まで、当該開発で扱う範囲 | D5.1〜D5.3（参照：`dev-philosophy/scb/PHILOSOPHY.md#d5-3`） |
 | **分割の粒度** | 扱う幅の内側を、どの細かさ・構造で区切るか | D5.3（参照：`dev-philosophy/scb/PHILOSOPHY.md#d5-3`） |

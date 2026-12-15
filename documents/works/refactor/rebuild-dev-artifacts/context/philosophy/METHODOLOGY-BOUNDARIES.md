@@ -1,6 +1,6 @@
 # Practical guidance and relative abstraction in methodologies
 
-- updated_at: 2026-12-16-03-15-34
+- updated_at: 2026-12-16-03-37-38
 
 ## Why this matters to DevArtifacts
 
@@ -18,8 +18,8 @@ Consider the operator’s ability to withdraw a whole development environment on
 
 Start from each responsibility and the grouping a subject identifies for it. Then examine how a concrete implementation fulfills those contracts. Work defines how to manage one undertaking and delegates document handling to AOD. In the SIPM case, placement, execution and secret handling can each give a different meaning to the same `compose.yaml`. Sharing a file alone cannot decide which responsibilities belong together.
 
-The author proposes investigating the boundaries first when responsibilities depend on each other’s internal choices. Distinguish expected mutual effects from dependence on internal details. Where the same implementation must serve multiple uses, consider the common contract in [SCB D4.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3) and [EIC on independence and interference](../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉). Whether an interface can express that contract is a hypothesis to test.
+[SCB D4.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4) records the author’s decision. When a change by a provider fulfilling its contract impairs or could impair the dependent party’s performance, there are grounds to reconsider the definitions, contracts, boundaries and dependencies. Whether redefining boundaries can resolve every interaction remains unproven. Distinguish expected mutual effects from dependence on internal details. Where the same implementation must serve multiple uses, consider the common contract in [SCB D4.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3) and [EIC on independence and interference](../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉). Whether an interface can express that contract is a hypothesis to test.
 
-[SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six proposed environment practices](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. One option is for Docker-specific guidance to depend on contracts for execution, layout and secret handling. The division of SIPM, the status of Docker as a methodology, and any revisions to SERA or [common methodology rules](../../../../../../canon/dev-methodology/METHODOLOGY.md) remain open. The current canon still places ENVIRONMENT under SIPM.
+[SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six proposed environment practices](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. One option is for Docker-specific guidance to depend on contracts for execution, layout and secret handling. The division of SIPM, the status of Docker as a methodology, and revisions to the [common methodology rules](../../../../../../canon/dev-methodology/METHODOLOGY.md) remain open. The current canon still places ENVIRONMENT under SIPM.
 
 [Environment discussion](../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-16-01-docker-environment/DIALOGUE.md) · [Discussion of methodology boundaries](../../../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md) (messages 10–20).

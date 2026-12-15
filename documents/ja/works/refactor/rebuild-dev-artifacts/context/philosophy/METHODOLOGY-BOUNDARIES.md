@@ -1,6 +1,6 @@
 # 開発方法論の実用性と抽象度の関係
 
-- updated_at: 2026-12-16-03-15-34
+- updated_at: 2026-12-16-03-37-38
 
 ## DevArtifactsにとっての重要性
 
@@ -18,8 +18,8 @@
 
 各責務と、その責務に照らして主体が捉えるまとまりから出発する。続いて、それぞれの契約を実体でどう履行するかを考える。Workは一件の仕事の管理を定め、文書の扱いをAODに委譲する。SIPMでは、配置、実行、秘密情報の保護が同じ `compose.yaml` をそれぞれ異なる意味で捉え得る。ファイルの共有だけでは、統合すべき責務は決まらない。
 
-互いの内部事情に依存するとき、まず境界の定義を疑うというのが創案者の仮説である。契約に織り込んだ相互作用と、内部事情への依存を区別する。同じ実態の共有が必要なら、[SCB D4.3](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3)と[EICの独立と相互干渉](../../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉)にある共通契約を検討する。インターフェイスの考え方でこの契約を表現できるかは検証を要する。
+[SCB D4.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4)に、創案者が採用した判断指針を記した。依存先が契約を履行していても、その変化によって依存する側の履行が阻害される、または阻害され得ると認識したときは、定義・契約・境界・依存関係を再検討する根拠がある。境界の見直しであらゆる干渉を解消できるかは未確定である。契約に織り込んだ相互作用と、内部事情への依存を区別する。同じ実態の共有が必要なら、[SCB D4.3](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3)と[EICの独立と相互干渉](../../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉)にある共通契約を検討する。インターフェイスの考え方でこの契約を表現できるかは検証を要する。
 
-責務の分割・統合は[SCB D5.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)に照らして判断する。[開発環境に関する六つの提案](../development-environment/ENVIRONMENT-OPERATIONS.md)を、それぞれの利用主体が必要とする契約と照らし合わせる。Docker固有の実践が実行環境・配置・秘密情報の扱いに関する契約に依存する構成は一案である。SIPMの分割、Dockerの方法論としての独立、SERAや[方法論の共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md)の改訂は未決である。現行のcanonではENVIRONMENTはSIPMに属する。
+責務の分割・統合は[SCB D5.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)に照らして判断する。[開発環境に関する六つの提案](../development-environment/ENVIRONMENT-OPERATIONS.md)を、それぞれの利用主体が必要とする契約と照らし合わせる。Docker固有の実践が実行環境・配置・秘密情報の扱いに関する契約に依存する構成は一案である。SIPMの分割、Dockerの方法論としての独立、[方法論の共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md)の改訂は未決である。現行のcanonではENVIRONMENTはSIPMに属する。
 
 [開発環境の対話](../../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-16-01-docker-environment/DIALOGUE.md)・[方法論の境界をめぐる対話](../../../../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md)（発言10〜20）。

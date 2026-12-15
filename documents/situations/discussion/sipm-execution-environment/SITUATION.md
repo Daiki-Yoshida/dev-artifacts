@@ -1,6 +1,6 @@
 # SIPM execution environment
 
-- updated_at: 2026-12-16-02-37-23
+- updated_at: 2026-12-16-03-19-27
 
 ```yaml
 importance: 4
@@ -10,7 +10,7 @@ Project requirements determine when SIPM-ENVIRONMENT applies. The first version 
 
 The common rules already cover permission to install dependencies and the use of designated alternatives. Work defines which resources belong to the project, a Work or a run. Two isolated Compose projects on one host confirmed that host outputs survive container and volume removal. Review the proposed treatment of temporary outputs and retained results. Reproduction on another host and integration with a native editor remain unverified.
 
-Review [six proposed environment practices](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md) to decide what belongs in SIPM-ENVIRONMENT and which responsibilities warrant separate treatment.
+Review [six proposed environment practices](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md) against actual operations. [discussion/sipm-responsibilities](../sipm-responsibilities/INDEX.md) tracks which methodology or technique should own each practice.
 
 [discussion/sipm-project-commands](../sipm-project-commands/INDEX.md) covers how local checks and CI might share an operation. Which operations they share affects which tools and resources both environments need to provide.
 
