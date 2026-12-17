@@ -1,21 +1,15 @@
-# Development execution environment
+# DIM environment scope and isolation
 
-- updated_at: 2026-12-18-03-13-01
+- updated_at: 2026-12-18-03-41-02
 
 ```yaml
 importance: 4
 ```
 
-Project requirements determine when DIM-DOCKER applies. The first version specifies Docker. Review the checks for reproduction on another host and coexistence on a shared host. Check whether Docker names identify their projects and whether stopping or removing one project leaves the other unaffected. Defer handling hosts without Docker until the needs behind the Docker workflow are clear.
+The author requires [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存) when direct development, execution or verification would require project-specific dependencies or persistent host changes. The wider scope of [DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) is open. Even an existing shell can occupy a shared port or leave a process running. The author deferred other execution platforms.
 
-The common rules already cover permission to install dependencies and the use of designated alternatives. Work defines which resources belong to the project, a Work or a run. Two isolated Compose projects on one host confirmed that host outputs survive container and volume removal. Review the proposed treatment of temporary outputs and retained results. Reproduction on another host and integration with a native editor remain unverified.
+PSM assigns ownership and [permitted access](../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md). DIM configures the actual mounts and processes. Check whether changing the mount or container preserves permitted readers, writers and destinations, including the host path reached through a link. [SCB D4.4](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4) applies when a change internal to one party affects the other's contract. [discussion/project-commands](../project-commands/INDEX.md) covers the caller's authority.
 
-The [teardown trial](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/TEARDOWN.md) removed workers outside Compose while preserving the other environment and the data needed for restart. Check how DIM should handle host effects even when a script needs only existing tools.
+In [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) the [teardown trial](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/TEARDOWN.md) removed running and stopped workers, preserved a parallel environment and restored data after restart on one host. Reproduction on a second host and native editor integration remain unverified. In a [separate mount check](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md), host outputs remained after removing the containers and volumes. The [six proposed operations](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md) remain under review, including when to release resources and which outputs to retain.
 
-Review [six proposed environment practices](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md) against actual operations. [discussion/psm-responsibilities](../psm-responsibilities/INDEX.md) tracks which methodology or technique should own each practice.
-
-[discussion/project-commands](../project-commands/INDEX.md) covers how local checks and CI might share an operation. Which operations they share affects which tools and resources both environments need to provide.
-
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild collected examples of environment constraints and resource lifetimes.
-
-[Why the author chose Docker](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#why-the-author-chose-docker) (`2026-12-16-19-21-17`) · [Conditions and dependencies](../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-16-19-20-01`) · [Work resource ownership](../../../../canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順仕様案) (`2026-12-18-03-08-43`)
+[Scope discussion, messages 8–13](../../../records/dev-methodology-self-inclusive-project-management/2026-12-18-02-structure-infrastructure-and-verification/DIALOGUE.md) · [Work resource ownership](../../../../canon/dev-methodology/work/RESOURCES.md) · [Dependency permissions](../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)

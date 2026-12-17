@@ -1,21 +1,15 @@
-# 開発時の実行環境
+# DIMの環境管理の範囲と隔離
 
-- updated_at: 2026-12-18-03-13-01
+- updated_at: 2026-12-18-03-41-02
 
 ```yaml
 importance: 4
 ```
 
-DIM-DOCKER技法の採用条件はプロジェクトの要求で決まり、初版の実行基盤はDockerである。別のホストでの再現と、同じホスト上での複数プロジェクトの共存を検証する手順を検討する。特に、Docker資源の名前から帰属が分かり、一方の停止や撤去が他方に影響しないことを確認する。各手順がどの要求を満たすかを整理するまで、Dockerを利用できない環境への対応は保留する。
+創案者は、開発・実行・検証を直接行うとプロジェクト固有の依存追加やホストへの恒久的変更が必要になる場合に、[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存)の採用を求めている。それ以外の[DIM-ENVIRONMENT](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)の採用範囲は未決である。既存のシェルだけでも共有ポートを占有したり、プロセスを残したりし得る。他の実行基盤の検討は創案者が保留している。
 
-依存先を導入できる範囲と所定の代替手順の扱いは共通規則で定まっている。資源がプロジェクト・Work・一回の実行のどれに帰属するかはWork方法論で定めている。同じホスト上の二つの独立したComposeプロジェクトで、コンテナとボリュームを撤去してもホストの出力が残ることを確認した。一時出力と保存する結果の扱いを手順案で確認する。別のホストでの再現とネイティブエディタとの連携は未検証である。
+PSMが保守元と[アクセスを許す範囲](../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md)を定め、DIMが実際のマウントと処理を構成する。マウントやコンテナの変更後も、リンクを経由したホスト側の実際のパスまで含め、読み書きを許された主体と出力先が保たれるかを確かめる。一方の内部変更が他方の契約に影響する場合は[SCB D4.4](../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4)に照らす。操作を依頼する側の権限は[discussion/project-commands](../project-commands/INDEX.md)で扱う。
 
-[一括撤収の検証](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/TEARDOWN.md)で、Composeの管理範囲外に残る補助コンテナを回収し、別環境の稼働と再展開に必要なデータを維持できた。既存のツールだけで動くスクリプトでも、ホストへの作用をDIMがどう扱うべきか検討する。
+[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md)の[撤収検証](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/TEARDOWN.md)では、一台のホストで稼働中・停止済みの補助コンテナを撤去し、並行環境を維持し、再展開後にデータを読み戻せた。別ホストでの再現とネイティブエディタ連携は未確認である。[別のマウント検証](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md)では、コンテナとボリュームを削除した後もホスト側に出力が残った。[六つの運用案](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md)は資源を解放する時期や保持する出力の選択も含めて検討中である。
 
-[開発環境の操作に関する六つの提案](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/ENVIRONMENT-OPERATIONS.md)を具体的な運用に照らして検討する。各実践をどの方法論・技法が引き受けるかは [discussion/psm-responsibilities](../psm-responsibilities/INDEX.md) で追う。
-
-[discussion/project-commands](../project-commands/INDEX.md) では、ローカルとCIで確認処理をどう共有するかを検討している。どの処理を共有するかによって、双方の環境で用意するツールや資源が変わる。
-
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — 環境の制約と資源の利用期間に関する事例を整理した。
-
-[Dockerを選んだ理由](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#創案者がdockerを選んだ理由) (`2026-12-16-19-21-17`) · [採用条件と採用依存](../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) (`2026-12-16-19-20-01`) · [Workの実行資源の帰属](../../../../../canon/dev-methodology/work/RESOURCES.md) (`2026-12-13-21-15-19`) · [DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順仕様案) (`2026-12-18-03-08-43`)
+[責務範囲の対話、発言8〜13](../../../../records/dev-methodology-self-inclusive-project-management/2026-12-18-02-structure-infrastructure-and-verification/DIALOGUE.md)・[Workの資源の帰属](../../../../../canon/dev-methodology/work/RESOURCES.md)・[依存先の導入権限](../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)

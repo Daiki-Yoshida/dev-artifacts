@@ -1,5 +1,5 @@
-# Project commands and CI
+# DIM commands and CI
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-18-03-40-28
 
-- [Project commands and CI](./SITUATION.md) — How project commands relate to local checks, CI and delegated operations.
+- [DIM commands and CI](./SITUATION.md) — How the proposed entry points relate to shared checks, the authority to request signing and the addition of commands.
