@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-03-43-07
+- updated_at: 2026-12-18-04-13-02
 
 ## 現在地
 
@@ -16,7 +16,9 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 [撤収の検証](context/development-environment/TEARDOWN.md)では一台のホストで隔離、データの保持、再試行を確認した。別のホストでの再現とネイティブエディタ連携は未確認である。
 
-[すべてのプロジェクトでPSMを採用する](../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存)。共通の採用依存はGitのみで、GitHubを必要とする技法が個別に依存を明記する。[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)の初版ではDockerを指定した。採用条件は、ホストにプロジェクト固有の依存関係の追加または恒久的な変更を要するかで決まる。依存先が導入済みでも判定は同じである。Dockerでの実践例を使って各手順が満たす要求を確かめる。Dockerを利用できない場合の検討は保留する。公開コマンドとCI、READMEとエージェント向け指示も引き続き検討する。
+[すべてのプロジェクトでPSMを採用する](../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存)。共通の採用依存はGitのみで、GitHubを必要とする技法が個別に依存を明記する。[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)の初版ではDockerを指定した。採用条件は、ホストにプロジェクト固有の依存関係の追加または恒久的な変更を要するかで決まる。依存先が導入済みでも判定は同じである。Dockerでの実践例を使って各手順が満たす要求を確かめる。Dockerを利用できない場合の検討は保留する。公開コマンドとCIも引き続き検討する。
+
+DevArtifactsでは、READMEとAGENTS.mdでプロジェクトの全体像を示し、人とエージェントをそれぞれの文書の索引へ案内する[AOD-ENTRY](../../../situations/discussion/project-instructions/INDEX.md)を試行している。技法自体は検討案である。
 
 ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の論点や要望を見比べ、必要な一件を選べる。
 
@@ -26,6 +28,6 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 ## 未決の配布範囲
 
-[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)は創案者の選定を待っている。選定結果をWorkの契約に記録し、パックに含める必要がある依存先を特定する。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
+[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)の選定は、方法論の整備が進み、想定する活動に照らして不足を判断できる段階まで保留する。選定結果をWorkの契約に記録し、パックに含める必要がある依存先を特定する。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
 
 配布パックの作成と、利用先プロジェクトの立場からの確認が残っている。パックが用意できたら、実際に渡した版と、そのパックだけでAIが何を実行できたかを記録する。

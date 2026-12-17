@@ -1,5 +1,5 @@
 # READMEとエージェント向け指示
 
-- updated_at: 2026-12-14-18-38-56
+- updated_at: 2026-12-18-04-01-44
 
-- [READMEとエージェント向け指示](./SITUATION.md) — プロジェクトの入口となる文書について創案者が決めたいこと。
+- [READMEとエージェント向け指示](./SITUATION.md) — DevArtifactsでの二つの入口の使い分けと、AOD-ENTRY技法案について残る判断。

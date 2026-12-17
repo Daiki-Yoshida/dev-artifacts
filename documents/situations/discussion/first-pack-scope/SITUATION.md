@@ -1,12 +1,12 @@
 # First distribution scope
 
-- updated_at: 2026-12-14-06-24-07
+- updated_at: 2026-12-18-03-50-11
 
 ```yaml
 importance: 4
 ```
 
-A recipient AI can read only the files in `artifacts/`. The author has yet to select which methodologies the first pack will cover and what the recipient must be able to do. AOD and Work are candidates.
+A recipient AI can read only the files in `artifacts/`. The author deferred selecting the scope of the first pack to focus on developing the methodologies. Once the practices are concrete enough to assess, the author will review which activities the recipient AI could carry out and what guidance is still missing, then decide which activities and methodologies to cover alongside SERA.  AOD and Work are candidates.
 
 The selection determines which dependencies the pack must include. For example, a recipient using Work to preserve a conversation needs the relevant AOD-RECORDS instructions in the pack.
 

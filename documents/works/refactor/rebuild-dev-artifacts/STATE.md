@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-03-43-07
+- updated_at: 2026-12-18-04-13-02
 
 ## Current position
 
@@ -16,7 +16,9 @@ Review the provisional names and the adoption conditions for DIM beyond Docker, 
 
 The [teardown trial](context/development-environment/TEARDOWN.md) verified isolation, data retention and retry on one host. Reproduction on another host and native editor integration remain open.
 
-[All projects adopt PSM](../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存). Git is the sole shared dependency. Techniques that require GitHub declare it individually. The first version of [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker. Adopt it when the project requires an additional project-specific dependency or a persistent change to the host, even if the dependency is already installed. Use Docker examples to check which need each step serves in actual development. The response to Docker being unavailable is deferred. Project commands and CI, README and agent instructions also remain under discussion.
+[All projects adopt PSM](../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存). Git is the sole shared dependency. Techniques that require GitHub declare it individually. The first version of [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker. Adopt it when the project requires an additional project-specific dependency or a persistent change to the host, even if the dependency is already installed. Use Docker examples to check which need each step serves in actual development. The response to Docker being unavailable is deferred. Project commands and CI remain under discussion.
+
+DevArtifacts is trying [AOD-ENTRY](../../../situations/discussion/project-instructions/INDEX.md) with a README and an AGENTS.md that introduce the project and point people and agents to the respective documentation indexes. The technique is a proposal.
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
@@ -26,6 +28,6 @@ The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-docu
 
 ## Open distribution decision
 
-The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) awaits the author’s selection. Record the selection in the Work contract and identify the dependencies the pack must carry. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
+The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) is deferred until the author can assess gaps in the methodologies against the intended activities. Record the selection in the Work contract and identify the dependencies the pack must carry. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
 
 Pack preparation and the check from a recipient project's perspective are pending. When a pack is available, record the revision supplied and what an AI could do with that pack alone.

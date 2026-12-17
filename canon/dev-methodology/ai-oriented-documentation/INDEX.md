@@ -1,10 +1,11 @@
 # AI指向文書運用方法論
 
-- updated_at: 2026-12-14-21-22-05
+- updated_at: 2026-12-18-04-13-02
 
 ここでは、開発文書の記録・管理・利用を扱うAOD方法論の本文と、個々の開発技法を案内する。
 
 - [AI指向文書運用方法論](./AOD.md) — 全プロジェクトで全技法を採用する。採用時の整備と依存先、正本・訳文・原記録への技法の適用、文書フォルダと資料の置き場の区別を示す。
+- [AOD-ENTRY技法](./TECHNIQUE-AOD-ENTRY.md) — ルートの `README.md` と `AGENTS.md` などでプロジェクトの全体像を示し、人とエージェントを文書群の入口へ案内する方法の検討案。
 - [AOD-NAVIGATION技法](./TECHNIQUE-AOD-NAVIGATION.md) — `INDEX.md` の配置、索引と本文に書く情報の分け方、参照先・記述先の選び方と索引の更新手順。
   - [AOD-LABEL技法](./TECHNIQUE-AOD-LABEL.md) — AOD-NAVIGATION技法の子技法。参照先の存在と、そこで得られる情報の性質・範囲を伝えるラベルの書式と確認方法。
 - [AOD-GLOSSARY技法](./TECHNIQUE-AOD-GLOSSARY.md) — 用語集の整備と配置、一項目の書き方、用語の制定・改名・定義変更の手順。

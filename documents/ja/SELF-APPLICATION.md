@@ -1,8 +1,20 @@
 # 自己適用規則
 
-- updated_at: 2026-12-14-17-57-15
+- updated_at: 2026-12-18-04-02-11
+
+## 検索・編集の前に
+
+- 検索や一括操作から `documents/records/legacy-format/` を除外する。ユーザーの明示的な指示がある場合に限り、調査・閲覧・操作を行える。[原記録の保管場所](../records/INDEX.md)
+- プロジェクトの作業には正本を使う。訳文の作成・更新・照合時を除き、検索・閲覧から `documents/ja/` を除外する。
+- エージェントとその補助ツールによる `.secrets/` へのアクセスを禁止する。ディレクトリの列挙・検索・ファイル操作を含む。[PSM-SECRETS](../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md)
+
+## DevArtifactsを開発するとき
 
 DevArtifactsは、自身が開発する開発哲学・開発方法論・開発技法を自身の開発と管理に適用する。[SERA開発哲学](../../canon/dev-philosophy/SERA.md)を判断の基盤とする。指針が改訂されたときも、[CANON](../../canon/INDEX.md)とその[採用・適用の共通規則](../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)に従う。
+
+[開発方法論の索引](../../canon/dev-methodology/INDEX.md)から作業に該当する規則を選ぶ。提案と採用済みの規則を区別する。仕組みや規則を説明するときは、どの体系の、どの対象について、どの場面での話かを明示する。話す範囲が変わったときは、その範囲を改めて示す。
+
+作業を再開するときは[Work](./works/INDEX.md)を選び、契約と `STATE.md` を読む。現状の課題と未決事項は[プロジェクトの状況](./situations/INDEX.md)で確認できる。
 
 本文書にはDevArtifacts固有の取り決めだけを記す。固有の規則や例外には、それぞれ対象範囲と理由を明記する。ここに節を設けていない方法論を含め、それ以外の範囲にはCANONを適用する。
 

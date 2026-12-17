@@ -1,8 +1,20 @@
 # Self-application
 
-- updated_at: 2026-12-14-17-51-38
+- updated_at: 2026-12-18-04-02-11
+
+## Before searching or editing
+
+- Exclude `documents/records/legacy-format/` from searches and bulk operations. Only an explicit user instruction permits investigation, viewing or any operation there. [Record collection](./records/INDEX.md)
+- Use original documents for project work. Exclude `documents/ja/` from searches and reads except when creating, updating or checking translations.
+- Keep agents and their tools out of `.secrets/`, including directory listings, searches and file operations. [PSM-SECRETS](../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md)
+
+## Working on DevArtifacts
 
 DevArtifacts applies the development philosophy, methodologies and techniques it develops to its own development and maintenance. [SERA](../canon/dev-philosophy/SERA.md) guides decisions. Follow the [canon](../canon/INDEX.md) and its [adoption and application rules](../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) as the guidance evolves.
+
+Use the [methodology index](../canon/dev-methodology/INDEX.md) to select the rules for the task. Distinguish proposals from adopted rules. When explaining a practice or rule, identify the system it belongs to, its subject and when it applies. State the scope again when it changes.
+
+To resume work, select the [Work](./works/INDEX.md) and read its contract and `STATE.md`. For current issues and open questions, see [Project Situations](./situations/INDEX.md).
 
 This document records only decisions specific to DevArtifacts. For each local rule or exception, state what it covers and why. The canon governs the rest, including methodologies with no section here.
 

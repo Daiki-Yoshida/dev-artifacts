@@ -1,15 +1,13 @@
 # READMEとエージェント向け指示
 
-- updated_at: 2026-12-16-19-22-02
+- updated_at: 2026-12-18-04-13-02
 
 ```yaml
 importance: 3
 ```
 
-創案者は `README.md` の構成と、`AGENTS.md` などの指示ファイルの扱いを定めたいと考えている。これらのファイルは、人間やエージェントがプロジェクトで作業するための規則を見つける方法に関わる。
+ルートの[README](../../../../../README.md)と[AGENTS.md](../../../../../AGENTS.md)でプロジェクトの全体像を伝え、適切な文書群へ案内する方針を創案者が確認した。具体的な規則と手順は各文書の本文で管理する。DevArtifactsでは、探索前に[プロジェクト文書の索引](../../../INDEX.md)からエージェントを自己適用規則へ案内する。
 
-各ファイルにどの指示を置くか、整備済みの文書をどう案内するか、各規則をどの方法論が担うかは未決である。
+[AOD-ENTRY技法案](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ENTRY.md)（`2026-12-18-04-13-02`）は、両者を必要な文書へ案内する方法を扱う。配置と保守元はPSM、操作の提供はDIMが扱う。この分担と書式案を各プロジェクトに共通の規則として採用するかは未決である。
 
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — 両ファイルをプロジェクトの規則への入口として整理した。
-
-[入口となる文書の検討事項](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EXECUTION-ENVIRONMENT.md#創案者が決めたいその他の論点) (`2026-12-16-19-21-17`) · [現行のPSM技法](../../../../../canon/dev-methodology/project-structure-management/INDEX.md) (`2026-12-16-19-20-01`)
+[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — 再構成の中で二つの入口を初めて具体化した。
