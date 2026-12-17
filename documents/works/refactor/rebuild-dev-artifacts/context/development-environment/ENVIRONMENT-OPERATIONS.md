@@ -1,10 +1,10 @@
 # Development environment operations under discussion
 
-- updated_at: 2026-12-16-02-37-23
+- updated_at: 2026-12-18-03-11-58
 
 ## Current scope
 
-[SIPM-ENVIRONMENT](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md) covers reproducing the environment for a revision, coexistence on one host and everyday development tools. [On-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand) are agreed capabilities. The operator chooses when to use them.
+[DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) covers reproducing the environment for a revision, coexistence on one host and everyday development tools. [On-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand) are agreed capabilities. The operator chooses when to use them.
 
 The discussion used `Setup` for initial provisioning, `Up` for bringing the environment up and `Down` for taking it down while preserving reusable resources. Provisioning procedures are partly drafted. These labels describe effects. Command names and the choice of Make remain open.
 
@@ -21,4 +21,4 @@ The discussion used `Setup` for initial provisioning, `Up` for bringing the envi
 
 ## Open design question
 
-Should these practices stay together, form child techniques of SIPM-ENVIRONMENT, or belong to an independent methodology? Compare [why SIPM combines structure and operation](./EXECUTION-ENVIRONMENT.md#what-the-project-should-manage) with [SCB on dividing responsibilities](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) and the [rules for techniques](../../../../../../canon/dev-methodology/METHODOLOGY.md#開発技法).
+For each practice, separate the effect required of [DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md), its Docker implementation and the operation offered to callers. Check whether the same target can be used throughout.

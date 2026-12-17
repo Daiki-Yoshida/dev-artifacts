@@ -1,17 +1,17 @@
 # Practical guidance and abstraction in methodology rules
 
-- updated_at: 2026-12-16-03-37-38
+- updated_at: 2026-12-18-03-11-58
 
 ```yaml
 importance: 4
 ```
 
-The author clarified that a methodology is concrete relative to the philosophy it applies and can itself define an abstraction for another practice. Earlier drafts left readers unable to act. We overgeneralized that problem into a requirement for every technique to specify concrete technology. How to express this distinction in `METHODOLOGY.md` remains open.
+The common rules distinguish the general activity studied by development philosophy, the scope of a methodology and the practical detail a technique needs. A methodology’s own techniques or another methodology can implement its contracts. How to express dependency, implementation and containment in `METHODOLOGY.md` remains open.
 
-Compare two useful promises. An operator can take down the entire environment at a time of their choosing. A Docker implementation leaves no containers from that environment in `docker ps -a` and preserves reusable data. Consider how the rules can make each promise usable at its own level while retaining the concrete procedures that DevArtifacts exists to share.
+In the proposed DIM structure, DIM-DOCKER is a child of DIM-ENVIRONMENT. Docker implements the withdrawal contract. DIM uses PSM to find the corresponding definition. Check how to distinguish these three relationships in the common rules.
 
-The author concluded that SCB D0.5 and D1.3 already support abstraction within methodologies. [discussion/sipm-responsibilities](../sipm-responsibilities/INDEX.md) tests the distinction when organizing Docker practices.
+The author concluded that SCB D0.5 and D1.3 already support abstraction within methodologies. [discussion/psm-responsibilities](../psm-responsibilities/INDEX.md) tests the distinction when organizing Docker practices.
 
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — [Design context](../../../works/refactor/rebuild-dev-artifacts/context/philosophy/METHODOLOGY-BOUNDARIES.md) (`2026-12-16-03-37-38`) summarizes the reasoning and open questions from this Work.
+[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — [Design context](../../../works/refactor/rebuild-dev-artifacts/context/philosophy/METHODOLOGY-BOUNDARIES.md) (`2026-12-16-19-21-17`) summarizes the reasoning and open questions from this Work.
 
-[Original discussion, messages 10 and 17–20](../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md) · [Common rules](../../../../canon/dev-methodology/METHODOLOGY.md) (`2026-12-13-21-22-55`) · [SCB D0.5](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d0-5) (`2026-12-16-03-37-38`) · [SCB D1.3](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-3) (`2026-12-16-03-37-38`)
+[Original discussion, messages 10 and 17–20](../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md) · [Common rules](../../../../canon/dev-methodology/METHODOLOGY.md) (`2026-12-18-02-10-53`) · [SCB D0.5](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d0-5) (`2026-12-16-03-37-38`) · [SCB D1.3](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-3) (`2026-12-16-03-37-38`)

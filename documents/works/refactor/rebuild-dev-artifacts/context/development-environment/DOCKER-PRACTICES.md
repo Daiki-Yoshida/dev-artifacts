@@ -1,8 +1,8 @@
 # Docker development across projects
 
-- updated_at: 2026-12-15-14-20-29
+- updated_at: 2026-12-18-03-11-58
 
-Static review of seven Daiki-Yoshida projects on 2026-12-15. Links pin the default-branch revisions inspected, including one separate game component. No builds or containers were run. Compare these observations with the [author’s constraint](EXECUTION-ENVIRONMENT.md#host-dependencies-and-data-placement) before revising SIPM-ENVIRONMENT.
+Static review of seven Daiki-Yoshida projects on 2026-12-15. Links pin the default-branch revisions inspected, including one separate game component. No builds or containers were run. Compare these observations with the [author’s constraint](EXECUTION-ENVIRONMENT.md#host-dependencies-and-data-placement) before revising DIM-DOCKER.
 
 ## Execution and retained files
 
@@ -26,6 +26,6 @@ Static review of seven Daiki-Yoshida projects on 2026-12-15. Links pin the defau
 
 2. **Follow each write to its destination.** Bake fixed tools into the image. Keep scratch data inside the disposable container or in `tmpfs`. Use named volumes for reusable internal state. Separate rebuildable caches from persistent data so a cache reset preserves the DB.
 
-3. **Identify the consumer of each bind mount.** Mount just the required inputs read-only. Give outputs, lockfile updates and formatting operations write access to the required paths. Verify that the host user can edit the files and that a fresh build succeeds after discarding caches. Keep the existing [secret handling rules](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md) in force.
+3. **Identify the consumer of each bind mount.** Mount just the required inputs read-only. Give outputs, lockfile updates and formatting operations write access to the required paths. Verify that the host user can edit the files and that a fresh build succeeds after discarding caches. Keep the existing [secret handling rules](../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md) in force.
 
 4. **Verify resource lifetimes.** Use the [Work resource rules](../../../../../../canon/dev-methodology/work/RESOURCES.md) to select shared, Work-specific or per-run resources. Try two parallel checkouts, stop one and verify that the other keeps its data and service.

@@ -1,6 +1,6 @@
 # WorkとAODの採用の見直し
 
-- updated_at: 2026-12-14-17-57-01
+- updated_at: 2026-12-16-19-21-17
 
 ## 確定した範囲
 
@@ -34,4 +34,4 @@
 
 ## 依存先の規則の適用
 
-[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)は対象環境の権限に従う。必須の依存先を利用できない場合、所定の代替手順があればそれに従う。なければ制約と履行できない契約の範囲を明示する。[SIPMの環境に関する議論](../../../../../situations/discussion/sipm-execution-environment/INDEX.md)では、Dockerやプロジェクトが提供する環境での扱いを追っている。
+[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)は対象環境の権限に従う。必須の依存先を利用できない場合、所定の代替手順があればそれに従う。なければ制約と履行できない契約の範囲を明示する。[実行環境に関する議論](../../../../../situations/discussion/execution-environment/INDEX.md)では、Dockerやプロジェクトが提供する環境での扱いを追っている。

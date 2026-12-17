@@ -1,8 +1,8 @@
 # 開発環境の目的と運用
 
-- updated_at: 2026-12-16-01-04-33
+- updated_at: 2026-12-18-03-11-58
 
-創案者は、ワークスペース構造と開発環境の運用をまとめる方法論の名称として「自己包含型プロジェクト管理方法論」（Self-Inclusive Project Management、SIPM、`self-inclusive-project-management`）を選んだ。
+創案者は「プロジェクト構造管理方法論」（Project Structure Management、PSM、`project-structure-management`）を採用した。自己包含という性質を持つ構造に、開発対象と、それを開発するための定義や手順を含める。
 
 ## プロジェクトが管理する対象
 
@@ -10,27 +10,27 @@
 
 ## 配置が表す管理方法
 
-創案者は、ワークスペースへの配置に、その対象をどう保守し利用するかというプロジェクトの意図がすでに表れていると指摘している。たとえば、共有設定の見本は設定を保守するリポジトリに置き、ローカルの秘密情報はプロジェクトで一カ所に集めて保護する。配置がこの二つの異なる責務を表す。SIPM-ROOT・SIPM-LAYOUT・SIPM-SECRETSがこの管理範囲の所有・ファイル配置・保護を扱う。
+創案者は、ワークスペースへの配置に、その対象をどう保守し利用するかというプロジェクトの意図がすでに表れていると指摘している。たとえば、共有設定の見本は設定を保守するリポジトリに置き、ローカルの秘密情報はプロジェクトで一カ所に集めて保護する。配置がこの二つの異なる責務を表す。PSM-ROOT・PSM-LAYOUT・PSM-SECRETSがこの管理範囲の所有・ファイル配置・保護を扱う。
 
 ## 技法名と実行基盤
 
-創案者は、開発環境の管理を責務とする[SIPM-ENVIRONMENT技法](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md)を採用し、初版の実行基盤にDockerを指定した。将来、Windowsなどで別の実行基盤を定める場合にも同じ責務を表せるように、この名称を選んだ。
+[DIM-DOCKER技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)は初版の実行基盤にDockerを指定する。PSMは環境定義の保守元と版を定める。DIMは環境の構築・利用・撤収を扱う。
 
 ## 創案者がDockerを選んだ理由
 
-創案者は、開発対象の各版に対応する開発環境の定義をGitから取得できるようにしたいと考えている。GitHub上のリポジトリを正本とする運用を定める場合、[SIPMの採用依存](../../../../../../../canon/dev-methodology/self-inclusive-project-management/SIPM.md#採用条件と採用依存)に従い、該当する技法にGitHubへの依存を記す。プロジェクト固有の依存先はDocker環境に置く。ビルド方法と実行方法を定めるファイルをGitで追跡する。開発者は、前回利用したマシンの構成を再現する手間をかけずに、特定の版に対応する定義を取得できる。
+創案者は、開発対象の各版に対応する開発環境の定義をGitから取得できるようにしたいと考えている。GitHub上のリポジトリを正本とする運用を定める場合、[PSMの採用依存](../../../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存)に従い、該当する技法にGitHubへの依存を記す。プロジェクト固有の依存先はDocker環境に置く。ビルド方法と実行方法を定めるファイルをGitで追跡する。開発者は、前回利用したマシンの構成を再現する手間をかけずに、特定の版に対応する定義を取得できる。
 
 ## Dockerでの開発から要件を整理する
 
 創案者の開発はおおよそ90%がWSLで、9%はWindowsを使う場合もビルドなどを主にWSL側で行い、Windows側ではゲームエディタなどを利用する。残りの約1%には権限が制限された環境があり、WSLで作った成果物を渡すだけで足りる場合もある。これらは設計の背景である。
 
-まず[Dockerでの開発手順案](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#dockerを使った開発手順仕様案)を実際の開発に照らし、各手順を必要とする理由を確認する。たとえば、同じ版を新しい環境でビルドし直すと、以前のマシンに残った手作業への依存を検出できる。Windowsのエディタに成果物を渡す例では、OS固有の作業と共通のビルド環境を両立できるかを確かめる。そこから得た要件をもとに、将来ほかの実行基盤を検討する。
+まず[Dockerでの開発手順案](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順仕様案)を実際の開発に照らし、各手順を必要とする理由を確認する。たとえば、同じ版を新しい環境でビルドし直すと、以前のマシンに残った手作業への依存を検出できる。Windowsのエディタに成果物を渡す例では、OS固有の作業と共通のビルド環境を両立できるかを確かめる。そこから得た要件をもとに、将来ほかの実行基盤を検討する。
 
 ## ホストの依存とデータの置き場所
 
 創案者が求めるのは、別のホストにリポジトリをcloneした人が、元の開発者の記憶やマシン固有の設定に頼らず開発を始められることである。ホストにプロジェクト固有の依存や恒久的な変更を求めない。Docker、Bash、SSH、Make、tmuxは、必要な操作で利用できると想定してよい共通ツールの例である。準備や診断の補助スクリプトも含めて、元のマシンの設定やキャッシュがなくても初回の検証まで進められるかを確認する。
 
-創案者は、別のホストで再現できることと、[同じホストで他のプロジェクトと共存できること](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#同じホストで複数のプロジェクトを並行して開発できるようにする)を同じ重さで求めている。プロジェクトはJavaの版を自分のコンテナ内で選び、ホストに作成するファイルをプロジェクトルート内に収め、定期処理もコンテナの管理下に置く。Dockerの一覧でコンテナ、ボリューム、ネットワークの帰属が見分けられないこと自体が、ホストを使う他の主体への影響となる。そこでプロジェクトを識別できる接頭辞を付ける。
+創案者は、別のホストで再現できることと、[同じホストで他のプロジェクトと共存できること](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#同じホストで複数のプロジェクトを並行して開発できるようにする)を同じ重さで求めている。プロジェクトはJavaの版を自分のコンテナ内で選び、ホストに作成するファイルをプロジェクトルート内に収め、定期処理もコンテナの管理下に置く。Dockerの一覧でコンテナ、ボリューム、ネットワークの帰属が見分けられないこと自体が、ホストを使う他の主体への影響となる。そこでプロジェクトを識別できる接頭辞を付ける。
 
 [最近の3プロジェクト](./DOCKER-BOUNDARIES.md)を調べ、処理の実行場所とデータの保存先を分けて検討した。著者は、管理境界を実際の作用で確かめ、その内側で配置を自由に選び、日常の開発支援機能を維持することに合意した。たとえば、依存の導入スクリプトはDockerで実行し、エディタの補完とエラー表示のためにプロジェクトルート配下の `./node_modules/` を共有できる。確認するのはホストの共通設定への影響とエディタでの使い勝手の両方である。保存先の表は配置例を示す。
 
@@ -40,23 +40,23 @@
 
 ## 必要なときに環境を展開・撤収する
 
-[一括展開・撤収](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする)の実行時期は主体が決める。展開と撤収を毎回繰り返す負担を避け、複数のセッションにわたって同じ環境を使い続けられるようにする。静的調査では二つの実装を確認した。
+[一括展開・撤収](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#開発環境を任意のタイミングで一括展開撤収できるようにする)の実行時期は主体が決める。展開と撤収を毎回繰り返す負担を避け、複数のセッションにわたって同じ環境を使い続けられるようにする。静的調査では二つの実装を確認した。
 
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) では、`app-dev` 内のCLIでローカルのSupabaseを止めてから、Composeの稼働環境を撤去する。
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) では、ローカルAWS環境の撤収に、SAMが動的に生成した関数コンテナと補助処理も含める。名前付きボリュームは保持する。
 
 ## 創案者が決めたいその他の論点
 
-創案者は、プロジェクトでの `AGENTS.md` などのAI向け指示の使い方、`README.md` の形式、Makeと `scripts/` 内の実装の連携方法も定めたいと考えている。CIや環境資源の管理も例に挙がっている。ほかの欲求もあり得る。ファイル形式、責務の分担、これらの操作をSIPMの技法でどう扱うかは未決である。
+創案者は、プロジェクトでの `AGENTS.md` などのAI向け指示の使い方、`README.md` の形式、Makeと `scripts/` 内の実装の連携方法も定めたいと考えている。CIや環境資源の管理も例に挙がっている。ほかの欲求もあり得る。ファイル形式、責務の分担、どの技法がこれらの操作を扱うかは未決である。
 
 ## プロジェクトが提供する操作に関する議論
 
-創案者は、適用範囲内の操作にプロジェクトが用意した入口をAIが使うことを提案している。必要な操作がなければ、ユーザーの事前承認または個別承認によって入口を作成できる。入口で必要なログも出力できる。以前の指針では、適切な公開操作がない場合にツールを直接使えた。SIPMでのこの規則の適用範囲は未決である。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+創案者は、適用範囲内の操作にプロジェクトが用意した入口をAIが使うことを提案している。必要な操作がなければ、ユーザーの事前承認または個別承認によって入口を作成できる。入口で必要なログも出力できる。以前の指針では、適切な公開操作がない場合にツールを直接使えた。この規則案の適用範囲は未決である。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
 
-CIでの署名例では、SIPM-SECRETSは署名を依頼する権限と署名鍵を読み取る権限を分けている。プロジェクトコマンドを提供・承認する共通手順は未決である。単一リポジトリでローカルとCIが共有する確認と、複数リポジトリにまたがる操作の両方で手順を検証する。[SIPM-SECRETSの署名例](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md#署名を依頼する場合の例)
+CIでの署名例では、PSM-SECRETSは署名を依頼する権限と署名鍵を読み取る権限を分けている。プロジェクトコマンドを提供・承認する共通手順は未決である。単一リポジトリでローカルとCIが共有する確認と、複数リポジトリにまたがる操作の両方で手順を検証する。[PSM-SECRETSの署名例](../../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 
 ## 以前の配布物での根拠
 
 以前のパックではプロジェクトのランタイムをリポジトリ管理の実行環境に置き、Makeなどの公開インターフェイスで操作を提供し、ローカル開発とCIで同じ最終確認を使っていた。共有できる資源を再利用し、選択した変更可能な資源を起動・検証・停止・後片付けで一貫して識別していた。[以前の実行モデル](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/EXECUTION_MODEL.md)・[コマンドとCI](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md)・[ホストとコンテナの資源](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/HOST_AND_CONTAINER.md)
 
-具体的な出発点となる事例が二つある。一つは、ローカルとCIの両方から管理された環境で `make verify` を実行する事例である。もう一つは、同じWorkの起動と停止で異なるCompose設定を参照した事例である。現行のWorkの指針は、一件のWorkに専用資源が必要となる条件と、終了時の扱いをすでに定めている。資源の利用期間を通じてSIPMがどのように操作を提供するかは、後者の事例から残る論点である。[過去の評価](EARLIER-PRACTICES.md#過去の評価で確認できること)・[現行のWorkの資源規則](../../../../../../../canon/dev-methodology/work/RESOURCES.md)
+具体的な出発点となる事例が二つある。一つは、ローカルとCIの両方から管理された環境で `make verify` を実行する事例である。もう一つは、同じWorkの起動と停止で異なるCompose設定を参照した事例である。現行のWorkの指針は、一件のWorkに専用資源が必要となる条件と、終了時の扱いをすでに定めている。資源の利用期間を通じてプロジェクトがどのように操作を提供するかは、後者の事例から残る論点である。[過去の評価](EARLIER-PRACTICES.md#過去の評価で確認できること)・[現行のWorkの資源規則](../../../../../../../canon/dev-methodology/work/RESOURCES.md)

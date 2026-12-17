@@ -1,6 +1,6 @@
 # Applying Work during the rebuild
 
-- updated_at: 2026-12-15-00-19-49
+- updated_at: 2026-12-16-19-21-17
 
 The author reported that an earlier Work Issue accumulated roughly 2,000 comments. For this Work, keep the current contract in the Issue body, the handoff in `STATE.md`, and subject-specific decisions in `context/`. If the Issue and Work index disagree about acceptance, consult the relevant agreement and Git history. Ask the author when those leave the scope unresolved. [Issue and document discussion](../../../../../records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/INDEX.md) · [Work Issue rules](../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-ISSUE.md)
 
@@ -14,4 +14,4 @@ In an earlier project, the same revision marked a Work active in its index and c
 
 ## Preparing to close this Work
 
-Before cleanup, check each responsibility against `STATE.md` for fulfillment, authorized withdrawal or acceptance by another Work. Confirm the transfer of the required material and knowledge. At [handoff](../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了時に作業文書を引き継ぎ撤去する), check references to this Work from every Situation that remains. For example, if the SIPM execution environment is still undecided, transfer the relevant assumptions from the [environment discussion](../development-environment/EXECUTION-ENVIRONMENT.md) to the Situation or project documentation. Transfer this Work’s original records to `documents/records/works/refactor/rebuild-dev-artifacts/`. Make the final revision accessible from Issue #229 after the branch is removed.
+Before cleanup, check each responsibility against `STATE.md` for fulfillment, authorized withdrawal or acceptance by another Work. Confirm the transfer of the required material and knowledge. At [handoff](../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md#終了時に作業文書を引き継ぎ撤去する), check references to this Work from every Situation that remains. For example, if the organization of execution practices is still undecided, transfer the relevant assumptions from the [environment discussion](../development-environment/EXECUTION-ENVIRONMENT.md) to the Situation or project documentation. Transfer this Work’s original records to `documents/records/works/refactor/rebuild-dev-artifacts/`. Make the final revision accessible from Issue #229 after the branch is removed.

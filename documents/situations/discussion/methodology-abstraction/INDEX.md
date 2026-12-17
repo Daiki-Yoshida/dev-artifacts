@@ -1,5 +1,5 @@
 # Practical guidance and abstraction in methodology rules
 
-- updated_at: 2026-12-16-03-19-27
+- updated_at: 2026-12-18-02-10-53
 
-- [Practical guidance and abstraction in methodology rules](./SITUATION.md) — Why earlier drafts were hard to apply, the author’s correction and the example of on-demand teardown.
+- [Practical guidance and abstraction in methodology rules](./SITUATION.md) — The three definitions in the common rules and the open relationship between methodologies and techniques, illustrated by on-demand teardown.

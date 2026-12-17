@@ -1,10 +1,10 @@
 # 検討中の開発環境の操作
 
-- updated_at: 2026-12-16-02-37-23
+- updated_at: 2026-12-18-03-11-58
 
 ## 現在の範囲
 
-[SIPM-ENVIRONMENT](../../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md)は、対象の版に対応する環境の再現、同じホストでの共存、日常の開発支援機能を扱う。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)は提供することが決まっている。実行時期は主体が選ぶ。
+[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)は、対象の版に対応する環境の再現、同じホストでの共存、日常の開発支援機能を扱う。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)は提供することが決まっている。実行時期は主体が選ぶ。
 
 議論では、初期構築を `Setup`、一括展開を `Up`、再利用する資源を保持した一括撤収を `Down` と呼んだ。初期構築の手順には一部仕様案がある。これらの呼称は操作の作用を示す。コマンド名やMakeの採用は未決である。
 
@@ -21,4 +21,4 @@
 
 ## 未決の設計上の論点
 
-これらを一つの技法で扱うか、SIPM-ENVIRONMENTの子技法に分けるか、独立した方法論にするか。[SIPMで構造と運用をまとめた理由](./EXECUTION-ENVIRONMENT.md#プロジェクトが管理する対象)を、[SCBの責務の分割](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)と[開発技法の規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#開発技法)に照らして検討する。
+各実践について、[DIM-ENVIRONMENT技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)が求める結果、Dockerでの実現、利用者に提供する操作を区別する。一貫して同じ対象を操作できるかを確認する。

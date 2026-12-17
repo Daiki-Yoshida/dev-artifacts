@@ -1,8 +1,8 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-16-01-04-33
+- updated_at: 2026-12-18-03-11-58
 
-The author chose "自己包含型プロジェクト管理方法論" (Self-Inclusive Project Management, SIPM, `self-inclusive-project-management`) as the name for the methodology bringing together workspace structure and development environment practices.
+The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
 ## What the project should manage
 
@@ -10,27 +10,27 @@ The author wants a project to manage the development of its product and to inclu
 
 ## How placement expresses management
 
-The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. SIPM-ROOT, SIPM-LAYOUT and SIPM-SECRETS cover ownership, file placement and protection within that management scope.
+The author observes that placing something in the workspace already reflects how the project intends to maintain and use it. For example, shared configuration examples belong with the repository that maintains the settings, while local secrets are collected in one protected location for the project. Placement expresses those two different commitments. PSM-ROOT, PSM-LAYOUT and PSM-SECRETS cover ownership, file placement and protection within that management scope.
 
 ## Technique name and execution platform
 
-The author chose [SIPM-ENVIRONMENT](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md) to cover development environment management and specified Docker for the first version. The name describes the same responsibility if a future version specifies a different platform for Windows or another environment.
+[DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker for the first version. PSM identifies the owner and revision of the definition. DIM covers building, using and withdrawing the environment.
 
 ## Why the author chose Docker
 
-The author wants developers to retrieve the environment definition that corresponds to a given product revision from Git. Under the [SIPM dependency rules](../../../../../../canon/dev-methodology/self-inclusive-project-management/SIPM.md#採用条件と採用依存), a technique that designates a GitHub repository as the source of truth declares GitHub as its own dependency. Project-specific dependencies belong to the Docker environment. Git tracks the files that define how to build and run it. A developer can obtain the definition for a given revision without reconstructing the setup of the machine on which it was last used.
+The author wants developers to retrieve the environment definition that corresponds to a given product revision from Git. Under the [PSM dependency rules](../../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存), a technique that designates a GitHub repository as the source of truth declares GitHub as its own dependency. Project-specific dependencies belong to the Docker environment. Git tracks the files that define how to build and run it. A developer can obtain the definition for a given revision without reconstructing the setup of the machine on which it was last used.
 
 ## Deriving requirements from Docker development
 
 The author estimates that roughly 90% of development takes place in WSL. Another 9% involves Windows, with builds and most other work still in WSL and native tools such as game editors on Windows. The remaining 1% includes restricted environments where delivering an artifact built in WSL may suffice. These estimates explain the design context.
 
-First review the [proposed Docker workflow](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#dockerを使った開発手順仕様案) against actual development and identify the need behind each operation. For example, rebuilding the same revision in a fresh environment can expose reliance on manual changes to the previous machine. Passing output to a Windows editor tests whether native operations can coexist with a shared build environment. Use the resulting requirements to evaluate other execution platforms later.
+First review the [proposed Docker workflow](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順仕様案) against actual development and identify the need behind each operation. For example, rebuilding the same revision in a fresh environment can expose reliance on manual changes to the previous machine. Passing output to a Windows editor tests whether native operations can coexist with a shared build environment. Use the resulting requirements to evaluate other execution platforms later.
 
 ## Host dependencies and data placement
 
 The author wants a developer to clone the repository on another host and start working independently of the original developer’s memory and machine settings. The project must require no project-specific host dependencies or persistent host changes. Docker, Bash, SSH, Make and tmux are examples of common tools a project may assume are available for operations that use them. Check that the first verification, including setup and diagnostic helpers, can run without the original machine’s settings or caches.
 
-The author gives equal weight to reproducing the environment on another host and [coexisting with other projects on the same host](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#同じホストで複数のプロジェクトを並行して開発できるようにする). A project selects its Java version inside its container, keeps project-created host files under its root and manages scheduled jobs in containers. Making other users guess which project owns a container, volume or network in Docker listings is itself an effect on the shared host. Prefix these names with a recognizable project identifier.
+The author gives equal weight to reproducing the environment on another host and [coexisting with other projects on the same host](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#同じホストで複数のプロジェクトを並行して開発できるようにする). A project selects its Java version inside its container, keeps project-created host files under its root and manages scheduled jobs in containers. Making other users guess which project owns a container, volume or network in Docker listings is itself an effect on the shared host. Prefix these names with a recognizable project identifier.
 
 The [three recent projects](./DOCKER-BOUNDARIES.md) helped separate execution from storage. The author agreed to check actual effects at the boundary, allow storage choices within it and preserve everyday development features. For example, installation scripts run in Docker while the editor can use a shared `./node_modules/` under the project root for completion and diagnostics. Check both the effects on shared host settings and the editor experience. The storage table gives examples.
 
@@ -40,23 +40,23 @@ We ran two isolated Compose projects on one host using a local Alpine image, sam
 
 ## Starting and taking down an environment on demand
 
-The operator chooses when to [bring up or take down the whole environment](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする). Keeping it running across sessions avoids repeated startup and teardown costs. Static review identified two implementations.
+The operator chooses when to [bring up or take down the whole environment](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#開発環境を任意のタイミングで一括展開撤収できるようにする). Keeping it running across sessions avoids repeated startup and teardown costs. Static review identified two implementations.
 
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) uses the CLI inside `app-dev` to stop local Supabase before removing the Compose runtime.
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) includes the function containers spawned by SAM and helper processes in local AWS teardown. It retains named volumes.
 
 ## Other questions the author wants to settle
 
-The author also wants to define how projects use `AGENTS.md` and similar AI instructions, what form `README.md` takes, and how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. These examples leave room for other needs. The file formats, the division of responsibilities, and how SIPM techniques will cover these operations are open.
+The author also wants to define how projects use `AGENTS.md` and similar AI instructions, what form `README.md` takes, and how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. These examples leave room for other needs. The file formats, the division of responsibilities, and which techniques should cover these operations are open.
 
 ## Project-provided operations under discussion
 
-The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of this rule within SIPM remains open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of this proposed rule remains open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
 
-In the CI signing example, SIPM-SECRETS separates permission to request a signature from permission to read the signing key. The general protocol for providing and approving project commands remains open. Test that protocol against a common local/CI check in a single repository as well as an operation spanning several repositories. [Signing example in SIPM-SECRETS](../../../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-SECRETS.md#署名を依頼する場合の例)
+In the CI signing example, PSM-SECRETS separates permission to request a signature from permission to read the signing key. The general protocol for providing and approving project commands remains open. Test that protocol against a common local/CI check in a single repository as well as an operation spanning several repositories. [Signing example in PSM-SECRETS](../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 
 ## Evidence from the earlier distribution
 
 The earlier pack kept project runtimes in a repository-managed execution environment, exposed operations through Make or an equivalent public interface, and had local development and CI use the same final check. It reused shareable resources and kept the identity of a selected mutable resource consistent through startup, verification, stop and cleanup. [Earlier execution model](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/EXECUTION_MODEL.md) · [Commands and CI](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md) · [Host and container resources](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/HOST_AND_CONTAINER.md)
 
-Two cases provide concrete starting points. In one, both local and CI callers ran `make verify` in the managed environment. In another, the startup and stop commands resolved different Compose configurations for the same Work. Current Work guidance already covers deciding when one Work needs a dedicated resource and what happens to it at closure. The resource example leaves open how SIPM will supply operations for the chosen resource throughout its lifetime. [Historical evaluations](EARLIER-PRACTICES.md#what-the-historical-evaluations-establish) · [Current Work resource rules](../../../../../../canon/dev-methodology/work/RESOURCES.md)
+Two cases provide concrete starting points. In one, both local and CI callers ran `make verify` in the managed environment. In another, the startup and stop commands resolved different Compose configurations for the same Work. Current Work guidance already covers deciding when one Work needs a dedicated resource and what happens to it at closure. The resource example leaves open how the project will supply operations for the chosen resource throughout its lifetime. [Historical evaluations](EARLIER-PRACTICES.md#what-the-historical-evaluations-establish) · [Current Work resource rules](../../../../../../canon/dev-methodology/work/RESOURCES.md)

@@ -1,22 +1,26 @@
 # Rebuild status
 
-- updated_at: 2026-12-16-03-15-34
+- updated_at: 2026-12-18-03-11-58
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The Japanese canon contains SERA, AOD, Work and the SIPM texts under development. [SIPM](../../../../canon/dev-methodology/self-inclusive-project-management/INDEX.md) covers ROOT, LAYOUT, SECRETS and ENVIRONMENT. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM and the provisional DIM and SV designs. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-Resume with [methodology responsibilities and abstraction](context/philosophy/METHODOLOGY-BOUNDARIES.md). The author corrected our assumption that practical use requires every methodology to be concrete. Examine the contracts that execution, layout and secret handling can rely on in SIPM. Splitting or adding methodologies remains open.
+Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. SV addresses the evidence needed to assess software behavior.
 
-[All projects adopt SIPM](../../../../canon/dev-methodology/self-inclusive-project-management/SIPM.md#採用条件と採用依存). Git is the sole shared dependency. Techniques that require GitHub declare it individually. The first version of [SIPM-ENVIRONMENT](../../../../canon/dev-methodology/self-inclusive-project-management/TECHNIQUE-SIPM-ENVIRONMENT.md) specifies Docker. Adopt it when the project requires an additional project-specific dependency or a persistent change to the host, even if the dependency is already installed. Use Docker examples to check which need each step serves in actual development. The response to Docker being unavailable is deferred. Project commands and CI, README and agent instructions also remain under discussion.
+Review the provisional names and the adoption conditions for DIM beyond Docker, including Make and CI. Check which verification practices belong in SV and which concern providing the operation in DIM.
+
+The [teardown trial](context/development-environment/TEARDOWN.md) verified isolation, data retention and retry on one host. Reproduction on another host and native editor integration remain open.
+
+[All projects adopt PSM](../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存). Git is the sole shared dependency. Techniques that require GitHub declare it individually. The first version of [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker. Adopt it when the project requires an additional project-specific dependency or a persistent change to the host, even if the dependency is already installed. Use Docker examples to check which need each step serves in actual development. The response to Docker being unavailable is deferred. Project commands and CI, README and agent instructions also remain under discussion.
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution scope, SIPM design and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution scope, PSM design and the deferred Work announcement question.
 - [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
