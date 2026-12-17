@@ -1,6 +1,6 @@
 # Establishing AI-Oriented Documentation
 
-- updated_at: 2026-12-14-21-28-49
+- updated_at: 2026-12-18-04-16-29
 
 This thread traces proposals, revisions, adoption and application of AOD to DevArtifacts, including how development information is recorded and managed and how AI selects and uses it. Entries follow the original dialogue order. Dates and sequence numbers in folder names refer to intake.
 
@@ -21,3 +21,4 @@ This thread traces proposals, revisions, adoption and application of AOD to DevA
 - [AOD adoption, scope and record preservation](./2026-12-14-01-adoption-and-preservation/INDEX.md) — Adopting all AOD techniques, applying versioning and translation to different kinds of documents, and protecting sensitive values in original records.
 - [Defining Project Situations](./2026-12-14-02-situation-definition/INDEX.md) — From recognizing divergence to naming Situation, defining seven types, separating importance from priority and tracking the first seven entries in DevArtifacts.
 - [Situation navigation, maintenance and identity](./2026-12-14-03-situation-navigation-and-identity/INDEX.md) — Comparing labels across types, using folder paths as headings, separating optional consultation from maintenance, and defining Situation Identity and references to related entries.
+- [Project entry points for people and agents](./2026-12-18-01-project-entry/INDEX.md) — How the root README and agent instructions introduce the project and lead to documentation indexes, with the detailed rules in the documents themselves.

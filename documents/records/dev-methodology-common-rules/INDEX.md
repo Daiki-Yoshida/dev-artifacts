@@ -1,6 +1,6 @@
 # Common methodology rules
 
-- updated_at: 2026-12-18-03-15-47
+- updated_at: 2026-12-18-04-16-29
 
 This thread traces what methodologies should define in common and how SERA informs those decisions.
 
@@ -12,3 +12,4 @@ This thread traces what methodologies should define in common and how SERA infor
 - [Methodology boundaries and relative levels of abstraction](./2026-12-16-01-relative-abstraction/INDEX.md) — Why DevArtifacts preserves concrete practices, how different responsibilities can share one implementation and why a practical methodology can define an abstraction.
 - [Dependencies and practical techniques](./2026-12-18-01-dependencies-and-techniques/INDEX.md) — How a methodology leads to a usable technique, why reliance on several contracts need not imply parentage, and how Docker can serve several techniques.
 - [Methodology scope and practical detail](./2026-12-18-02-scope-and-concreteness/INDEX.md) — How the scope of a responsibility relates to abstraction, what a technique must let a developer do, and the review of AOD and Work.
+- [Reviewing the methodology boundaries](./2026-12-18-03-review-and-relationships/INDEX.md) — The NAL review, the remaining Situations and how containment, implementation and dependency affect inheritance.
