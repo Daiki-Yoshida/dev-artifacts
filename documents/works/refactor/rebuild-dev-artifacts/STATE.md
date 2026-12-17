@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-04-13-02
+- updated_at: 2026-12-18-04-16-56
 
 ## Current position
 
@@ -18,11 +18,11 @@ The [teardown trial](context/development-environment/TEARDOWN.md) verified isola
 
 [All projects adopt PSM](../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存). Git is the sole shared dependency. Techniques that require GitHub declare it individually. The first version of [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker. Adopt it when the project requires an additional project-specific dependency or a persistent change to the host, even if the dependency is already installed. Use Docker examples to check which need each step serves in actual development. The response to Docker being unavailable is deferred. Project commands and CI remain under discussion.
 
-DevArtifacts is trying [AOD-ENTRY](../../../situations/discussion/project-instructions/INDEX.md) with a README and an AGENTS.md that introduce the project and point people and agents to the respective documentation indexes. The technique is a proposal.
+DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ENTRY.md) in the root README and AGENTS.md to introduce the project and direct people and agents to their respective documentation indexes.
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, SV, project instructions and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, SV and the deferred Work announcement question.
 - [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 

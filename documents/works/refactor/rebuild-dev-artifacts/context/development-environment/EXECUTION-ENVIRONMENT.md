@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-03-11-58
+- updated_at: 2026-12-18-04-16-56
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -47,7 +47,7 @@ The operator chooses when to [bring up or take down the whole environment](../..
 
 ## Other questions the author wants to settle
 
-The author also wants to define how projects use `AGENTS.md` and similar AI instructions, what form `README.md` takes, and how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. These examples leave room for other needs. The file formats, the division of responsibilities, and which techniques should cover these operations are open.
+The author also wants to define how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. The adoption conditions for these operations and how much of their implementation to standardize remain open.
 
 ## Project-provided operations under discussion
 
