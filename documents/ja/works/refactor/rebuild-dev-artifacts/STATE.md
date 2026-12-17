@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-03-40-28
+- updated_at: 2026-12-18-03-43-07
 
 ## 現在地
 
@@ -20,7 +20,7 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の論点や要望を見比べ、必要な一件を選べる。
 
-- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、方法論間の関係、DIM、SV、プロジェクトの案内、保留中のWorkの公布を扱う。
+- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIM、SV、プロジェクトの案内、保留中のWorkの公布を扱う。
 - [要望のラベル](../../../situations/INDEX.md#request)は、今後策定するAIの思考に関する方法論で委任をどう扱いたいかを示す。
 - [再構成のコンテキスト](context/INDEX.md)には、これらの主題に関する設計の理由と根拠がある。
 

@@ -1,6 +1,6 @@
 # 開発方法論の実用性と抽象度の関係
 
-- updated_at: 2026-12-18-03-11-58
+- updated_at: 2026-12-18-03-43-07
 
 ## DevArtifactsにとっての重要性
 
@@ -22,6 +22,8 @@
 
 責務の分割・統合は[SCB D5.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)に照らして判断する。[開発環境に関する六つの提案](../development-environment/ENVIRONMENT-OPERATIONS.md)を、それぞれの利用主体が必要とする契約と照らし合わせる。創案者は、プロジェクトの管理対象、変更の保守元、対応する版の辿り方を扱うプロジェクト構造管理方法論（PSM）を採用した。[現在の構成](../development-environment/RESPONSIBILITIES.md)では環境の運用と公開操作をDIMにまとめている。
 
-ある方法論が別の方法論の契約を具体化し、複数の方法論に依存することがある。関係を辿った先には開発者が実践できる技法を用意する。WorkとAODがともにGitを使うように、複数の技法がDockerに依存できる。[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md)の改訂では、依存・具体化・包含を区別することが課題である。
+[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論技法間の関係)では、包含に沿って採用条件・採用依存を継承する。具体化は契約と実践手順を結び、依存は必要な提供元を示す。DIM-DOCKERは親技法の契約を具体化する。WORK-CONTEXTは親技法からAODへの依存を引き継ぎ、文書の保全にはAODの手順を使う。
+
+[依存と技法の対話](../../../../../../records/dev-methodology-common-rules/2026-12-18-01-dependencies-and-techniques/INDEX.md)・[責務と具体性の対話](../../../../../../records/dev-methodology-common-rules/2026-12-18-02-scope-and-concreteness/INDEX.md)
 
 [開発環境の対話](../../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-16-01-docker-environment/DIALOGUE.md)・[方法論の境界をめぐる対話](../../../../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md)（発言10〜20）。

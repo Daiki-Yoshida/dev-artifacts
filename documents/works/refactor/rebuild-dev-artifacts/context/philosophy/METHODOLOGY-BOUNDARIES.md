@@ -1,6 +1,6 @@
 # Practical guidance and relative abstraction in methodologies
 
-- updated_at: 2026-12-18-03-11-58
+- updated_at: 2026-12-18-03-43-07
 
 ## Why this matters to DevArtifacts
 
@@ -22,6 +22,8 @@ Start from each responsibility and the grouping a subject identifies for it. The
 
 [SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six proposed environment practices](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. The author chose Project Structure Management (PSM) to cover what the project manages, where changes belong and how to locate compatible revisions. The [current grouping](../development-environment/RESPONSIBILITIES.md) brings environment operations and public commands together under DIM.
 
-A methodology can implement another methodology’s contract and rely on several others. Follow the chain to a technique a developer can use. Multiple techniques can depend on Docker, just as Work and AOD both use Git. The next [common rules](../../../../../../canon/dev-methodology/METHODOLOGY.md) revision should distinguish dependency, implementation and containment.
+The [common rules](../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論技法間の関係) make adoption conditions and dependencies flow from parent to child through containment. Implementation connects a contract to a procedure. Dependency identifies the provider needed to fulfill it. DIM-DOCKER implements its parent's contract. WORK-CONTEXT inherits its parent's dependency on AOD and uses AOD procedures for preservation.
+
+[Dependencies and techniques](../../../../../records/dev-methodology-common-rules/2026-12-18-01-dependencies-and-techniques/INDEX.md) · [Scope and practical detail](../../../../../records/dev-methodology-common-rules/2026-12-18-02-scope-and-concreteness/INDEX.md)
 
 [Environment discussion](../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-16-01-docker-environment/DIALOGUE.md) · [Discussion of methodology boundaries](../../../../../records/dev-methodology-common-rules/2026-12-16-01-relative-abstraction/DIALOGUE.md) (messages 10–20).

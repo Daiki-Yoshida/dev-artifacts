@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-03-40-28
+- updated_at: 2026-12-18-03-43-07
 
 ## Current position
 
@@ -20,7 +20,7 @@ The [teardown trial](context/development-environment/TEARDOWN.md) verified isola
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, methodology relationships, DIM, SV, project instructions and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, SV, project instructions and the deferred Work announcement question.
 - [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
