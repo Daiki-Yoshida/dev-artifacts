@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-06-23-35
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -14,7 +14,9 @@ The author observes that placing something in the workspace already reflects how
 
 ## Technique name and execution platform
 
-[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) defines how to reproduce an environment, run it alongside others, withdraw it and check the results. [DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) implements these procedures using Docker. PSM identifies the owner and revision of the definition.
+[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) defines how to reproduce an environment, run it alongside others, withdraw it and check the results. Its children cover the center of development ([DIM-CENTER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)) and the Docker implementation ([DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)). PSM identifies the owner and revision of the definition.
+
+The author wants to concentrate development where the project can consistently apply SERA and its methodologies. Platform capabilities and usability can each justify delegating an operation. The author cited Dunlyth’s game editor and Plaru’s use of ADB on Windows with development in WSL. The examples illustrate two ways to keep changes and results tied to the selected target. The project chooses the environments for its own activities.
 
 ## Why the author chose Docker
 

@@ -1,6 +1,6 @@
 # 開発環境の目的と運用
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-06-23-35
 
 創案者は「プロジェクト構造管理方法論」（Project Structure Management、PSM、`project-structure-management`）を採用した。自己包含という性質を持つ構造に、開発対象と、それを開発するための定義や手順を含める。
 
@@ -14,7 +14,9 @@
 
 ## 技法名と実行基盤
 
-環境の再現・共存・撤収とその確認手順を[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)で定め、[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)でDocker固有の操作に具体化する。PSMは環境定義の保守元と版を定める。
+環境の再現・共存・撤収とその確認手順を[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)で定める。子技法は開発活動の中心（[DIM-CENTER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)）とDockerによる実現（[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)）を扱う。PSMは環境定義の保守元と版を定める。
+
+創案者は、SERAと開発方法論を一貫して適用できる環境に開発活動を集約したいと考えている。環境固有の機能と操作性は、それぞれ操作を委ねる理由になる。創案者は、WSLで開発しながらWindows側でDunlythのゲームエディタやPlaruのADBを使う例を挙げた。二例は、変更や実行結果を選択した対象と対応付ける二つの方法を示す。各活動に使う環境はプロジェクトが選ぶ。
 
 ## 創案者がDockerを選んだ理由
 

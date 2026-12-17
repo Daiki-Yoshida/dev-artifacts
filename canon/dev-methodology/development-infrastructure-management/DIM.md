@@ -1,16 +1,16 @@
 # 開発基盤管理方法論
 
-- updated_at: 2026-12-18-05-43-47
+- updated_at: 2026-12-18-06-22-51
 
 **開発基盤管理方法論**（Development Infrastructure Management、仮称 **DIM**、英語名 `development-infrastructure-management`）は、開発主体が必要な活動を行えるように、プロジェクトが提供する環境と、そこで使える操作を一体として構築・維持・運用する方法論である。この環境と操作を提供する仕組みを**開発基盤**と呼ぶ。
 
 プロジェクトが一つの行為を提供すると引き受けたら、利用者はその目的に応じて対象を選び、操作を要求し、結果を確かめられるようにする。内部のサービスの起動順や接続先の組み立ては、基盤を整備する側が引き受ける。EIC「環境を通じた行為の契約と履行」（参照：`dev-philosophy/eic/PHILOSOPHY.md#operations-and-effects`）
 
-環境の構築・運用では、DIM-ENVIRONMENT技法で、何を一つの環境として扱い、何を分離・共有・保持するかを定める。子技法のDIM-DOCKERは、その手順をDockerの資源と操作に対応付ける。
+環境の構築・運用では、DIM-ENVIRONMENT技法で、何を一つの環境として扱い、何を分離・共有・保持するかを定める。子技法のDIM-CENTERは、開発活動の中心をどこに置き、他の環境にどの操作を委ね、結果をどう利用するかを扱う。もう一つの子技法DIM-DOCKERは、環境管理の手順をDockerの資源と操作に対応付ける。
 
 ## 採用条件と採用依存
 
-**DIM-DOCKER技法の採用条件を満たす場合、DIM-ENVIRONMENT技法とその子技法DIM-DOCKERを採用する。** 版と環境定義の対応にはGitとPSM方法論を用いる。ホストに要求する依存や設定変更に基づく判定はDIM-DOCKER技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存`）に従う。
+**現時点では、DIM-ENVIRONMENT技法の採用範囲をDIM-DOCKER技法の採用条件に該当するプロジェクトに限る。該当する場合はDIM-ENVIRONMENT技法と子技法のDIM-CENTER・DIM-DOCKERを採用する。** 版と環境定義の対応にはGitとPSM方法論を用いる。ホストに要求する依存や設定変更に基づく判定はDIM-DOCKER技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存`）に従う。
 
 この範囲を越えるDIM共通の採用条件・採用依存は検討中である。公開操作・Make・CIは技法案として扱い、それぞれの採用範囲を検討する。
 

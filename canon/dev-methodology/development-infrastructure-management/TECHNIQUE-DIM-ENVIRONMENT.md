@@ -1,10 +1,10 @@
 # DIM-ENVIRONMENT技法
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-06-22-51
 
 **DIM-ENVIRONMENT技法は、開発・実行・検証に必要な環境を対象の版から再現し、並行する活動と共存させ、主体が選ぶ時点で一括展開・撤収できるようにする技法である。** 別のホストでも同じ活動ができることと、このプロジェクトを動かしてもホストや他のプロジェクトが従来どおり使えることの両方を確かめる。
 
-採用範囲はDIM方法論（参照：`dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存`）を引き継ぐ。Dockerを使って以下の手順を実現する方法は、子技法のDIM-DOCKER技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md`）に従う。
+採用範囲はDIM方法論（参照：`dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存`）を引き継ぐ。開発活動の中心の確立と他の環境への委譲は子技法のDIM-CENTER技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md`）に従う。Dockerを使って以下の手順を実現する方法は、子技法のDIM-DOCKER技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md`）に従う。
 
 ## 何を一つの実行環境として扱うか
 

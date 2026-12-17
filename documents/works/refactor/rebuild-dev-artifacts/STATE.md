@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-04-16-56
+- updated_at: 2026-12-18-06-23-35
 
 ## Current position
 
@@ -12,7 +12,7 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. SV addresses the evidence needed to assess software behavior.
 
-Review the provisional names and the adoption conditions for DIM beyond Docker, including Make and CI. Check which verification practices belong in SV and which concern providing the operation in DIM.
+[DIM-CENTER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) and DIM-DOCKER share the [current adoption scope of DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存). Review the provisional names and adoption conditions for Make and CI. Check which verification practices belong in SV and which concern providing the operation in DIM.
 
 The [teardown trial](context/development-environment/TEARDOWN.md) verified isolation, data retention and retry on one host. Reproduction on another host and native editor integration remain open.
 

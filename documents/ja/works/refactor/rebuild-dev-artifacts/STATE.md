@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-04-16-56
+- updated_at: 2026-12-18-06-23-35
 
 ## 現在地
 
@@ -12,7 +12,7 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 [現在の責務のまとめ方](context/development-environment/RESPONSIBILITIES.md)から再開する。PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。SVはソフトウェアの振る舞いを評価する根拠を扱う。
 
-仮称と、Make・CIを含むDocker以外のDIMの採用条件を検討する。検証の実践のうちSVで扱う内容と、DIMで操作を提供する際に扱う内容を確かめる。
+[DIM-CENTER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)とDIM-DOCKERは[DIM-ENVIRONMENTの現行の採用範囲](../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存)を共有する。仮称とMake・CIの採用条件を検討する。検証の実践のうちSVで扱う内容と、DIMで操作を提供する際に扱う内容を確かめる。
 
 [撤収の検証](context/development-environment/TEARDOWN.md)では一台のホストで隔離、データの保持、再試行を確認した。別のホストでの再現とネイティブエディタ連携は未確認である。
 
