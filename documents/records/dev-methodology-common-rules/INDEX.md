@@ -1,6 +1,6 @@
 # Common methodology rules
 
-- updated_at: 2026-12-16-03-14-31
+- updated_at: 2026-12-18-03-15-47
 
 This thread traces what methodologies should define in common and how SERA informs those decisions.
 
@@ -10,3 +10,5 @@ This thread traces what methodologies should define in common and how SERA infor
 - [Naming individual development techniques](./2026-12-08-01-technique-naming-convention/INDEX.md) — Adoption of the methodology short name and one-word technique name, with Japanese and English forms and filenames.
 - [Applying the common technique names](./2026-12-08-02-applying-technique-names/INDEX.md) — Application to all nine AOD techniques, the PWS management root technique and the four Work techniques.
 - [Methodology boundaries and relative levels of abstraction](./2026-12-16-01-relative-abstraction/INDEX.md) — Why DevArtifacts preserves concrete practices, how different responsibilities can share one implementation and why a practical methodology can define an abstraction.
+- [Dependencies and practical techniques](./2026-12-18-01-dependencies-and-techniques/INDEX.md) — How a methodology leads to a usable technique, why reliance on several contracts need not imply parentage, and how Docker can serve several techniques.
+- [Methodology scope and practical detail](./2026-12-18-02-scope-and-concreteness/INDEX.md) — How the scope of a responsibility relates to abstraction, what a technique must let a developer do, and the review of AOD and Work.

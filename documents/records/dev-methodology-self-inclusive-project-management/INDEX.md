@@ -1,7 +1,9 @@
 # Self-Inclusive Project Management
 
-- updated_at: 2026-12-16-03-14-31
+- updated_at: 2026-12-18-03-15-47
 
 This thread follows how DevArtifacts defines what a project manages about itself, including its workspace, environment and operations.
 
 - [SIPM adoption and the Docker environment](./2026-12-16-01-docker-environment/INDEX.md) — How SIPM came to depend on Git, when Docker applies, how projects coexist on a host and why the operator chooses when to start or remove the environment.
+- [Project structure and the runtime experiment](./2026-12-18-01-project-structure-and-runtime/INDEX.md) — The move from SIPM to PSM, the Docker teardown trial and the provisional EEM design.
+- [Project structure, development infrastructure and software verification](./2026-12-18-02-structure-infrastructure-and-verification/INDEX.md) — The A–D hypotheses, the possible role of E, and the choice to bring environment and operations together in DIM while distinguishing PSM and SV.
