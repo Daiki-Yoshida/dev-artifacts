@@ -1,10 +1,10 @@
 # Development environment operations under discussion
 
-- updated_at: 2026-12-18-03-11-58
+- updated_at: 2026-12-18-05-44-21
 
 ## Current scope
 
-[DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) covers reproducing the environment for a revision, coexistence on one host and everyday development tools. [On-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand) are agreed capabilities. The operator chooses when to use them.
+[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) covers reproducing the environment for a revision, coexistence on one host and everyday development tools. [On-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand) are agreed capabilities. The operator chooses when to use them.
 
 The discussion used `Setup` for initial provisioning, `Up` for bringing the environment up and `Down` for taking it down while preserving reusable resources. Provisioning procedures are partly drafted. These labels describe effects. Command names and the choice of Make remain open.
 

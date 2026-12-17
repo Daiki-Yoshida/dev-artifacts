@@ -1,6 +1,6 @@
 # Practical guidance and relative abstraction in methodologies
 
-- updated_at: 2026-12-18-03-43-07
+- updated_at: 2026-12-18-05-44-21
 
 ## Why this matters to DevArtifacts
 
@@ -12,7 +12,7 @@ Earlier drafts offered general advice that left the reader unable to act. We ove
 
 [SCB D0.5](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d0-5) locates methodology relative to philosophy. [D1.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-3) allows another grouping between any two levels and different meanings at the same level. The subject, purpose and responsibility determine the boundary. A methodology can give concrete effect to a philosophical principle while defining an abstraction that another methodology or technique uses. The names “philosophy”, “methodology” and “technique” do not set a fixed depth of abstraction.
 
-Consider the operator’s ability to withdraw a whole development environment on demand. This contract makes independence from the host concrete and leaves room for different implementations. The [current Docker practice](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#開発環境を任意のタイミングで一括展開撤収できるようにする) gives a checkable outcome. Even stopped or dynamically created containers belonging to the target disappear from `docker ps -a`, while persistent data and other environments remain available. A useful abstraction tells its consumer what it can rely on. The implementing practice supplies enough detail to achieve that result.
+Consider the operator’s ability to withdraw a whole development environment on demand. This contract makes independence from the host concrete and leaves room for different implementations. The [current Docker practice](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#docker環境の一括撤収を確認する) gives a checkable outcome. Even stopped or dynamically created containers belonging to the target disappear from `docker ps -a`, while persistent data and other environments remain available. A useful abstraction tells its consumer what it can rely on. The implementing practice supplies enough detail to achieve that result.
 
 ## How to resume the design discussion
 

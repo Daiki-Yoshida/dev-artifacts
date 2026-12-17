@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-04-16-56
+- updated_at: 2026-12-18-05-44-21
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -14,7 +14,7 @@ The author observes that placing something in the workspace already reflects how
 
 ## Technique name and execution platform
 
-[DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) specifies Docker for the first version. PSM identifies the owner and revision of the definition. DIM covers building, using and withdrawing the environment.
+[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) defines how to reproduce an environment, run it alongside others, withdraw it and check the results. [DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) implements these procedures using Docker. PSM identifies the owner and revision of the definition.
 
 ## Why the author chose Docker
 
@@ -30,7 +30,7 @@ First review the [proposed Docker workflow](../../../../../../canon/dev-methodol
 
 The author wants a developer to clone the repository on another host and start working independently of the original developer’s memory and machine settings. The project must require no project-specific host dependencies or persistent host changes. Docker, Bash, SSH, Make and tmux are examples of common tools a project may assume are available for operations that use them. Check that the first verification, including setup and diagnostic helpers, can run without the original machine’s settings or caches.
 
-The author gives equal weight to reproducing the environment on another host and [coexisting with other projects on the same host](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#同じホストで複数のプロジェクトを並行して開発できるようにする). A project selects its Java version inside its container, keeps project-created host files under its root and manages scheduled jobs in containers. Making other users guess which project owns a container, volume or network in Docker listings is itself an effect on the shared host. Prefix these names with a recognizable project identifier.
+The author gives equal weight to reproducing the environment on another host and [coexisting with other projects on the same host](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md#同じホストで複数のプロジェクトを並行して開発できるようにする). A project selects its Java version inside its container, keeps project-created host files under its root and manages scheduled jobs in containers. Making other users guess which project owns a container, volume or network in Docker listings is itself an effect on the shared host. Prefix these names with a recognizable project identifier.
 
 The [three recent projects](./DOCKER-BOUNDARIES.md) helped separate execution from storage. The author agreed to check actual effects at the boundary, allow storage choices within it and preserve everyday development features. For example, installation scripts run in Docker while the editor can use a shared `./node_modules/` under the project root for completion and diagnostics. Check both the effects on shared host settings and the editor experience. The storage table gives examples.
 
@@ -40,7 +40,7 @@ We ran two isolated Compose projects on one host using a local Alpine image, sam
 
 ## Starting and taking down an environment on demand
 
-The operator chooses when to [bring up or take down the whole environment](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#開発環境を任意のタイミングで一括展開撤収できるようにする). Keeping it running across sessions avoids repeated startup and teardown costs. Static review identified two implementations.
+The operator chooses when to [bring up or take down the whole environment](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする). Keeping it running across sessions avoids repeated startup and teardown costs. Static review identified two implementations.
 
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) uses the CLI inside `app-dev` to stop local Supabase before removing the Compose runtime.
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) includes the function containers spawned by SAM and helper processes in local AWS teardown. It retains named volumes.

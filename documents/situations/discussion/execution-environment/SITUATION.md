@@ -1,12 +1,12 @@
 # DIM environment scope and isolation
 
-- updated_at: 2026-12-18-03-41-02
+- updated_at: 2026-12-18-05-44-21
 
 ```yaml
 importance: 4
 ```
 
-The author requires [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存) when direct development, execution or verification would require project-specific dependencies or persistent host changes. The wider scope of [DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) is open. Even an existing shell can occupy a shared port or leave a process running. The author deferred other execution platforms.
+The author requires [DIM-DOCKER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存) when direct development, execution or verification would require project-specific dependencies or persistent host changes. The parent technique now covers reproduction, isolation and teardown. Its child specifies the Docker implementation. The adoption scope outside that Docker condition remains open for [DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md). Even an existing shell can occupy a shared port or leave a process running. The author deferred other execution platforms.
 
 PSM assigns ownership and [permitted access](../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md). DIM configures the actual mounts and processes. Check whether changing the mount or container preserves permitted readers, writers and destinations, including the host path reached through a link. [SCB D4.4](../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4) applies when a change internal to one party affects the other's contract. [discussion/project-commands](../project-commands/INDEX.md) covers the caller's authority.
 

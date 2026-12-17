@@ -1,10 +1,10 @@
 # 検討中の開発環境の操作
 
-- updated_at: 2026-12-18-03-11-58
+- updated_at: 2026-12-18-05-44-21
 
 ## 現在の範囲
 
-[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)は、対象の版に対応する環境の再現、同じホストでの共存、日常の開発支援機能を扱う。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)は提供することが決まっている。実行時期は主体が選ぶ。
+[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)は、対象の版に対応する環境の再現、同じホストでの共存、日常の開発支援機能を扱う。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)は提供することが決まっている。実行時期は主体が選ぶ。
 
 議論では、初期構築を `Setup`、一括展開を `Up`、再利用する資源を保持した一括撤収を `Down` と呼んだ。初期構築の手順には一部仕様案がある。これらの呼称は操作の作用を示す。コマンド名やMakeの採用は未決である。
 

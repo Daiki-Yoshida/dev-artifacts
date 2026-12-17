@@ -1,12 +1,12 @@
 # DIMの環境管理の範囲と隔離
 
-- updated_at: 2026-12-18-03-41-02
+- updated_at: 2026-12-18-05-44-21
 
 ```yaml
 importance: 4
 ```
 
-創案者は、開発・実行・検証を直接行うとプロジェクト固有の依存追加やホストへの恒久的変更が必要になる場合に、[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存)の採用を求めている。それ以外の[DIM-ENVIRONMENT](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)の採用範囲は未決である。既存のシェルだけでも共有ポートを占有したり、プロセスを残したりし得る。他の実行基盤の検討は創案者が保留している。
+創案者は、開発・実行・検証を直接行うとプロジェクト固有の依存追加やホストへの恒久的変更が必要になる場合に、[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#採用条件と採用依存)の採用を求めている。再現・隔離・一括撤収の共通手順を親技法に、Docker固有の実現手順を子技法に整理した。Dockerの採用条件を満たさない場合の[DIM-ENVIRONMENT](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)の採用範囲は未決である。既存のシェルだけでも共有ポートを占有したり、プロセスを残したりし得る。他の実行基盤の検討は創案者が保留している。
 
 PSMが保守元と[アクセスを許す範囲](../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md)を定め、DIMが実際のマウントと処理を構成する。マウントやコンテナの変更後も、リンクを経由したホスト側の実際のパスまで含め、読み書きを許された主体と出力先が保たれるかを確かめる。一方の内部変更が他方の契約に影響する場合は[SCB D4.4](../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4)に照らす。操作を依頼する側の権限は[discussion/project-commands](../project-commands/INDEX.md)で扱う。
 

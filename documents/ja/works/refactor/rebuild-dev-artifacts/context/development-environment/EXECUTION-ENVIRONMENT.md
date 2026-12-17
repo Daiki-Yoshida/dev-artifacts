@@ -1,6 +1,6 @@
 # 開発環境の目的と運用
 
-- updated_at: 2026-12-18-04-16-56
+- updated_at: 2026-12-18-05-44-21
 
 創案者は「プロジェクト構造管理方法論」（Project Structure Management、PSM、`project-structure-management`）を採用した。自己包含という性質を持つ構造に、開発対象と、それを開発するための定義や手順を含める。
 
@@ -14,7 +14,7 @@
 
 ## 技法名と実行基盤
 
-[DIM-DOCKER技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)は初版の実行基盤にDockerを指定する。PSMは環境定義の保守元と版を定める。DIMは環境の構築・利用・撤収を扱う。
+環境の再現・共存・撤収とその確認手順を[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)で定め、[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)でDocker固有の操作に具体化する。PSMは環境定義の保守元と版を定める。
 
 ## 創案者がDockerを選んだ理由
 
@@ -30,7 +30,7 @@
 
 創案者が求めるのは、別のホストにリポジトリをcloneした人が、元の開発者の記憶やマシン固有の設定に頼らず開発を始められることである。ホストにプロジェクト固有の依存や恒久的な変更を求めない。Docker、Bash、SSH、Make、tmuxは、必要な操作で利用できると想定してよい共通ツールの例である。準備や診断の補助スクリプトも含めて、元のマシンの設定やキャッシュがなくても初回の検証まで進められるかを確認する。
 
-創案者は、別のホストで再現できることと、[同じホストで他のプロジェクトと共存できること](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#同じホストで複数のプロジェクトを並行して開発できるようにする)を同じ重さで求めている。プロジェクトはJavaの版を自分のコンテナ内で選び、ホストに作成するファイルをプロジェクトルート内に収め、定期処理もコンテナの管理下に置く。Dockerの一覧でコンテナ、ボリューム、ネットワークの帰属が見分けられないこと自体が、ホストを使う他の主体への影響となる。そこでプロジェクトを識別できる接頭辞を付ける。
+創案者は、別のホストで再現できることと、[同じホストで他のプロジェクトと共存できること](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md#同じホストで複数のプロジェクトを並行して開発できるようにする)を同じ重さで求めている。プロジェクトはJavaの版を自分のコンテナ内で選び、ホストに作成するファイルをプロジェクトルート内に収め、定期処理もコンテナの管理下に置く。Dockerの一覧でコンテナ、ボリューム、ネットワークの帰属が見分けられないこと自体が、ホストを使う他の主体への影響となる。そこでプロジェクトを識別できる接頭辞を付ける。
 
 [最近の3プロジェクト](./DOCKER-BOUNDARIES.md)を調べ、処理の実行場所とデータの保存先を分けて検討した。著者は、管理境界を実際の作用で確かめ、その内側で配置を自由に選び、日常の開発支援機能を維持することに合意した。たとえば、依存の導入スクリプトはDockerで実行し、エディタの補完とエラー表示のためにプロジェクトルート配下の `./node_modules/` を共有できる。確認するのはホストの共通設定への影響とエディタでの使い勝手の両方である。保存先の表は配置例を示す。
 
@@ -40,7 +40,7 @@
 
 ## 必要なときに環境を展開・撤収する
 
-[一括展開・撤収](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#開発環境を任意のタイミングで一括展開撤収できるようにする)の実行時期は主体が決める。展開と撤収を毎回繰り返す負担を避け、複数のセッションにわたって同じ環境を使い続けられるようにする。静的調査では二つの実装を確認した。
+[一括展開・撤収](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md#開発環境を任意のタイミングで一括展開撤収できるようにする)の実行時期は主体が決める。展開と撤収を毎回繰り返す負担を避け、複数のセッションにわたって同じ環境を使い続けられるようにする。静的調査では二つの実装を確認した。
 
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) では、`app-dev` 内のCLIでローカルのSupabaseを止めてから、Composeの稼働環境を撤去する。
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) では、ローカルAWS環境の撤収に、SAMが動的に生成した関数コンテナと補助処理も含める。名前付きボリュームは保持する。
