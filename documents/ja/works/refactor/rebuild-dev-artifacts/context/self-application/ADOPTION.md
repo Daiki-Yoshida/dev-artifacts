@@ -1,6 +1,6 @@
 # WorkとAODの採用の見直し
 
-- updated_at: 2026-12-16-19-21-17
+- updated_at: 2026-12-18-09-05-08
 
 ## 確定した範囲
 
@@ -34,4 +34,4 @@
 
 ## 依存先の規則の適用
 
-[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)は対象環境の権限に従う。必須の依存先を利用できない場合、所定の代替手順があればそれに従う。なければ制約と履行できない契約の範囲を明示する。[実行環境に関する議論](../../../../../situations/discussion/execution-environment/INDEX.md)では、Dockerやプロジェクトが提供する環境での扱いを追っている。
+[共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存)は対象環境の権限に従う。必須の依存先を利用できない場合、所定の代替手順があればそれに従う。なければ制約と履行できない契約の範囲を明示する。[DIMの採用条件](../../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存)に、Dockerを使う環境管理の適用範囲を示す。

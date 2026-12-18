@@ -1,24 +1,20 @@
-# 検討中の開発環境の操作
+# 開発環境の運用に関する決定
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-07-23-21
 
-## 現在の範囲
+[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)が環境に求める状態を定め、[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)がDockerでの実現方法を示す。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)の実行時期は主体が選ぶ。複数のセッションにわたって環境を稼働させる場合も、再開時に対象を照合できるようにする。
 
-[DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)は、対象の版に対応する環境の再現、同じホストでの共存、日常の開発支援機能を扱う。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)は提供することが決まっている。実行時期は主体が選ぶ。
+## 六つの運用上の判断
 
-議論では、初期構築を `Setup`、一括展開を `Up`、再利用する資源を保持した一括撤収を `Down` と呼んだ。初期構築の手順には一部仕様案がある。これらの呼称は操作の作用を示す。コマンド名やMakeの採用は未決である。
-
-## 未決の六つの提案
-
-| 候補 | 操作の案 |
+| 対象 | 決定と根拠 |
 | --- | --- |
-| 状態把握・診断 | `Status` で実際のサービス、バージョン、ポート、マウントを示す。`Diagnose` で障害や対象の版の環境定義との乖離を特定する。[foodcome-fomacの状態表示](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/status.sh#L5-L56) |
-| 更新・追従 | `Update` でイメージ、依存関係、サービス定義の変更を既存環境へ反映する。 |
-| 復旧・再構築 | `Recover` で永続データを保持しながら、中断した初期構築を再試行するか、問題がある部分を再構築する。 |
-| 操作前の状態の保全 | 一時的な操作では、既に稼働していたサービスを維持し、その操作のために起動した資源を解放する。[money-miraでのワーカー起動](./DOCKER-PRACTICES.md#実行場所と残るファイル) |
-| 外部資源の利用 | 操作に必要な機器、ディスプレイ、共有データを接続する。入力が存在しない場合や書き込み可能な場合は、所有元への作用を確認する。[GUIと共有モデル](./DOCKER-BOUNDARIES.md#実際に境界を越えるもの) |
-| 不要資源の整理 | `Clean` は対象環境に帰属する不要なイメージ、キャッシュ、ボリューム、ログを扱う。削除は通常の撤収とは別に判断する。 |
+| 状態把握 | 環境を変更せずに稼働状態や実際の接続先を確認できることを環境管理に含める。原因究明の方法は問題に応じて選ぶ。[foodcome-fomacの状態表示](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/status.sh#L5-L56) |
+| 更新 | 対象の版の環境定義を反映し、実際に動く版を確かめる既存の手順を使う。 |
+| 復旧 | 構築・更新・撤収の中断後も、完了した処理と残存資源を特定し、データを保全しながら必要な範囲を再実行できるようにする。 |
+| 一時利用 | 操作前の状態から、稼働を維持するもの、停止状態に戻すもの、実行後に解放するものを区別する。[money-miraでのワーカー起動](./DOCKER-PRACTICES.md#実行場所と残るファイル) |
+| 外部資源 | [DIM-CENTER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)が他の環境への委譲を扱う。DIM-ENVIRONMENTは構築時と共有に影響する変更時に、実際の利用主体と作用先を共有元の許可と照合する。[GUIと共有モデル](./DOCKER-BOUNDARIES.md#実際に境界を越えるもの) |
+| 保全と解放 | 帰属不明の資源を保全し、未確認の範囲を示す。保持の目的を終えたデータの削除は通常の撤収と分ける。[撤収の検証](./TEARDOWN.md) |
 
-## 未決の設計上の論点
+## 公開操作の検討範囲
 
-各実践について、[DIM-ENVIRONMENT技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)が求める結果、Dockerでの実現、利用者に提供する操作を区別する。一貫して同じ対象を操作できるかを確認する。
+各操作をどの入口で提供するか、誰が追加できるか、MakeやCIをどこで使うかは[公開操作とCIの議論](../../../../../situations/discussion/project-commands/INDEX.md)で扱う。

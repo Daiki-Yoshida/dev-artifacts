@@ -1,24 +1,20 @@
-# Development environment operations under discussion
+# Development environment operations
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-07-23-21
 
-## Current scope
+[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) defines the required environment state. [DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) shows how to achieve it with Docker. The operator chooses when to use [on-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand). A running environment can span sessions, so a returning operator needs to identify the actual target.
 
-[DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) covers reproducing the environment for a revision, coexistence on one host and everyday development tools. [On-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand) are agreed capabilities. The operator chooses when to use them.
+## Six operating decisions
 
-The discussion used `Setup` for initial provisioning, `Up` for bringing the environment up and `Down` for taking it down while preserving reusable resources. Provisioning procedures are partly drafted. These labels describe effects. Command names and the choice of Make remain open.
-
-## Six proposals awaiting a decision
-
-| Candidate | Proposed behavior |
+| Scope | Decision and rationale |
 | --- | --- |
-| Inspect and diagnose | `Status` shows actual services, versions, ports and mounts. `Diagnose` identifies failures and differences from the selected revision’s definition. [foodcome-fomac status script](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/status.sh#L5-L56) |
-| Apply changes | `Update` brings an existing environment into line with a changed image, dependency or service definition. |
-| Recover | `Recover` retries interrupted provisioning or rebuilds the affected component while preserving persistent data. |
-| Preserve prior state | A temporary operation leaves a pre-existing service running and releases resources it started for its own use. [Worker startup in money-mira](./DOCKER-PRACTICES.md#execution-and-retained-files) |
-| Access external resources | Connect the devices, displays or shared datasets needed for an operation. Check the effect on the owner when an input is missing or writable. [GUI and shared models](./DOCKER-BOUNDARIES.md#what-crosses-each-boundary) |
-| Release unused resources | `Clean` targets unused images, caches, volumes or logs belonging to the selected environment. Deletion requires a separate decision from routine teardown. |
+| Inspection | Environment management includes checking the running services and actual connections without changing the environment. Choose how to investigate a failure according to the problem. [foodcome-fomac status script](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/status.sh#L5-L56) |
+| Updates | Use the existing procedure to apply the selected revision’s definition and check the version actually running. |
+| Recovery | After interrupted setup, updates or teardown, identify completed steps and remaining resources. Preserve data while retrying the affected part. |
+| Temporary use | Use the initial state to determine what stays running, what returns to a stopped state and what the run releases. [Worker startup in money-mira](./DOCKER-PRACTICES.md#execution-and-retained-files) |
+| External resources | [DIM-CENTER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) covers delegation to other environments. At setup and after changes affecting shared access, DIM-ENVIRONMENT checks actual users and destinations against the owner’s permissions. [GUI and shared models](./DOCKER-BOUNDARIES.md#what-crosses-each-boundary) |
+| Retention and release | Preserve resources of uncertain ownership and report what remains unverified. Separate deletion of data whose retention purpose has ended from routine teardown. [Teardown trial](./TEARDOWN.md) |
 
-## Open design question
+## Public operations under discussion
 
-For each practice, separate the effect required of [DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md), its Docker implementation and the operation offered to callers. Check whether the same target can be used throughout.
+[Commands and CI](../../../../../situations/discussion/project-commands/INDEX.md) covers which entry points to provide, who may add them and when to use Make or CI.

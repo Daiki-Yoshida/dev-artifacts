@@ -1,5 +1,5 @@
 # DIM commands and CI
 
-- updated_at: 2026-12-18-03-40-28
+- updated_at: 2026-12-18-06-33-28
 
-- [DIM commands and CI](./SITUATION.md) — How the proposed entry points relate to shared checks, the authority to request signing and the addition of commands.
+- [DIM commands and CI](./SITUATION.md) — How a project exposes operations to people, agents and CI, when Make is required and who may request or add operations.

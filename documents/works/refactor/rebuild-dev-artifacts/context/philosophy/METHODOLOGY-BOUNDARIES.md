@@ -1,6 +1,6 @@
 # Practical guidance and relative abstraction in methodologies
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-07-23-21
 
 ## Why this matters to DevArtifacts
 
@@ -20,7 +20,7 @@ Start from each responsibility and the grouping a subject identifies for it. The
 
 [SCB D4.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4) records the author’s decision. When a change by a provider fulfilling its contract impairs or could impair the dependent party’s performance, there are grounds to reconsider the definitions, contracts, boundaries and dependencies. Whether redefining boundaries can resolve every interaction remains unproven. Distinguish expected mutual effects from dependence on internal details. Where the same implementation must serve multiple uses, consider the common contract in [SCB D4.3](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3) and [EIC on independence and interference](../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉). Whether an interface can express that contract is a hypothesis to test.
 
-[SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six proposed environment practices](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. The author chose Project Structure Management (PSM) to cover what the project manages, where changes belong and how to locate compatible revisions. The [current grouping](../development-environment/RESPONSIBILITIES.md) brings environment operations and public commands together under DIM.
+[SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) guides the decision to separate or combine responsibilities. Compare the [six environment operations decisions](../development-environment/ENVIRONMENT-OPERATIONS.md) against the contracts their users need. The author chose Project Structure Management (PSM) to cover what the project manages, where changes belong and how to locate compatible revisions. The [current grouping](../development-environment/RESPONSIBILITIES.md) brings environment operations and public commands together under DIM.
 
 The [common rules](../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論技法間の関係) make adoption conditions and dependencies flow from parent to child through containment. Implementation connects a contract to a procedure. Dependency identifies the provider needed to fulfill it. DIM-DOCKER implements its parent's contract. WORK-CONTEXT inherits its parent's dependency on AOD and uses AOD procedures for preservation.
 

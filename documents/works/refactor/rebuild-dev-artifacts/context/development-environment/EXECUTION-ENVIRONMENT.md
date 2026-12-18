@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-06-23-35
+- updated_at: 2026-12-18-09-05-08
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -26,7 +26,11 @@ The author wants developers to retrieve the environment definition that correspo
 
 The author estimates that roughly 90% of development takes place in WSL. Another 9% involves Windows, with builds and most other work still in WSL and native tools such as game editors on Windows. The remaining 1% includes restricted environments where delivering an artifact built in WSL may suffice. These estimates explain the design context.
 
-First review the [proposed Docker workflow](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順仕様案) against actual development and identify the need behind each operation. For example, rebuilding the same revision in a fresh environment can expose reliance on manual changes to the previous machine. Passing output to a Windows editor tests whether native operations can coexist with a shared build environment. Use the resulting requirements to evaluate other execution platforms later.
+The author adopted the [Docker development procedure](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md#dockerを使った開発手順). DIM-CENTER guides the division of operations. Operators choose independently when to start and withdraw an environment. Each project checks reproducibility, isolation, retention and complete teardown using its own resources. These outcomes can guide evaluation of other execution platforms later.
+
+For this rebuild, the adoption review covered consistency across techniques, document references and the Compose configuration example. Reproduction on another host, Windows editor, ADB and debugger integration, and teardown of workers created by a real tool were outside this review. See the [environment operations decisions](./ENVIRONMENT-OPERATIONS.md) and [single-host teardown trial](./TEARDOWN.md) for the rationale and scope of testing.
+
+[Scope discussion, messages 8–13](../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-18-02-structure-infrastructure-and-verification/DIALOGUE.md) · [Docker implementation discussion](../../../../../records/dev-methodology-self-inclusive-project-management/2026-12-18-03-environment-and-docker/DIALOGUE.md)
 
 ## Host dependencies and data placement
 
@@ -38,7 +42,7 @@ The [three recent projects](./DOCKER-BOUNDARIES.md) helped separate execution fr
 
 We rendered the map conversion example with `docker compose config`. The volume and network names differed between `maple-game` and `maple-game-save-test`. Both outputs resolved to `./tmp/map-preview/` in the same checkout. Assigning a separate output per run produced distinct paths. We also tested the mounts at runtime.
 
-We ran two isolated Compose projects on one host using a local Alpine image, sample data and the example’s three mounts. The input rejected writes. After we prepared the volume for the container user, that user could write a marker and generate output that the host user could edit, delete and regenerate through the container. The marker survived container replacement. Removing the first environment and its volume left the second running with its data intact. Both host outputs remained. We removed the test resources and temporary files. A fresh clone on another host and integration with the Windows editor still need verification.
+We ran two isolated Compose projects on one host using a local Alpine image, sample data and the example’s three mounts. The input rejected writes. After we prepared the volume for the container user, that user could write a marker and generate output that the host user could edit, delete and regenerate through the container. The marker survived container replacement. Removing the first environment and its volume left the second running with its data intact. Both host outputs remained. We removed the test resources and temporary files.
 
 ## Starting and taking down an environment on demand
 
@@ -49,7 +53,7 @@ The operator chooses when to [bring up or take down the whole environment](../..
 
 ## Other questions the author wants to settle
 
-The author also wants to define how Make and the implementations in `scripts/` work together. CI and the management of environment resources are further examples. The adoption conditions for these operations and how much of their implementation to standardize remain open.
+[Commands and CI](../../../../../situations/discussion/project-commands/INDEX.md) covers how Make calls implementations in `scripts/`, when to adopt public operations and CI, and which steps to standardize.
 
 ## Project-provided operations under discussion
 

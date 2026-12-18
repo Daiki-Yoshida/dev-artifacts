@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-06-23-35
+- updated_at: 2026-12-18-09-05-08
 
 ## 現在地
 
@@ -14,9 +14,9 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 [DIM-CENTER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)とDIM-DOCKERは[DIM-ENVIRONMENTの現行の採用範囲](../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存)を共有する。仮称とMake・CIの採用条件を検討する。検証の実践のうちSVで扱う内容と、DIMで操作を提供する際に扱う内容を確かめる。
 
-[撤収の検証](context/development-environment/TEARDOWN.md)では一台のホストで隔離、データの保持、再試行を確認した。別のホストでの再現とネイティブエディタ連携は未確認である。
+[DIM-DOCKERの開発手順](context/development-environment/EXECUTION-ENVIRONMENT.md)は、親技法・DIM-CENTERとの整合性、参照とComposeの構成例を確認し、正式採用した。[一台のホストでの撤収検証](context/development-environment/TEARDOWN.md)では隔離、データの保持、再試行を確認した。
 
-[すべてのプロジェクトでPSMを採用する](../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存)。共通の採用依存はGitのみで、GitHubを必要とする技法が個別に依存を明記する。[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)の初版ではDockerを指定した。採用条件は、ホストにプロジェクト固有の依存関係の追加または恒久的な変更を要するかで決まる。依存先が導入済みでも判定は同じである。Dockerでの実践例を使って各手順が満たす要求を確かめる。Dockerを利用できない場合の検討は保留する。公開コマンドとCIも引き続き検討する。
+[すべてのプロジェクトでPSMを採用する](../../../../../canon/dev-methodology/project-structure-management/PSM.md#採用条件と採用依存)。共通の採用依存はGitのみで、GitHubを必要とする技法が個別に依存を明記する。[DIM-DOCKER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)の初版ではDockerを指定した。採用条件は、ホストにプロジェクト固有の依存関係の追加または恒久的な変更を要するかで決まる。依存先が導入済みでも判定は同じである。Dockerを利用できない場合の検討は保留する。公開コマンドとCIも引き続き検討する。
 
 DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ENTRY.md)に従い、ルートのREADMEとAGENTS.mdでプロジェクトの全体像を示し、人とエージェントをそれぞれの文書の索引へ案内する。
 

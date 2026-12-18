@@ -1,6 +1,6 @@
 # Responsibilities in project development
 
-- updated_at: 2026-12-18-03-13-01
+- updated_at: 2026-12-18-07-23-21
 
 ## Author’s direction
 
@@ -28,7 +28,7 @@ A and B can concern the same resource. A project can maintain a definition while
 ## Cases to test
 
 - **Scope.** A script using only existing host tools could occupy a shared port or leave a process running. Check whether the current adoption condition for Docker covers all the effects B should govern.
-- **Correspondence.** In a [parallel Work evaluation](./EARLIER-PRACTICES.md), startup and stop used different settings. Isolation passed and teardown failed review. Compare the [teardown trial](./TEARDOWN.md) and [open operational proposals](./ENVIRONMENT-OPERATIONS.md). Ask who keeps the intended target, actual resources and observed result aligned.
+- **Correspondence.** In a [parallel Work evaluation](./EARLIER-PRACTICES.md), startup and stop used different settings. Isolation passed and teardown failed review. Compare the [teardown trial](./TEARDOWN.md) and [environment operations decisions](./ENVIRONMENT-OPERATIONS.md). Ask who keeps the intended target, actual resources and observed result aligned.
 - **Practical grouping.** For both a Docker user and a developer setting up the whole project, identify which steps need a single contract and which need to be found together. Apply [SCB D5.4](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4) and [D5.5](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-5) at each level.
 
 ## Threshold for changing SERA

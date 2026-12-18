@@ -1,6 +1,6 @@
 # Work and AOD adoption review
 
-- updated_at: 2026-12-16-19-21-17
+- updated_at: 2026-12-18-09-05-08
 
 ## Established scope
 
@@ -34,4 +34,4 @@ If a project restricts writes to its shared repository, retain the records in an
 
 ## Applying the dependency rules
 
-The [common rules](../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) use the permissions of the target environment. When a required dependency is unavailable, follow a designated alternative if one exists. Otherwise identify the constraint and the part of the contract that cannot be fulfilled. The [execution environment discussion](../../../../../situations/discussion/execution-environment/INDEX.md) tracks what this means for Docker and the environment a project provides.
+The [common rules](../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論と技法の採用条件採用依存) use the permissions of the target environment. When a required dependency is unavailable, follow a designated alternative if one exists. Otherwise identify the constraint and the part of the contract that cannot be fulfilled. [DIM adoption conditions](../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存) define when Docker-based environment management applies.

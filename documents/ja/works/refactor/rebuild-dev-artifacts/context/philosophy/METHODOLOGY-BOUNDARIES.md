@@ -1,6 +1,6 @@
 # 開発方法論の実用性と抽象度の関係
 
-- updated_at: 2026-12-18-05-44-21
+- updated_at: 2026-12-18-07-23-21
 
 ## DevArtifactsにとっての重要性
 
@@ -20,7 +20,7 @@
 
 [SCB D4.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-4)に、創案者が採用した判断指針を記した。依存先が契約を履行していても、その変化によって依存する側の履行が阻害される、または阻害され得ると認識したときは、定義・契約・境界・依存関係を再検討する根拠がある。境界の見直しであらゆる干渉を解消できるかは未確定である。契約に織り込んだ相互作用と、内部事情への依存を区別する。同じ実態の共有が必要なら、[SCB D4.3](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d4-3)と[EICの独立と相互干渉](../../../../../../../canon/dev-philosophy/eic/PHILOSOPHY.md#独立と相互干渉)にある共通契約を検討する。インターフェイスの考え方でこの契約を表現できるかは検証を要する。
 
-責務の分割・統合は[SCB D5.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)に照らして判断する。[開発環境に関する六つの提案](../development-environment/ENVIRONMENT-OPERATIONS.md)を、それぞれの利用主体が必要とする契約と照らし合わせる。創案者は、プロジェクトの管理対象、変更の保守元、対応する版の辿り方を扱うプロジェクト構造管理方法論（PSM）を採用した。[現在の構成](../development-environment/RESPONSIBILITIES.md)では環境の運用と公開操作をDIMにまとめている。
+責務の分割・統合は[SCB D5.4](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d5-4)に照らして判断する。[環境運用に関する六つの決定](../development-environment/ENVIRONMENT-OPERATIONS.md)を、それぞれの利用主体が必要とする契約と照らし合わせる。創案者は、プロジェクトの管理対象、変更の保守元、対応する版の辿り方を扱うプロジェクト構造管理方法論（PSM）を採用した。[現在の構成](../development-environment/RESPONSIBILITIES.md)では環境の運用と公開操作をDIMにまとめている。
 
 [共通規則](../../../../../../../canon/dev-methodology/METHODOLOGY.md#方法論技法間の関係)では、包含に沿って採用条件・採用依存を継承する。具体化は契約と実践手順を結び、依存は必要な提供元を示す。DIM-DOCKERは親技法の契約を具体化する。WORK-CONTEXTは親技法からAODへの依存を引き継ぎ、文書の保全にはAODの手順を使う。
 

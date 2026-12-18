@@ -1,14 +1,13 @@
 # Project Situations
 
-- updated_at: 2026-12-18-06-23-35
+- updated_at: 2026-12-18-09-05-55
 
 These are the situations DevArtifacts currently tracks, grouped by type. The value in brackets gives the importance of each situation. Open an entry for its scope, evidence and related Work.
 
 ## ./discussion/
 
 - [First distribution scope](./discussion/first-pack-scope/INDEX.md) — [4] Selection is deferred until the methodologies are developed enough to assess gaps in what the recipient AI can do.
-- [DIM environment scope and isolation](./discussion/execution-environment/INDEX.md) — [4] Environment management currently follows the Docker adoption condition. Checks on shared access and resource cleanup remain open.
-- [DIM commands and CI](./discussion/project-commands/INDEX.md) — [4] The Make and CI proposals leave adoption, automated checks and approval of new operations open.
+- [DIM commands and CI](./discussion/project-commands/INDEX.md) — [4] Which operations to expose, who may add them, when Make and CI are required and which checks to automate remain open.
 - [Software verification scope](./discussion/software-verification/INDEX.md) — [4] SV and its four techniques are proposals. Their adoption conditions, dependencies and coverage remain open.
 - [Work announcements without GitHub Issues](./discussion/work-announcement-channels/INDEX.md) — [unknown] The author deferred the choice of a channel when a Work needs to be announced and GitHub Issues cannot be used.
 
