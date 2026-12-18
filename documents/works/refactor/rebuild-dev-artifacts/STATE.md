@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-23-01-52
+- updated_at: 2026-12-18-23-11-56
 
 ## Current position
 
@@ -10,13 +10,13 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 ## Current discussion
 
-Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../situations/discussion/dtv-scope/INDEX.md). It covers testing and verification across development domains.
+Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md). It covers testing and verification across development domains.
 
 [DIM-CENTER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) and DIM-DOCKER share the [current adoption scope of DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存). The first version requires DIM-PROCEDURE and DIM-MAKE wherever Make can be used. The author deferred [CI guidance](../../../situations/discussion/continuous-integration/INDEX.md).
 
 DTV has three cross-domain techniques for test design and maintenance ([DTV-TEST](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-TEST.md)), reproducible conditions ([DTV-FIXTURE](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-FIXTURE.md)) and checks after changes ([DTV-REGRESSION](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-REGRESSION.md)). [DTV-SOFTWARE](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-SOFTWARE.md) draws on them as each operation requires, covering test code, data isolation, automated regression tests and static checks. The verifier uses SERA and the contract to [choose a method and assess whether the evidence suffices](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#検証方法と根拠の判断), following applicable techniques within their scope.
 
-The person or agent doing the work decides when and how much to test and verify [within the development cycle](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#開発サイクルにテストと検証を組み込む). Adoption conditions and dependencies for DTV and its techniques remain open.
+The person or agent doing the work decides when and how much to test and verify [within the development cycle](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#開発サイクルにテストと検証を組み込む). The author made [DTV and its three cross-domain techniques mandatory for all projects](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#採用条件と採用依存). Projects that develop or maintain software must also adopt DTV-SOFTWARE. DTV has no common dependencies and the techniques add none at adoption.
 
 The [DIM-DOCKER procedure](context/development-environment/EXECUTION-ENVIRONMENT.md) was adopted after checking consistency with DIM-ENVIRONMENT and DIM-CENTER, document references and the Compose configuration example. The [single-host teardown trial](context/development-environment/TEARDOWN.md) verified isolation, data retention and retry.
 
@@ -26,7 +26,7 @@ DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-docu
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, DTV and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, CI in DIM and the deferred Work announcement question.
 - [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 

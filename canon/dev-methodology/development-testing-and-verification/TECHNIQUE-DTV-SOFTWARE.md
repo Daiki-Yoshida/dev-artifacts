@@ -1,8 +1,12 @@
 # DTV-SOFTWARE技法
 
-- updated_at: 2026-12-18-23-01-47
+- updated_at: 2026-12-18-23-11-56
 
 **DTV-SOFTWARE技法は、ソフトウェアのテストと検証を、テストコード、入力データ、実行や静的検査の仕組みによって実現する技法である。**
+
+## 採用条件と適用範囲
+
+開発・保守するソフトウェアを管理対象に含むプロジェクトで採用し、そのソフトウェアのテスト・検証に適用する。製品本体のほか、プロジェクトが保守する開発用ツールや補助スクリプトも含む。DTV方法論の採用条件と採用依存（参照：`dev-methodology/development-testing-and-verification/DTV.md#採用条件と採用依存`）
 
 テストをコードで実現するときはDTV-TEST技法（参照：`dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-TEST.md`）に沿って、観測する振る舞いとテスト自身の責務を定める。前提条件の再現や変更後の再検証を伴う場合には、以下の該当する操作でそれぞれの技法を利用する。
 

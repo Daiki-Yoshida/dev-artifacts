@@ -1,6 +1,6 @@
 # Responsibilities in project development
 
-- updated_at: 2026-12-18-14-52-03
+- updated_at: 2026-12-18-23-11-56
 
 ## Author’s direction
 
@@ -12,7 +12,7 @@ Start from the need each responsibility serves. The author wants both independen
 - **B + C → [DIM](../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md).** A developer can select a target and perform an operation without reconstructing its environment. Startup, use and teardown must select the same target. The environment and command techniques can each have a concrete child, Docker and Make respectively. CI automates a provided operation.
 - **D → [DTV](../../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md).** The author chose one methodology for testing and verification across domains. Tests can reveal unfamiliar behavior, and verification can use existing observations. For DevArtifacts, invocation records can show whether an AI followed the distributed instructions. For a game, saved items can show whether a data conversion preserved inventory. DIM provides the operations used in these checks.
 
-The author supported this balance. DIM takes responsibility for making the selected environment and operations work together, including the path from checkout to a usable check. This addresses the practical need behind E. A separate methodology coordinating all four would need a further responsibility of its own. DIM remains a working name. The existing Docker adoption rule stands. Broader adoption conditions, the scope of the proposed techniques and the distribution remain open.
+The author supported this balance. DIM takes responsibility for making the selected environment and operations work together, including the path from checkout to a usable check. This addresses the practical need behind E. A separate methodology coordinating all four would need a further responsibility of its own. DIM remains a working name. The existing Docker adoption rule stands. The author settled [DTV adoption](../../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#採用条件と採用依存). The scope of the first distribution remains open.
 
 ## Working hypotheses
 

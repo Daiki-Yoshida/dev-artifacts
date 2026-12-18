@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-23-01-47
+- updated_at: 2026-12-18-23-11-56
 
 ## 現在地
 
@@ -10,13 +10,13 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 ## 現在の議論
 
-[現在の責務のまとめ方](context/development-environment/RESPONSIBILITIES.md)から再開する。PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../situations/discussion/dtv-scope/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
+[現在の責務のまとめ方](context/development-environment/RESPONSIBILITIES.md)から再開する。PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
 
 [DIM-CENTER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)とDIM-DOCKERは[DIM-ENVIRONMENTの現行の採用範囲](../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存)を共有する。初版ではMakeを利用できる環境でDIM-PROCEDUREとDIM-MAKEをともに必須とする。創案者は[CI技法の検討](../../../situations/discussion/continuous-integration/INDEX.md)を保留した。
 
 DTV直下の汎用技法は、テスト自身を設計・保守する[DTV-TEST](../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-TEST.md)、前提条件を再現する[DTV-FIXTURE](../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-FIXTURE.md)、変更後も維持する契約を再検証する[DTV-REGRESSION](../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-REGRESSION.md)である。[DTV-SOFTWARE](../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-SOFTWARE.md)は操作に応じて三技法を利用し、テストコード、データの隔離、自動回帰テストと静的検査を扱う。主体がSERAと対象の契約に照らして[検証方法と根拠の十分性を判断する](../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#検証方法と根拠の判断)。該当する技法が定める範囲ではその手順に従う。
 
-テストと検証を[開発サイクルに組み込み](../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#開発サイクルにテストと検証を組み込む)、実施の契機と範囲は主体が判断する。DTVと各技法の採用条件・採用依存は未決である。
+テストと検証を[開発サイクルに組み込み](../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#開発サイクルにテストと検証を組み込む)、実施の契機と範囲は主体が判断する。創案者は、[DTVと汎用三技法をすべてのプロジェクトで必須](../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#採用条件と採用依存)とし、ソフトウェアを開発・保守する場合はDTV-SOFTWAREも必須とした。共通の採用依存も各技法固有の追加依存もない。
 
 [DIM-DOCKERの開発手順](context/development-environment/EXECUTION-ENVIRONMENT.md)は、親技法・DIM-CENTERとの整合性、参照とComposeの構成例を確認し、正式採用した。[一台のホストでの撤収検証](context/development-environment/TEARDOWN.md)では隔離、データの保持、再試行を確認した。
 
@@ -26,7 +26,7 @@ DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-d
 
 ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の論点や要望を見比べ、必要な一件を選べる。
 
-- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIM、DTV、保留中のWorkの公布を扱う。
+- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIMのCI、保留中のWorkの公布を扱う。
 - [要望のラベル](../../../situations/INDEX.md#request)は、今後策定するAIの思考に関する方法論で委任をどう扱いたいかを示す。
 - [再構成のコンテキスト](context/INDEX.md)には、これらの主題に関する設計の理由と根拠がある。
 
