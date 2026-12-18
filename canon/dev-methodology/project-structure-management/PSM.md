@@ -1,6 +1,6 @@
 # プロジェクト構造管理方法論
 
-- updated_at: 2026-12-18-03-08-43
+- updated_at: 2026-12-18-14-51-21
 
 **プロジェクト構造管理方法論**（Project Structure Management、略称 **PSM**、英語名 `project-structure-management`）は、プロジェクトが何を管理し、各対象をどこで保守し、どう組み合わせるかを定め、その関係をリポジトリ・フォルダ・ファイルの構成に表して維持する方法論である。
 
@@ -28,4 +28,4 @@
 
 同じ `compose.yaml` についても、構造を定めるときは、どのリポジトリがそのファイルを保守し、どの実装・テストと組み合わせるかを扱う。秘密情報を渡すときは、実値の保管場所、利用を許す主体と操作をPSM-SECRETS技法（参照：`dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md`）で確認する。
 
-取得した組み合わせを実際に使える状態にし、開発主体に操作を提供する手順は開発基盤管理方法論（参照：`dev-methodology/development-infrastructure-management/DIM.md`）で扱う。検証する振る舞いとその結果を評価する方法はソフトウェア検証方法論の案（参照：`dev-methodology/software-verification/SV.md`）で扱う。
+取得した組み合わせを実際に使える状態にし、開発主体に操作を提供する手順は開発基盤管理方法論（参照：`dev-methodology/development-infrastructure-management/DIM.md`）で扱う。検証する振る舞いとその結果を評価する方法は開発テスト・検証方法論（参照：`dev-methodology/development-testing-and-verification/DTV.md`）で扱う。

@@ -1,8 +1,8 @@
 # Development environment research
 
-- updated_at: 2026-12-18-13-56-21
+- updated_at: 2026-12-18-14-52-03
 
-- [Responsibilities in project development](./RESPONSIBILITIES.md) — How A–D map to PSM, DIM and SV, why DIM covers the need behind E and when to revisit SERA.
+- [Responsibilities in project development](./RESPONSIBILITIES.md) — How A–D map to PSM, DIM and DTV, why DIM covers the need behind E and when to revisit SERA.
 - [Execution environment teardown trial](./TEARDOWN.md) — A two-environment test of DIM-DOCKER teardown, including leftover workers, isolation, restart and retry.
 - [Workspace structure and repository ownership](./REPOSITORY-OWNERSHIP.md) — The design cases behind PSM-ROOT, including why nesting independent checkouts can help an AI work across components and why one project consolidated repositories.
 - [Workspace layout and management root findings](./WORKSPACE-LAYOUT.md) — Observed test, tool and scratch paths, the directory layout draft, and the evidence behind the management root's checkout and documentation ownership rules.

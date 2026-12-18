@@ -1,18 +1,22 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-14-06-22
+- updated_at: 2026-12-18-23-01-52
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM and the provisional DIM and SV designs. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name) and DTV. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. SV addresses the evidence needed to assess software behavior.
+Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../situations/discussion/dtv-scope/INDEX.md). It covers testing and verification across development domains.
 
-[DIM-CENTER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) and DIM-DOCKER share the [current adoption scope of DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存). The first version requires DIM-PROCEDURE and DIM-MAKE wherever Make can be used. The author deferred [CI guidance](../../../situations/discussion/continuous-integration/INDEX.md). Check which verification practices belong in SV and which concern providing the operation in DIM.
+[DIM-CENTER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) and DIM-DOCKER share the [current adoption scope of DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存). The first version requires DIM-PROCEDURE and DIM-MAKE wherever Make can be used. The author deferred [CI guidance](../../../situations/discussion/continuous-integration/INDEX.md).
+
+DTV has three cross-domain techniques for test design and maintenance ([DTV-TEST](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-TEST.md)), reproducible conditions ([DTV-FIXTURE](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-FIXTURE.md)) and checks after changes ([DTV-REGRESSION](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-REGRESSION.md)). [DTV-SOFTWARE](../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-SOFTWARE.md) draws on them as each operation requires, covering test code, data isolation, automated regression tests and static checks. The verifier uses SERA and the contract to [choose a method and assess whether the evidence suffices](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#検証方法と根拠の判断), following applicable techniques within their scope.
+
+The person or agent doing the work decides when and how much to test and verify [within the development cycle](../../../../canon/dev-methodology/development-testing-and-verification/DTV.md#開発サイクルにテストと検証を組み込む). Adoption conditions and dependencies for DTV and its techniques remain open.
 
 The [DIM-DOCKER procedure](context/development-environment/EXECUTION-ENVIRONMENT.md) was adopted after checking consistency with DIM-ENVIRONMENT and DIM-CENTER, document references and the Compose configuration example. The [single-host teardown trial](context/development-environment/TEARDOWN.md) verified isolation, data retention and retry.
 
@@ -22,7 +26,7 @@ DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-docu
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, SV and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, DIM, DTV and the deferred Work announcement question.
 - [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 

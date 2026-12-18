@@ -1,6 +1,6 @@
 # DIMにおける継続的インテグレーション
 
-- updated_at: 2026-12-18-14-06-41
+- updated_at: 2026-12-18-23-03-36
 
 ```yaml
 importance: 1
@@ -8,6 +8,6 @@ importance: 1
 
 創案者は、DIMで継続的インテグレーション（CI）を独立した技法として制定するかどうかについて、検討の優先度を下げて保留した。自身の開発環境でGitHub Actionsを十分に活用できる準備が整っておらず、ほかのCI環境もまだ構築していないためである。
 
-再検討する際の論点は、どのプロジェクトにCIを求めるか、特定のサービスを指定するか、どの変更を契機にどの版を対象として何を検証するかである。CIが公開手順を利用する際の規則は[DIM-PROCEDURE技法](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#公開された入口を利用する)に定めている。ソフトウェアの振る舞いを評価するために必要な根拠は[discussion/software-verification](../software-verification/INDEX.md)で扱う。
+再検討する際の論点は、どのプロジェクトにCIを求めるか、特定のサービスを指定するか、どの変更を契機にどの版を対象として何を検証するかである。CIが公開手順を利用する際の規則は[DIM-PROCEDURE技法](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#公開された入口を利用する)に定めている。CIで実行するテスト・検証に関わるDTVの採用条件・採用依存は[discussion/dtv-scope](../dtv-scope/INDEX.md)で検討している。
 
 Work [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md)では、[ローカルとCIで同じ検証の入口を使う事例](../../../works/refactor/rebuild-dev-artifacts/context/development-environment/EARLIER-PRACTICES.md)を収集した。[設計の対話、発言24〜25](../../../../records/dev-methodology-self-inclusive-project-management/2026-12-18-02-structure-infrastructure-and-verification/DIALOGUE.md)

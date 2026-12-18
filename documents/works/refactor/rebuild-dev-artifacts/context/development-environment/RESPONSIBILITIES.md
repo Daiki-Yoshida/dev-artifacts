@@ -1,6 +1,6 @@
 # Responsibilities in project development
 
-- updated_at: 2026-12-18-07-23-21
+- updated_at: 2026-12-18-14-52-03
 
 ## Author’s direction
 
@@ -10,9 +10,9 @@ Start from the need each responsibility serves. The author wants both independen
 
 - **A → [PSM](../../../../../../canon/dev-methodology/project-structure-management/PSM.md).** The project maintains the product and the definitions of its own structure, infrastructure and operating rules. PSM identifies owners, paths, protected inputs and compatible revisions.
 - **B + C → [DIM](../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md).** A developer can select a target and perform an operation without reconstructing its environment. Startup, use and teardown must select the same target. The environment and command techniques can each have a concrete child, Docker and Make respectively. CI automates a provided operation.
-- **D → [SV](../../../../../../canon/dev-methodology/software-verification/SV.md).** SV designs the checks and evaluates the evidence. DIM supplies the operation that runs them. A successful run can still leave compatibility unverified.
+- **D → [DTV](../../../../../../canon/dev-methodology/development-testing-and-verification/DTV.md).** The author chose one methodology for testing and verification across domains. Tests can reveal unfamiliar behavior, and verification can use existing observations. For DevArtifacts, invocation records can show whether an AI followed the distributed instructions. For a game, saved items can show whether a data conversion preserved inventory. DIM provides the operations used in these checks.
 
-The author supported this balance. DIM takes responsibility for making the selected environment and operations work together, including the path from checkout to a usable check. This addresses the practical need behind E. A separate methodology coordinating all four would need a further responsibility of its own. DIM and SV are working names. The existing Docker adoption rule stands. Broader adoption conditions, the scope of the proposed techniques and the distribution remain open.
+The author supported this balance. DIM takes responsibility for making the selected environment and operations work together, including the path from checkout to a usable check. This addresses the practical need behind E. A separate methodology coordinating all four would need a further responsibility of its own. DIM remains a working name. The existing Docker adoption rule stands. Broader adoption conditions, the scope of the proposed techniques and the distribution remain open.
 
 ## Working hypotheses
 
