@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-19-06-07-27
+- updated_at: 2026-12-19-07-01-33
 
 ## Current position
 
@@ -10,7 +10,7 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 ## Current discussion
 
-The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [four ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
+The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [five ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
 
 ## Existing methodologies and their application
 
