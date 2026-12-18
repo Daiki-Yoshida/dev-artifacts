@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-19-01-30-31
+- updated_at: 2026-12-19-05-23-32
 
 ## 現在地
 
@@ -10,7 +10,7 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 ## 現在の議論
 
-[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。Situationの制定と公開手順に関する[判断の委任](context/ai-reasoning/INDEX.md)は引き続き検討する。
+[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。[ARA-COORDINATION技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)の三段階を5方法論の12か所に適用した。[ARAの四つの責務と直接の報告](context/ai-reasoning/SCOPE.md)を本文に反映した。判断を委ねる範囲、操作権限とCOORDINATIONの関係は引き続き検討する。
 
 ## 既存の方法論と適用状況
 

@@ -1,5 +1,5 @@
 # Scope of AI decisions and actions
 
-- updated_at: 2026-12-19-01-07-18
+- updated_at: 2026-12-19-05-23-32
 
-- [Scope of AI decisions and actions](./SCOPE.md) — SERA as the basis for decisions, mandatory rules and optional guidance, delegation cases from AOD and DIM, and the choice of the name AI Reasoning and Action (ARA).
+- [Scope of AI decisions and actions](./SCOPE.md) — The basis for AI decisions, four ongoing responsibilities, direct reporting and open questions about discretion, authority and recovery.
