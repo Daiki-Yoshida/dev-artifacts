@@ -1,6 +1,6 @@
 # 開発環境の目的と運用
 
-- updated_at: 2026-12-18-09-05-35
+- updated_at: 2026-12-18-14-06-22
 
 創案者は「プロジェクト構造管理方法論」（Project Structure Management、PSM、`project-structure-management`）を採用した。自己包含という性質を持つ構造に、開発対象と、それを開発するための定義や手順を含める。
 
@@ -51,15 +51,29 @@
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) では、`app-dev` 内のCLIでローカルのSupabaseを止めてから、Composeの稼働環境を撤去する。
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) では、ローカルAWS環境の撤収に、SAMが動的に生成した関数コンテナと補助処理も含める。名前付きボリュームは保持する。
 
-## 創案者が決めたいその他の論点
+## 開発手順とその実装
 
-Makeと `scripts/` 内の実装の連携、公開操作とCIの採用条件、共通化する手順の範囲は[公開操作とCIの議論](../../../../../situations/discussion/project-commands/INDEX.md)で扱う。
+創案者は、開発手順も開発環境に含まれると捉え、[DIM-PROCEDURE技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md)と命名した。人間・AI・CIが個別に手順を組み立てると、指定した版の取り違え、本番環境への誤操作、ログの欠落が起こり得る。手順を共通化すると、同じ条件で原因を調べ、改善を以後の実行に反映できる。
 
-## プロジェクトが提供する操作に関する議論
+[DIM-MAKE技法](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-MAKE.md)では `Makefile` に入口を集約し、`scripts/` の実装を呼び出す。スクリプト群自体を開発対象として設計する。一つの操作に複数のファイルを使い、複数の手順から `source` で共通関数を読み込める。公開する操作の単位と内部の分割はそれぞれの責務で決める。
 
-創案者は、適用範囲内の操作にプロジェクトが用意した入口をAIが使うことを提案している。必要な操作がなければ、ユーザーの事前承認または個別承認によって入口を作成できる。入口で必要なログも出力できる。以前の指針では、適切な公開操作がない場合にツールを直接使えた。この規則案の適用範囲は未決である。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+同じ契約の手順は、管理ルートでもコンポーネントでも対象を明示した同じ名前で公開する。たとえば `backend-unit-test` なら、ログに名前だけが残っても対象と範囲が分かる。利用主体が名称から候補を選べるよう、識別に必要な違いを簡潔に表す。各入口には実行前に操作と使い方を確認できる手段を設け、Makeでは入口自身の案内に共通名 `make help` を使う。上位の入口から下位の操作を発見できることと、上位でその操作の実行を引き受けることは区別する。
 
-CIでの署名例では、PSM-SECRETSは署名を依頼する権限と署名鍵を読み取る権限を分けている。プロジェクトコマンドを提供・承認する共通手順は未決である。単一リポジトリでローカルとCIが共有する確認と、複数リポジトリにまたがる操作の両方で手順を検証する。[PSM-SECRETSの署名例](../../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
+創案者は、人間・AI・CIが作業範囲の入口と各入口が引き受ける行為を把握することを重視している。担当範囲が不明なら実行前に公開された案内を辿る。汎用のコマンド実行機能から同じテストを呼び出せても、検証手順に含まれるDBの選択やログの保存が抜けることがある。履行する契約に合わせて入口を選ぶ。
+
+明示的な指示は、一つの操作について個別に出すことも、Workで事前に定めることもできる。たとえば、検証環境でログ出力を調査するため、スクリプトの直接実行をWorkで認める場合がある。結合テスト自体は引き続き公開された入口から行う。手順が失敗した原因を調査するときも、内部実装を開発するときも同じ規則を適用する。
+
+新たに公開する手順の範囲は、創案者の意向に従い、主体がSERAに基づいて決める。今後2回以上の利用機会が見込まれる場合は原則として公開する。一度の調査で試験を3回繰り返す場合は毎回、既存の入口を使う。反復を含む調査手順を公開するかは今後の利用見込みで判断する。
+
+必要な公開手順がないときは、対応前にユーザーに不足を明示する。今回の操作と手順の整備は別々に時期を決められる。たとえば今回は既存の入口を組み合わせて暫定的に実行し、足りない一括操作の整備をSituationに残せる。先に手順を公開して実行することも、両方を保留して記録することもできる。
+
+初版ではDIM-ENVIRONMENTとDIM-DOCKERの分担に倣い、Makeを利用できる環境でDIM-PROCEDUREとDIM-MAKEをともに必須とする。環境の利用規則と権限に従って導入・利用できる場合も含む。入口の利用・整備は親技法が定め、Makeを必須とする環境とMakeへの依存は子技法が定める。
+
+## 公開操作に関する未決事項
+
+創案者は、GitHub Actionsを十分に活用できる準備が整っておらず、ほかのCI環境も未構築のため、[CI技法の検討](../../../../../situations/discussion/continuous-integration/INDEX.md)を保留した。創案者は、[AIに判断を委ねる範囲](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)を今後のAIの思考・行動に関する方法論で扱うことにした。たとえば、検証の依頼が、足りない入口の制定までAIに委ねるかが論点になる。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+
+CIでの署名例では、PSM-SECRETSは署名を依頼する権限と署名鍵を読み取る権限を分けている。CIの議論を再開する際には、単一リポジトリでローカルとCIが共有する確認と、複数リポジトリにまたがる操作の両方で、公開手順がこの区別を保てるか確かめる。[PSM-SECRETSの署名例](../../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 
 ## 以前の配布物での根拠
 

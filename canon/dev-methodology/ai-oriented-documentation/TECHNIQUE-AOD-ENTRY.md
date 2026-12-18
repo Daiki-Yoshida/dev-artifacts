@@ -1,6 +1,6 @@
 # AOD-ENTRY技法
 
-- updated_at: 2026-12-18-04-16-56
+- updated_at: 2026-12-18-09-46-08
 
 **AOD-ENTRY技法は、プロジェクトルートの `README.md` と `AGENTS.md` などを通じて、人とエージェントにプロジェクトの全体像を示し、最初に参照する文書群へ案内する技法である。**
 
@@ -50,4 +50,4 @@ Start with the [development documentation](./documents/INDEX.md) before explorin
 
 ルートから人とエージェントの両方の経路を辿る。最初の案内で適切な文書群を選べるか、その先の索引から必要な本文へ進めるかを確かめる。文書群の構成を変えたときは、入口の説明とリンク先を合わせて見直す。
 
-入口の保守元と配置はPSM方法論（参照：`dev-methodology/project-structure-management/PSM.md`）で扱う。案内先での操作の提供はDIM-COMMAND技法案（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-COMMAND.md`）で扱う。
+入口の保守元と配置はPSM方法論（参照：`dev-methodology/project-structure-management/PSM.md`）で扱う。案内先での操作の提供はDIM-PROCEDURE技法（参照：`dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md`）で扱う。

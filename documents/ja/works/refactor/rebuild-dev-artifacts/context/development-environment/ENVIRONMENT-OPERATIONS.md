@@ -1,6 +1,6 @@
 # 開発環境の運用に関する決定
 
-- updated_at: 2026-12-18-07-23-21
+- updated_at: 2026-12-18-14-06-22
 
 [DIM-ENVIRONMENT](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md)が環境に求める状態を定め、[DIM-DOCKER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md)がDockerでの実現方法を示す。[必要なときの一括展開・撤収](./EXECUTION-ENVIRONMENT.md#必要なときに環境を展開撤収する)の実行時期は主体が選ぶ。複数のセッションにわたって環境を稼働させる場合も、再開時に対象を照合できるようにする。
 
@@ -15,6 +15,6 @@
 | 外部資源 | [DIM-CENTER](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)が他の環境への委譲を扱う。DIM-ENVIRONMENTは構築時と共有に影響する変更時に、実際の利用主体と作用先を共有元の許可と照合する。[GUIと共有モデル](./DOCKER-BOUNDARIES.md#実際に境界を越えるもの) |
 | 保全と解放 | 帰属不明の資源を保全し、未確認の範囲を示す。保持の目的を終えたデータの削除は通常の撤収と分ける。[撤収の検証](./TEARDOWN.md) |
 
-## 公開操作の検討範囲
+## 環境操作の入口
 
-各操作をどの入口で提供するか、誰が追加できるか、MakeやCIをどこで使うかは[公開操作とCIの議論](../../../../../situations/discussion/project-commands/INDEX.md)で扱う。
+Makeを利用できる環境では、DIM-PROCEDUREとDIM-MAKEに従って一括展開・撤収などの公開手順を提供・利用する。

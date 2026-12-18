@@ -1,6 +1,6 @@
 # PSM-LAYOUT技法
 
-- updated_at: 2026-12-16-19-20-01
+- updated_at: 2026-12-18-09-46-08
 
 **PSM-LAYOUT技法（標準ディレクトリ配置技法）**は、製品とその開発に使う設定・テスト・ツールについて、誰が変更を引き受け、何を次の開発でも使うかに合わせて、配置先とGitの追跡範囲を定める技法である。以下は配置手順の仕様案である。必要になった場所から作る。
 
@@ -16,7 +16,7 @@
 | 設定の見本 | `<repo-root>/config/<ファイル名>.example` | `.env.example` や `client.json.example` に、共有できる項目名・形式・ダミー値を示す。対応する設定と一緒に改訂する。 |
 | 繰り返し実行するテスト | `<repo-root>/tests/<対象名>/<ファイル名>` | 振る舞いを引き受けるリポジトリで保守する。 |
 | テスト用の固定入力 | `<repo-root>/tests/<対象名>/fixtures/<ファイル名>` | 複数のテスト群で共有する入力は `<repo-root>/tests/fixtures/<ファイル名>` に置く。どちらもGitで追跡する。 |
-| 繰り返し使う開発用スクリプト | `<repo-root>/scripts/<ファイル名>` | その操作を保守するリポジトリで追跡する。フレームワークが `scripts/` を製品コードに使う場合は、開発用に `tools/scripts/` などを設ける。 |
+| 繰り返し使う開発用スクリプト | `<repo-root>/scripts/` | その操作を保守するリポジトリで追跡する。直下のファイル（例：`scripts/verify-save.sh`）も、責務ごとに分けた下位のフォルダ（例：`scripts/verification/`、`scripts/common/`）もここに置く。フレームワークが `scripts/` を製品コードに使う場合は、開発用に `tools/scripts/` などを設ける。 |
 | 一時ファイル・一度限りの比較結果 | `<project-root>/tmp/<用途名>/<ファイル名>` | 保存先を指定できる場合はプロジェクトルートの `./tmp/` にまとめ、OSの `/tmp/` の利用はなるべく避ける。 |
 | 追加のGit作業ツリー | `<project-root>/.worktrees/` 配下 | 配置先を親の追跡から除外し、各作業ツリーの変更は所有元のGitで管理する。一件のWorkに割り当てる手順はWork方法論に従う。Workドキュメントと専用worktreeの配置（参照：`dev-methodology/work/WORKSPACE.md#workドキュメントと専用worktreeの配置`） |
 | ローカルで保護する実値・鍵 | `<project-root>/.secrets/` 配下 | プロジェクト全体で一カ所に集約する。例は `./.secrets/.env` と `./.secrets/.env.local`。PSM-SECRETS技法（参照：`dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md`） |

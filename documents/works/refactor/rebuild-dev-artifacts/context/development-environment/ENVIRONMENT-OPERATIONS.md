@@ -1,6 +1,6 @@
 # Development environment operations
 
-- updated_at: 2026-12-18-07-23-21
+- updated_at: 2026-12-18-14-06-22
 
 [DIM-ENVIRONMENT](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-ENVIRONMENT.md) defines the required environment state. [DIM-DOCKER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-DOCKER.md) shows how to achieve it with Docker. The operator chooses when to use [on-demand startup and teardown](./EXECUTION-ENVIRONMENT.md#starting-and-taking-down-an-environment-on-demand). A running environment can span sessions, so a returning operator needs to identify the actual target.
 
@@ -15,6 +15,6 @@
 | External resources | [DIM-CENTER](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) covers delegation to other environments. At setup and after changes affecting shared access, DIM-ENVIRONMENT checks actual users and destinations against the owner’s permissions. [GUI and shared models](./DOCKER-BOUNDARIES.md#what-crosses-each-boundary) |
 | Retention and release | Preserve resources of uncertain ownership and report what remains unverified. Separate deletion of data whose retention purpose has ended from routine teardown. [Teardown trial](./TEARDOWN.md) |
 
-## Public operations under discussion
+## Entry points for environment operations
 
-[Commands and CI](../../../../../situations/discussion/project-commands/INDEX.md) covers which entry points to provide, who may add them and when to use Make or CI.
+Where Make can be used, DIM-PROCEDURE and DIM-MAKE govern how to provide and use public operations such as startup and teardown.

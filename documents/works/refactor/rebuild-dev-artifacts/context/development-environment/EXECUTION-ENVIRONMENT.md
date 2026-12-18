@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-09-05-08
+- updated_at: 2026-12-18-14-06-22
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -51,15 +51,29 @@ The operator chooses when to [bring up or take down the whole environment](../..
 - [foodcome-fomac](https://github.com/Daiki-Yoshida/foodcome-fomac/blob/f7c74eb434eb2939009a72bec65c51b76f2b9404/scripts/local-lifecycle.sh#L38-L65) uses the CLI inside `app-dev` to stop local Supabase before removing the Compose runtime.
 - [plaru_root_local](https://github.com/Daiki-Yoshida/plaru_root_local/blob/9059aa0ceb53309f3da549c94aa235f66497aa71/scripts/docker/local-aws-all-down.sh#L1-L36) includes the function containers spawned by SAM and helper processes in local AWS teardown. It retains named volumes.
 
-## Other questions the author wants to settle
+## Development procedures and their implementation
 
-[Commands and CI](../../../../../situations/discussion/project-commands/INDEX.md) covers how Make calls implementations in `scripts/`, when to adopt public operations and CI, and which steps to standardize.
+The author treats procedures as part of the development environment and chose the name [DIM-PROCEDURE](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md). When people, agents and CI assemble steps independently, they can use the wrong version, affect production or omit logs. A common procedure helps reproduce failures under the same conditions and apply improvements to later runs.
 
-## Project-provided operations under discussion
+In the [DIM-MAKE](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-MAKE.md), the Makefile groups the entry points and calls implementations in `scripts/`. Develop the scripts as a program in its own right. One operation can involve several files, and multiple procedures can load common functions with `source`. Each public operation and each internal module has its own responsibility.
 
-The author proposes that AI use the project's established entry for operations within its scope. When the operation is missing, prior or case-specific user approval can authorize creating an entry. The entry can produce the relevant logs. The earlier guidance allowed direct tool use when a suitable public operation was missing. The scope of this proposed rule remains open. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+When a management root and a component expose the same contract, both use the same target-specific name. For example, `backend-unit-test` identifies the target and scope even in a log. Keep names concise while conveying the distinctions callers need to choose an operation. Each entry point must let callers inspect its operations before execution. Make uses the common name `make help` for this purpose. Directing callers to a component’s operations and offering to execute them at the root are separate commitments.
 
-In the CI signing example, PSM-SECRETS separates permission to request a signature from permission to read the signing key. The general protocol for providing and approving project commands remains open. Test that protocol against a common local/CI check in a single repository as well as an operation spanning several repositories. [Signing example in PSM-SECRETS](../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
+The author emphasized that people, agents and CI must know the entry points for their work and what each one undertakes. If coverage is unclear, follow the published guidance before acting. A general command runner may invoke the same test while omitting the test procedure’s database selection and logging. Choose the entry point by the contract it fulfills.
+
+An explicit instruction can cover a single operation or be given in advance for a Work. For example, a Work may permit direct execution of a logging script to investigate its output in a test environment. The integration test itself still goes through its public entry point. The same rule applies when debugging a failed procedure or developing its implementation.
+
+The author leaves the scope of a new procedure to the actor applying SERA. As a rule, publish it when at least two future occasions are expected. Repeating a test three times in one investigation requires using its existing entry point each time. The decision to publish the repeated investigation as a procedure depends on future use.
+
+When a required procedure is missing, tell the user what is missing before acting. Execution and publication can happen at different times. For example, use existing entry points for a temporary run and record the missing batch procedure in a Situation. Publishing before execution or deferring and recording both are also options.
+
+The first version follows the division of responsibilities between DIM-ENVIRONMENT and DIM-DOCKER. Projects must adopt DIM-PROCEDURE and DIM-MAKE together wherever Make can be used, including when it can be installed and used under the environment’s rules and permissions. The parent governs how to use and maintain entry points. The child specifies which environments require Make and declares the dependency on it.
+
+## Open questions about public operations
+
+The author deferred [CI guidance](../../../../../situations/discussion/continuous-integration/INDEX.md) because their GitHub Actions setup is incomplete and they have yet to set up another CI system. The author assigned decisions about [delegating authority to AI](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) to the future methodology on AI reasoning and action. One case is whether a request to run a check also authorizes the AI to establish a missing entry point. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+
+In the CI signing example, PSM-SECRETS separates permission to request a signature from permission to read the signing key. If the CI discussion resumes, consider how the public procedure preserves this separation for a common local/CI check in a single repository and for an operation spanning several repositories. [Signing example in PSM-SECRETS](../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 
 ## Evidence from the earlier distribution
 
