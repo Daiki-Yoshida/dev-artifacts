@@ -1,6 +1,6 @@
 # Development environment aims and practices
 
-- updated_at: 2026-12-18-14-06-22
+- updated_at: 2026-12-19-06-07-27
 
 The author chose "プロジェクト構造管理方法論" (Project Structure Management, PSM, `project-structure-management`). Its self-inclusive structure covers the product and the definitions and procedures for developing it.
 
@@ -69,9 +69,9 @@ When a required procedure is missing, tell the user what is missing before actin
 
 The first version follows the division of responsibilities between DIM-ENVIRONMENT and DIM-DOCKER. Projects must adopt DIM-PROCEDURE and DIM-MAKE together wherever Make can be used, including when it can be installed and used under the environment’s rules and permissions. The parent governs how to use and maintain entry points. The child specifies which environments require Make and declares the dependency on it.
 
-## Open questions about public operations
+## Public procedures and CI
 
-The author deferred [CI guidance](../../../../../situations/discussion/continuous-integration/INDEX.md) because their GitHub Actions setup is incomplete and they have yet to set up another CI system. The author assigned decisions about [delegating authority to AI](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) to the future methodology on AI reasoning and action. One case is whether a request to run a check also authorizes the AI to establish a missing entry point. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+The author deferred [CI guidance](../../../../../situations/discussion/continuous-integration/INDEX.md) because their GitHub Actions setup is incomplete and they have yet to set up another CI system. Use [ARA-AUTONOMY](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) to identify the delegated scope. When asked only to run a check, obtain agreement to create a missing entry point. [Earlier rule for public operations](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
 
 In the CI signing example, PSM-SECRETS separates permission to request a signature from permission to read the signing key. If the CI discussion resumes, consider how the public procedure preserves this separation for a common local/CI check in a single repository and for an operation spanning several repositories. [Signing example in PSM-SECRETS](../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 

@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-19-05-23-32
+- updated_at: 2026-12-19-06-07-27
 
 ## Current position
 
@@ -10,7 +10,7 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 ## Current discussion
 
-The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [four ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). The relationship between delegated judgment, permission to act and COORDINATION remains open.
+The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [four ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
 
 ## Existing methodologies and their application
 
@@ -31,7 +31,7 @@ DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-docu
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
 - [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, CI in DIM and the deferred Work announcement question.
-- [Request labels](../../../situations/INDEX.md#request) cover open questions about delegating decisions to AI.
+- [Request labels](../../../situations/INDEX.md#request) cover delegation to AI for Situation registration and public procedures.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
 ## Open distribution decision

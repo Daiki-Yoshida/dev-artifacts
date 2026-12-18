@@ -1,17 +1,16 @@
 # AI reasoning and delegated decisions
 
-- updated_at: 2026-12-19-01-07-18
+- updated_at: 2026-12-19-06-08-03
 
 ```yaml
 importance: 3
 ```
 
-The author chose autonomous judgment grounded in SERA, with explicit exceptions for decisions requiring user direction. The scope of delegation remains open. One concrete case is the difference between asking for a bug investigation and also asking the investigator to register findings that warrant continued attention.
+[ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) identifies the scope of prior delegation from the responsibility entrusted to the AI and the effects of its actions. Both cases below carry L3. Where A4 covers the action and its effects, the AI gives advance notice, proceeds without renewed approval and reports the result.
 
-AOD-SITUATION covers how to record and maintain an entry.
+- **Situation registration.** A request to investigate a bug can end with a report. If delegation includes ongoing tracking, the AI can explain which situations it will track and why, then register them.
+- **Public procedures.** An AI asked only to run a check needs separate agreement to create a new entry point. Where delegation includes maintaining public procedures, the AI can create a procedure, change its public contract or retire it under [DIM-PROCEDURE](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md).
 
-A second case concerns public procedures under [DIM-PROCEDURE](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md). An AI asked to run a check may find that the project needs a new entry point. Who decides whether to establish it? Consider when the AI can act under prior delegation and when it should refer the decision to another actor. The same question applies to changing or retiring an existing procedure.
-
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — The rebuild identified this question while defining AOD-SITUATION and is examining [the scope of delegation under ARA](../../../works/refactor/rebuild-dev-artifacts/context/ai-reasoning/INDEX.md).
+[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) — [Rationale for the ARA decisions](../../../works/refactor/rebuild-dev-artifacts/context/ai-reasoning/SCOPE.md)
 
 [Author’s delegation decision](../../../works/refactor/rebuild-dev-artifacts/context/self-application/AOD.md#project-situations) (`2026-12-14-06-24-07`) · [When to establish a Situation](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#制定の契機) (`2026-12-14-06-18-39`)

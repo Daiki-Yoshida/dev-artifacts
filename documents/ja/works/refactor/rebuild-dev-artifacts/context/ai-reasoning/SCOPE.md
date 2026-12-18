@@ -1,6 +1,6 @@
 # AIの判断と行動の範囲
 
-- updated_at: 2026-12-19-05-23-32
+- updated_at: 2026-12-19-06-07-27
 
 ## 創案者と合意した方針
 
@@ -17,14 +17,14 @@
 
 正式名は[AI思考・行動方法論（AI Reasoning and Action、略称ARA）](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)とした。AIが判断に至るまでの思考と、その判断に基づく行動の両方を名称に含めた。引き受けた責務の範囲での自律性は定義に表した。[SCBの定義の一体性](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、5方法論が対象の行為を指定している。Situationの新規登録と、公開手順の新設・廃止・公開契約の変更には明示的合意が必要である。対象の行為と作用を含む事前委任があれば、その合意を使える。[判断の委任に関するSituation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)は引き続き見直しの対象としている。
+[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、5方法論が対象の行為を指定している。Situationの新規登録と、公開手順の新設・廃止・公開契約の変更には明示的合意が必要である。対象の行為と作用を含む事前委任があれば、その合意を使える。[判断の委任に関するSituation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)で両方の事例を扱う。
 
 ## documents-artifactsの調査から得た五つの論点
 
-旧版の `7bc486d` にある `artifacts/design-principles/AI_WORKFLOW.md` と、`9ba7a43` の `artifacts/operation/`、`artifacts/safety/`、評価シナリオを照合した。論点1と3はARAの基本契約とARA-COORDINATIONに反映した。
+旧版の `7bc486d` にある `artifacts/design-principles/AI_WORKFLOW.md` と、`9ba7a43` の `artifacts/operation/`、`artifacts/safety/`、評価シナリオを照合した。
 
 1. **依頼と行動範囲。** [ARAの四つの責務](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md#開発主体としての責務)は複数の活動やセッションにわたって続く。Work全体と自身に委ねられた範囲を区別し、新たな指示や状況に応じて認識を更新する。作業の管理にはWork方法論を、継続して追う状況にはAOD-SITUATIONを適用する。
-2. **曖昧さへの対処。** 創案者はこの論点を取り入れたい。曖昧な行為を保留して確認する段階から、許可された範囲で委ねられた目的の達成手段を自ら選ぶ段階まで、裁量を一次元で指定する案がある。名称・段階・COORDINATIONとの関係は未決である。
+2. **曖昧さへの対処。** [ARA-AUTONOMY](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)を採用した。A1は確定事項の遂行、A2は既存の契約や状況からの導出、A3は未決事項の制定、A4は判断と行動の包括的な事前委任を表す。指定がなければA2を使う。
 3. **終了行為と報告。** Workの終了処理や文書の更新で、成果・根拠・残る責務を関係者が辿れるようにする。[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md#相手に直接伝える)で、依頼者に直接伝える内容と詳しさを定めた。調査の途中でも、再現条件が分かればその事実と未確認の範囲を伝えられる。
-4. **操作権限。** 技術的に実行できること、操作の許可、判断の委任をCOORDINATIONと併せて検討する。広い裁量を与える案では、既存の合意がどの作用まで含むかが論点になる。
+4. **操作権限。** A4では、責務の履行に必要かつ妥当な行為とその作用を、一つずつ列挙せずに委任できる。委任が及ぶ範囲でL3の明示的合意が成立し、事前通達と結果報告は続く。操作権限や禁止事項は全段階で守る。決定権のあるユーザーの直近の明示指示を対象範囲で優先し、解消できない矛盾を報告して該当部分だけ保留し、判断と許可を求める。
 5. **診断と復旧。** 人間の開発者にも役立つため、どこで規定するかは保留する。

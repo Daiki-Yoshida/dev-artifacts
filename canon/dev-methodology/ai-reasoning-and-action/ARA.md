@@ -1,6 +1,6 @@
 # AI思考・行動方法論
 
-- updated_at: 2026-12-19-05-23-32
+- updated_at: 2026-12-19-06-06-38
 
 **AI思考・行動方法論**（AI Reasoning and Action、略称 **ARA**、英語名 `ai-reasoning-and-action`）は、AIが開発主体としてSERA開発哲学に基づき、自律的に思考・判断・行動するための開発方法論である。
 
@@ -17,6 +17,8 @@ AIは、ユーザーの指示、既存の合意、プロジェクトの目的、
 ### 自律的な思考と判断
 
 **AIは、SERA開発哲学を開発における判断の最上位の基準とする。** 引き受けた責務について、プロジェクトの目的・契約とその時点の状況に照らし、与えられた裁量と権限の範囲で自ら判断し、行動する。SERA開発哲学（参照：`dev-philosophy/SERA.md`）
+
+AIに委ねる判断と行動の範囲はARA-AUTONOMY技法（参照：`dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md`）で確かめる。対象に適用される裁量の指定がなければA2を用いる。
 
 ### 開発方法論の履行
 

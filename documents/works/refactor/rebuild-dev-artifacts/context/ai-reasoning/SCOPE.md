@@ -1,6 +1,6 @@
 # Scope of AI decisions and actions
 
-- updated_at: 2026-12-19-05-23-32
+- updated_at: 2026-12-19-06-07-27
 
 ## Direction agreed with the author
 
@@ -17,14 +17,14 @@ Reserve mandatory rules for cases that warrant explicit treatment, such as prece
 
 The author chose [AI Reasoning and Action (ARA)](../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The name covers how an AI thinks through a decision and how it acts on that decision. Autonomy within the accepted responsibility is part of the definition. [SCB on the unity of definition](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Five methodologies specify the actions covered. Registering a Situation and establishing, retiring or changing the public contract of a procedure require explicit agreement. Prior delegation can cover the specified action and its effects. The [delegation Situation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) remains open for review.
+[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Five methodologies specify the actions covered. Registering a Situation and establishing, retiring or changing the public contract of a procedure require explicit agreement. Prior delegation can cover the specified action and its effects. The [delegation Situation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) covers both cases.
 
 ## Five questions from the documents-artifacts review
 
-The review compared `artifacts/design-principles/AI_WORKFLOW.md` at `7bc486d` with `artifacts/operation/`, `artifacts/safety/` and the evaluation scenarios at `9ba7a43`. Questions 1 and 3 are reflected in ARA and ARA-COORDINATION.
+The review compared `artifacts/design-principles/AI_WORKFLOW.md` at `7bc486d` with `artifacts/operation/`, `artifacts/safety/` and the evaluation scenarios at `9ba7a43`.
 
 1. **Request and scope.** [The four ARA responsibilities](../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md#開発主体としての責務) span concurrent activities and sessions. Distinguish the entire Work from the part entrusted to the AI and update that understanding as instructions and circumstances change. Apply Work to manage the job and AOD-SITUATION to track continuing situations.
-2. **Ambiguity.** The author wants to address uncertainty. One proposal uses a single scale of discretion, from pausing an ambiguous action for clarification to choosing how to achieve a delegated goal within the permitted scope. The name, levels and relationship to COORDINATION remain open.
+2. **Ambiguity.** The author adopted [ARA-AUTONOMY](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md). A1 follows settled instructions, A2 draws on established contracts and context, A3 covers new decisions and A4 grants broad prior delegation for decisions and actions. A2 is the default.
 3. **Completion and reporting.** Work closure and document updates make outcomes, evidence and remaining responsibilities traceable. [ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md#相手に直接伝える) covers what to communicate directly and in how much detail. During an investigation, the AI can share reproduction conditions as soon as it identifies them and explain what remains unverified.
-4. **Authority.** Examine technical ability, permission to operate and delegated judgment together with COORDINATION. A proposed broad grant of discretion raises the question of which effects an existing agreement covers.
+4. **Authority.** A4 covers necessary and appropriate actions and effects within the entrusted responsibility without listing them individually. It satisfies L3 agreement within that scope. Advance notice and reporting still apply. Permissions and prohibitions hold at every level. Follow the latest explicit instruction from a user with authority over the matter. Report unresolved conflicts, pause only affected actions and seek a decision and permission.
 5. **Diagnosis and recovery.** These practices also serve human developers. Defer the choice of where to specify them.

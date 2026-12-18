@@ -1,6 +1,6 @@
 # プロジェクトの状況
 
-- updated_at: 2026-12-19-01-07-18
+- updated_at: 2026-12-19-06-07-27
 
 DevArtifactsが現在追っている状況を種類ごとに示す。各ラベルの角括弧内は重要度を表す。対象範囲、根拠、関連するWorkは各項目から辿れる。
 
@@ -12,4 +12,4 @@ DevArtifactsが現在追っている状況を種類ごとに示す。各ラベ�
 
 ## ./request/
 
-- [AIの思考と判断の委任](./request/ai-reasoning-methodology/INDEX.md) — [3] ARA方法論で、Situationの制定や公開手順の制定・変更・廃止について、AIに判断を委ねる範囲を検討中。
+- [AIの思考と判断の委任](./request/ai-reasoning-methodology/INDEX.md) — [3] Situationの新規登録と公開手順の制定・変更・廃止に、ARAの事前委任とL3をどう適用するか。

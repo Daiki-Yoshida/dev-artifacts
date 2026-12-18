@@ -1,6 +1,6 @@
 # Applying AOD during the rebuild
 
-- updated_at: 2026-12-15-01-41-40
+- updated_at: 2026-12-19-06-07-27
 
 The need to resume a Work without reading a whole chat led to extracting navigation and labels into AOD. Test the arrangement with a question that arose after the documents were written. Can the next agent find the relevant topic, see what was agreed, and trace the evidence only when needed? The save-slot example was a design exercise. Choose folders for the responsibilities of this rebuild. [Captured design example](../../../../../records/dev-methodology-work/2026-12-02-01-issue-and-work-documents/files/tmp/dev-artifacts-context/work/WORK-DOCUMENTS-DRAFT.md) · [Work context](../../../../../../canon/dev-methodology/work/TECHNIQUE-WORK-CONTEXT.md) · [Navigation and labels](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md)
 
@@ -20,7 +20,7 @@ The [Situation overview](../../../../../../canon/dev-methodology/ai-oriented-doc
 
 [Maintaining the collection](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#project-situationsを維持する) involves reflecting known changes and periodically reviewing the continuing value and scope of each entry.
 
-The author plans to cover [delegation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) in a future methodology on AI reasoning. A request to investigate bugs can end with a report. A separate instruction can also authorize recording findings after investigation, once the investigator knows which symptoms belong together. The author used [Work announcements without GitHub Issues](../../../../../situations/discussion/work-announcement-channels/INDEX.md) to illustrate how a deferred question can stay visible without becoming a rule in the canon.
+[ARA-AUTONOMY](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines the scope of delegation to AI. An investigation can end with a report. If the delegation covers ongoing tracking, the AI can group related findings, explain what it will track and why, and register a Situation. The author used [Work announcements without GitHub Issues](../../../../../situations/discussion/work-announcement-channels/INDEX.md) to illustrate how a deferred question can stay visible without becoming a rule in the canon.
 
 ## Preparing the pack
 

@@ -1,6 +1,6 @@
 # 開発環境の目的と運用
 
-- updated_at: 2026-12-18-14-06-22
+- updated_at: 2026-12-19-06-07-27
 
 創案者は「プロジェクト構造管理方法論」（Project Structure Management、PSM、`project-structure-management`）を採用した。自己包含という性質を持つ構造に、開発対象と、それを開発するための定義や手順を含める。
 
@@ -69,9 +69,9 @@
 
 初版ではDIM-ENVIRONMENTとDIM-DOCKERの分担に倣い、Makeを利用できる環境でDIM-PROCEDUREとDIM-MAKEをともに必須とする。環境の利用規則と権限に従って導入・利用できる場合も含む。入口の利用・整備は親技法が定め、Makeを必須とする環境とMakeへの依存は子技法が定める。
 
-## 公開操作に関する未決事項
+## 公開手順の管理とCIの検討
 
-創案者は、GitHub Actionsを十分に活用できる準備が整っておらず、ほかのCI環境も未構築のため、[CI技法の検討](../../../../../situations/discussion/continuous-integration/INDEX.md)を保留した。創案者は、[AIに判断を委ねる範囲](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)を今後のAIの思考・行動に関する方法論で扱うことにした。たとえば、検証の依頼が、足りない入口の制定までAIに委ねるかが論点になる。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
+創案者は、GitHub Actionsを十分に活用できる準備が整っておらず、ほかのCI環境も未構築のため、[CI技法の検討](../../../../../situations/discussion/continuous-integration/INDEX.md)を保留した。公開手順の制定をAIが担えるかは[ARA-AUTONOMY](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)で委任の範囲を確認する。検証の実行だけを任された場合は、入口の新設についても合意を得る。[以前の公開操作の規則](https://github.com/Daiki-Yoshida/dev-artifacts/blob/9ba7a43970aeb4eb5fca3be3510bcb09b9c8bc49/artifacts/execution/COMMANDS_AND_CI.md#public-commands-are-the-execution-interface)
 
 CIでの署名例では、PSM-SECRETSは署名を依頼する権限と署名鍵を読み取る権限を分けている。CIの議論を再開する際には、単一リポジトリでローカルとCIが共有する確認と、複数リポジトリにまたがる操作の両方で、公開手順がこの区別を保てるか確かめる。[PSM-SECRETSの署名例](../../../../../../../canon/dev-methodology/project-structure-management/TECHNIQUE-PSM-SECRETS.md#署名を依頼する場合の例)
 
