@@ -1,6 +1,6 @@
 # AIの判断と行動の範囲
 
-- updated_at: 2026-12-19-07-01-33
+- updated_at: 2026-12-19-07-04-26
 
 ## 創案者と合意した方針
 
@@ -12,14 +12,16 @@ AIが[自身の認識を維持・更新すること](../../../../../../../canon/
 
 ## 境界を確かめる事例
 
-- **不具合調査。** 調査結果の報告までを依頼した場合と、調査後に継続して追う価値のある発見をSituationに登録する判断まで委ねた場合を比べる。登録する一件の定め方や管理方法は[AOD-SITUATION](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)が扱う。
-- **公開手順。** 検証を依頼されたAIが必要な入口の不足を見つけた場合、公開手順を制定する判断まで事前に委ねられているかが問題になる。既存の手順の変更・廃止にも同じ問いがある。入口が不足したときのユーザーへの明示や対応方法は[DIM-PROCEDURE](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#必要な公開手順がないとき)が扱う。
+- **不具合調査。** 調査の依頼には、判明したことの報告で応えられる。継続管理まで委ねられていれば、どの状況を追うかとその理由を伝え、[Situationを登録する](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#制定の契機)。[創案者が示した委任の範囲](../self-application/AOD.md#プロジェクトの状況)
+- **公開手順。** 検証の実行だけを任された場合、入口の新設には別途合意が必要になる。公開手順の整備まで委ねられた範囲では、[DIM-PROCEDURE](../../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#手順を制定し入口を通じて公布する)に従って新設・公開契約の変更・廃止を行える。
+
+Situationの新規登録と公開手順の新設・公開契約の変更・廃止にはL3が適用される。[A4の包括的な事前委任](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md#主体間の調整と組み合わせる)が対象の行為と作用に及ぶ場合は、実行内容と影響を事前に伝え、再承認を待たずに実行し、結果を報告する。
 
 ## 名称と現在の規則
 
 正式名は[AI思考・行動方法論（AI Reasoning and Action、略称ARA）](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)とした。AIが判断に至るまでの思考と、その判断に基づく行動の両方を名称に含めた。引き受けた責務の範囲での自律性は定義に表した。[SCBの定義の一体性](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、5方法論が対象の行為を指定している。Situationの新規登録と、公開手順の新設・廃止・公開契約の変更には明示的合意が必要である。対象の行為と作用を含む事前委任があれば、その合意を使える。[判断の委任に関するSituation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md)で両方の事例を扱う。
+[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、5方法論が対象の行為を指定している。
 
 ## documents-artifactsの調査から得た五つの論点
 

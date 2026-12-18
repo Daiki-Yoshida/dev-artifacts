@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-19-07-01-33
+- updated_at: 2026-12-19-07-04-26
 
 ## 現在地
 
@@ -28,10 +28,9 @@ DTV直下の汎用技法は、テスト自身を設計・保守する[DTV-TEST](
 
 DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ENTRY.md)に従い、ルートのREADMEとAGENTS.mdでプロジェクトの全体像を示し、人とエージェントをそれぞれの文書の索引へ案内する。
 
-ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の論点や要望を見比べ、必要な一件を選べる。
+ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の検討事項を見比べ、必要な一件を選べる。
 
 - [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIMのCI、保留中のWorkの公布を扱う。
-- [要望のラベル](../../../situations/INDEX.md#request)は、Situationの制定と公開手順の管理でAIに判断を委ねる事例を示す。
 - [再構成のコンテキスト](context/INDEX.md)には、これらの主題に関する設計の理由と根拠がある。
 
 ## 未決の配布範囲

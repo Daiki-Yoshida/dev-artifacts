@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-19-07-01-33
+- updated_at: 2026-12-19-07-04-26
 
 ## Current position
 
@@ -28,10 +28,9 @@ The [DIM-DOCKER procedure](context/development-environment/EXECUTION-ENVIRONMENT
 
 DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ENTRY.md) in the root README and AGENTS.md to introduce the project and direct people and agents to their respective documentation indexes.
 
-The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
+The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current discussion topics and select relevant entries.
 
 - [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, CI in DIM and the deferred Work announcement question.
-- [Request labels](../../../situations/INDEX.md#request) cover delegation to AI for Situation registration and public procedures.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
 ## Open distribution decision

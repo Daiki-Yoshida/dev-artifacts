@@ -1,6 +1,6 @@
 # Scope of AI decisions and actions
 
-- updated_at: 2026-12-19-07-01-33
+- updated_at: 2026-12-19-07-04-26
 
 ## Direction agreed with the author
 
@@ -12,14 +12,16 @@ ARA makes [keeping its understanding current](../../../../../../canon/dev-method
 
 ## Cases for testing the boundary
 
-- **Bug investigation.** Compare a request for a report with one that also delegates the decision to register findings worth tracking after investigation. [AOD-SITUATION](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) covers how to define and maintain each entry.
-- **Public procedures.** When an AI asked to run a check discovers a missing entry point, has it already been entrusted with the decision to establish one? The same question arises when changing or retiring a procedure. [DIM-PROCEDURE](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#必要な公開手順がないとき) covers disclosure to the user and responses to a missing entry point.
+- **Bug investigation.** A report of the findings can satisfy a request to investigate. If the delegation includes ongoing tracking, explain which situations warrant attention and why, then [register them](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md#制定の契機). [The author’s example of delegation](../self-application/AOD.md#project-situations)
+- **Public procedures.** An AI asked only to run a check needs separate agreement to create a new entry point. Where delegation includes maintaining public procedures, the AI can create a procedure, change its public contract or retire it under [DIM-PROCEDURE](../../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-PROCEDURE.md#手順を制定し入口を通じて公布する).
+
+L3 applies to registering a Situation and to creating a public procedure, changing its public contract or retiring it. When [broad prior delegation under A4](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md#主体間の調整と組み合わせる) covers the action and its effects, the AI gives advance notice, proceeds without renewed approval and reports the result.
 
 ## Name and current rules
 
 The author chose [AI Reasoning and Action (ARA)](../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The name covers how an AI thinks through a decision and how it acts on that decision. Autonomy within the accepted responsibility is part of the definition. [SCB on the unity of definition](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Five methodologies specify the actions covered. Registering a Situation and establishing, retiring or changing the public contract of a procedure require explicit agreement. Prior delegation can cover the specified action and its effects. The [delegation Situation](../../../../../situations/request/ai-reasoning-methodology/INDEX.md) covers both cases.
+[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Five methodologies specify the actions covered.
 
 ## Five questions from the documents-artifacts review
 
