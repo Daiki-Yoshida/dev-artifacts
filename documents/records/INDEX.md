@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-19-04-55-51
+- updated_at: 2026-12-19-07-06-51
 
 This collection preserves original discussions and materials about the development philosophy, methodologies and DevArtifacts itself. Choose a thread by the sequence of events you want to trace.
 
@@ -35,7 +35,7 @@ This collection preserves original discussions and materials about the developme
 ## Development methodology
 
 - [Establishing AI-Oriented Documentation](./dev-methodology-ai-oriented-documentation/INDEX.md) — Discussions and contemporary materials on AOD's Git and GitHub dependencies, hierarchical indexes and labels, record capture, versioning, shared vocabulary, translation, AI document notation, composition, project entry points and application in DevArtifacts.
-- [AI Reasoning and Action](./dev-methodology-ai-reasoning-and-action/INDEX.md) — How ARA applies SERA to AI decisions, protects secrets and defines three levels of coordination for actions specified by each methodology.
+- [AI Reasoning and Action](./dev-methodology-ai-reasoning-and-action/INDEX.md) — How ARA applies SERA to AI decisions, protects secrets and defines ongoing responsibilities, direct reporting, discretion and coordination.
 - [Common methodology rules](./dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, the choice of the term "開発技法", the convention for naming individual techniques, the relationship between practical use and abstraction, and how methodologies depend on and implement each other’s contracts.
 - [Verifying contracts and outcomes](./dev-methodology-contract-and-outcome-verification/INDEX.md) — How to check both contract compliance and fulfillment of requirements when adopting a design principle.
 - [Development Testing and Verification](./dev-methodology-development-testing-and-verification/INDEX.md) — How DTV grew beyond software verification, the roles of its four techniques and the decisions on timing, adoption and dependencies.
