@@ -1,16 +1,20 @@
 # Rebuild status
 
-- updated_at: 2026-12-18-23-11-56
+- updated_at: 2026-12-19-01-30-31
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name) and DTV. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV and ARA. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-Resume with the [current grouping](context/development-environment/RESPONSIBILITIES.md). PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md). It covers testing and verification across development domains.
+The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. [Delegation cases](context/ai-reasoning/INDEX.md) remain open for Situation registration and public procedures.
+
+## Existing methodologies and their application
+
+Under the [current division of responsibilities](context/development-environment/RESPONSIBILITIES.md), PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md). It covers testing and verification across development domains.
 
 [DIM-CENTER](../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md) and DIM-DOCKER share the [current adoption scope of DIM-ENVIRONMENT](../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存). The first version requires DIM-PROCEDURE and DIM-MAKE wherever Make can be used. The author deferred [CI guidance](../../../situations/discussion/continuous-integration/INDEX.md).
 
@@ -27,7 +31,7 @@ DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-docu
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current questions and requests and select relevant entries.
 
 - [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, CI in DIM and the deferred Work announcement question.
-- [Request labels](../../../situations/INDEX.md#request) cover the intended treatment of delegation in a future methodology on AI reasoning.
+- [Request labels](../../../situations/INDEX.md#request) cover open questions about delegating decisions to AI.
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
 ## Open distribution decision

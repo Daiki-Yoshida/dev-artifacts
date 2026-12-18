@@ -1,16 +1,20 @@
 # 再構成の現状
 
-- updated_at: 2026-12-18-23-11-56
+- updated_at: 2026-12-19-01-30-31
 
 ## 現在地
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTVがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARAがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 [CANON](../../../../../canon/INDEX.md)はプロジェクトルートに置く。[原記録の保管場所](../../../../records/INDEX.md)では、CANONとプロジェクトの資料をthreadごとにまとめる。[自己適用規則](../../../SELF-APPLICATION.md#canon原記録配布)
 
 ## 現在の議論
 
-[現在の責務のまとめ方](context/development-environment/RESPONSIBILITIES.md)から再開する。PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
+[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。Situationの制定と公開手順に関する[判断の委任](context/ai-reasoning/INDEX.md)は引き続き検討する。
+
+## 既存の方法論と適用状況
+
+[現在の責務の分担](context/development-environment/RESPONSIBILITIES.md)では、PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
 
 [DIM-CENTER](../../../../../canon/dev-methodology/development-infrastructure-management/TECHNIQUE-DIM-CENTER.md)とDIM-DOCKERは[DIM-ENVIRONMENTの現行の採用範囲](../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#採用条件と採用依存)を共有する。初版ではMakeを利用できる環境でDIM-PROCEDUREとDIM-MAKEをともに必須とする。創案者は[CI技法の検討](../../../situations/discussion/continuous-integration/INDEX.md)を保留した。
 
@@ -27,7 +31,7 @@ DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-d
 ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の論点や要望を見比べ、必要な一件を選べる。
 
 - [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIMのCI、保留中のWorkの公布を扱う。
-- [要望のラベル](../../../situations/INDEX.md#request)は、今後策定するAIの思考に関する方法論で委任をどう扱いたいかを示す。
+- [要望のラベル](../../../situations/INDEX.md#request)は、AIへの判断の委任に関する未決事項を示す。
 - [再構成のコンテキスト](context/INDEX.md)には、これらの主題に関する設計の理由と根拠がある。
 
 ## 未決の配布範囲

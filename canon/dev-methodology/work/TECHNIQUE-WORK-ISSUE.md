@@ -1,6 +1,6 @@
 # WORK-ISSUE技法
 
-- updated_at: 2026-12-15-00-07-27
+- updated_at: 2026-12-19-04-48-19
 
 **WORK-ISSUE技法は、Workの存在と契約、その変更、履行状況と結果を、GitHub Issueを通じて関係する主体に公布・通達する技法である。** 契約を関係者が参照できる形で示し、変更や結果を必要な相手に伝える。その窓口となる専用のGitHub IssueをWork Issueと呼び、一件のWorkに一つ対応させる。WORK-IDENTITY技法（参照：`dev-methodology/work/TECHNIQUE-WORK-IDENTITY.md`）・WORK-DOCUMENTS技法（参照：`dev-methodology/work/TECHNIQUE-WORK-DOCUMENTS.md`）
 
@@ -14,6 +14,13 @@
 ## Issueの操作を分担する
 
 Issueの新設・本文編集・コメント・Closeは、対象のリポジトリとIssueについて、プロジェクトの運用規則や合意でその操作を任された主体が行う。GitHubで操作できても、チームが専用Issueの作成を認めていないリポジトリには作成しない。分担が不明な場合は、対象の操作を保留して確認する。EIC哲学の作用の制御と契約の維持（参照：`dev-philosophy/eic/PHILOSOPHY.md#作用の制御と契約の維持`）
+
+AIがGitHub上で行うWork Issueの新設・本文編集・コメント投稿・Closeにそれぞれ適用する。対象のリポジトリと操作を明示した分担は、その範囲で事前委任として扱う。
+
+```ara-coordination
+L3-Confirm
+AIは実行内容と影響を事前に通達し、必要な明示的合意を確認したうえで実行し、結果を報告する。
+```
 
 たとえば、専用Issueの新設を管理担当者が担うチームでは、修正を担当する開発者が所定の経路で対象リポジトリと[本文に必要な情報](#work-issueの本文に書くこと)を管理担当者に伝える。管理担当者は同じWorkの専用Issueが既にあるか確かめ、なければ作成し、そのURLを共有する。以後はその一件を使う。更新やCloseを別の担当者に引き継ぐ場合も、対象のURLと変更内容を伝え、実際の反映を確かめる。
 

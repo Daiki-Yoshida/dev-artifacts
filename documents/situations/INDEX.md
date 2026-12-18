@@ -1,6 +1,6 @@
 # Project Situations
 
-- updated_at: 2026-12-18-23-11-56
+- updated_at: 2026-12-19-01-07-18
 
 These are the situations DevArtifacts currently tracks, grouped by type. The value in brackets gives the importance of each situation. Open an entry for its scope, evidence and related Work.
 
@@ -12,4 +12,4 @@ These are the situations DevArtifacts currently tracks, grouped by type. The val
 
 ## ./request/
 
-- [AI reasoning and delegated decisions](./request/ai-reasoning-methodology/INDEX.md) — [3] A future methodology will address when AI may register Situations or establish, change or retire public procedures.
+- [AI reasoning and delegated decisions](./request/ai-reasoning-methodology/INDEX.md) — [3] In ARA, the scope of delegation to AI for registering Situations and establishing, changing or retiring public procedures remains open.
