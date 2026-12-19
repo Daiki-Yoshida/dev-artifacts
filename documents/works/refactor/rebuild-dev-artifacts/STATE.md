@@ -1,20 +1,30 @@
 # Rebuild status
 
-- updated_at: 2026-12-20-00-49-39
+- updated_at: 2026-12-20-07-01-31
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV, ARA and PDI. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV, ARA, PDI and GVC. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-[PDI](../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md) now covers design and implementation in every project that involves programming. It has no common adoption dependencies. The [nine PDI techniques](../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md) share those adoption rules. The author adopted [PDI-PERFORMANCE](../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md) to prevent performance problems and preserve capacity for future growth. Whether to expand the existing techniques for asynchronous and concurrent operations remains open. The [PDI design context](context/distribution/METHODOLOGY-REVIEW.md) explains how to interpret individual design principles. The author deferred consideration of a separate methodology for change and compatibility management.
+The [review of earlier practices](context/distribution/METHODOLOGY-REVIEW.md#review-outcome) is complete. The [first distribution proposal](context/distribution/FIRST-PACK.md) maps one existing Work to the guidance and evidence needed for implementation, verification and handover. Confirm the activities with the author before preparing the pack.
+
+## Git version control
+
+[Git Version Control (GVC)](../../../../canon/dev-methodology/git-version-control/GVC.md) manages the state and evolution of development targets with Git as a fixed dependency. [GVC-NAMING](../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-NAMING.md) covers branch and tag names. [GVC-COMMIT](../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-COMMIT.md) covers how to group changes and record the reasons for them. [GVC-PUSH](../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-PUSH.md) covers destinations, history, effects and verification of the remote update. L3 applies to every push by an AI. All projects must adopt GVC and all its techniques. Branch names, tag names and prefixes use English. Branches and commit subjects use the same term for the same kind of change. Each project chooses one language for commit subjects and bodies.
+
+## PDI progress
+
+[PDI](../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md) now covers design and implementation in every project that involves programming. It has no common adoption dependencies. The [ten PDI techniques](../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md) share those adoption rules. The author adopted [PDI-PERFORMANCE](../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md) to prevent performance problems and preserve capacity for future growth. Each project designs asynchronous and concurrent operations according to its implementation needs, applying SERA and the existing PDI techniques. The [PDI design context](context/distribution/METHODOLOGY-REVIEW.md) explains how to interpret individual design principles.
+
+The author adopted [PDI-COMPATIBILITY](../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-COMPATIBILITY.md) as a separate technique. It covers designing for mixed versions, tracing the impact of changes on callers, implementations and stored data, and maintaining, migrating or retiring earlier contracts.
 
 ## Existing methodologies and their application
 
-The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [five ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
+The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply to the actions each methodology specifies. The canon now covers [five ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
 
 Under the [current division of responsibilities](context/development-environment/RESPONSIBILITIES.md), PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md). It covers testing and verification across development domains.
 
@@ -32,11 +42,11 @@ DevArtifacts uses [AOD-ENTRY](../../../../canon/dev-methodology/ai-oriented-docu
 
 The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) is in use here. [Project Situations](../../../situations/INDEX.md) lets readers compare current discussion topics and select relevant entries.
 
-- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, CI in DIM and the deferred Work announcement question.
+- [Discussion labels](../../../situations/INDEX.md#discussion) cover distribution, [Work targets and authority](../../../situations/discussion/work-targets-and-authority/INDEX.md), [extensibility, ease of change and maintainability in PDI](../../../situations/discussion/pdi-design-for-change/INDEX.md), CI in DIM, Work announcements, [change and migration procedures by methodology](../../../situations/discussion/methodology-specific-migrations/INDEX.md) and [Diagnosis and recovery after a failure](../../../situations/discussion/diagnosis-and-recovery/INDEX.md).
 - [Rebuild context](context/INDEX.md) holds the design rationale and evidence behind these topics.
 
 ## Open distribution decision
 
-The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) is deferred until the author can assess gaps in the methodologies against the intended activities. Record the selection in the Work contract and identify the dependencies the pack must carry. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
+The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) is under discussion. Record the selection in the Work contract and identify the dependencies the pack must carry. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
 
 Pack preparation and the check from a recipient project's perspective are pending. When a pack is available, record the revision supplied and what an AI could do with that pack alone.

@@ -1,12 +1,12 @@
 # First distribution scope
 
-- updated_at: 2026-12-18-03-50-11
+- updated_at: 2026-12-20-07-01-31
 
 ```yaml
 importance: 4
 ```
 
-A recipient AI can read only the files in `artifacts/`. The author deferred selecting the scope of the first pack to focus on developing the methodologies. Once the practices are concrete enough to assess, the author will review which activities the recipient AI could carry out and what guidance is still missing, then decide which activities and methodologies to cover alongside SERA.  AOD and Work are candidates.
+The author has resumed scope selection after the methodology review. A recipient AI gets its DevArtifacts guidance solely from `artifacts/`. AOD and Work are initial candidates. The [current proposal](../../../works/refactor/rebuild-dev-artifacts/context/distribution/FIRST-PACK.md) compares resuming and documenting a Work with taking it through implementation, verification and handover. The latter exercises SERA and all eight methodologies. The author has yet to confirm the activities and coverage.
 
 The selection determines which dependencies the pack must include. For example, a recipient using Work to preserve a conversation needs the relevant AOD-RECORDS instructions in the pack.
 

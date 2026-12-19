@@ -1,5 +1,5 @@
 # First distribution scope
 
-- updated_at: 2026-12-18-03-50-11
+- updated_at: 2026-12-20-07-01-31
 
-- [First distribution scope](./SITUATION.md) — When to revisit the scope and how the selection affects the pack and its acceptance check.
+- [First distribution scope](./SITUATION.md) — Proposed activities and how their scope affects dependencies and acceptance checks.

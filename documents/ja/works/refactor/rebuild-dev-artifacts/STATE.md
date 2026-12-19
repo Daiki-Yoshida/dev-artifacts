@@ -1,20 +1,30 @@
 # 再構成の現状
 
-- updated_at: 2026-12-20-00-49-39
+- updated_at: 2026-12-20-07-01-31
 
 ## 現在地
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARA・PDIがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARA・PDI・GVCがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 [CANON](../../../../../canon/INDEX.md)はプロジェクトルートに置く。[原記録の保管場所](../../../../records/INDEX.md)では、CANONとプロジェクトの資料をthreadごとにまとめる。[自己適用規則](../../../SELF-APPLICATION.md#canon原記録配布)
 
 ## 現在の議論
 
-プログラミングを行うすべてのプロジェクトで[プログラミング設計・実装方法論（PDI方法論）](../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md)を必ず採用する。共通の採用依存はない。[PDIの9技法](../../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md)もこの採用条件と採用依存を継承する。創案者は性能上の問題を予防し、将来の拡張に備えた余裕を保つために[PDI-PERFORMANCE技法](../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md)を採用した。非同期・並行処理について既存技法を補強するかは未決である。個々の設計原則をどう解釈するかは[PDIを考える前提](context/distribution/METHODOLOGY-REVIEW.md)に記した。創案者は変更・互換性管理を独立した方法論として扱うかの検討を保留した。
+[旧版からの取り込み調査](context/distribution/METHODOLOGY-REVIEW.md#検討結果)は一区切りとした。[初回配布の検討案](context/distribution/FIRST-PACK.md)では、既存のWorkを一件引き継ぎ、実装・検証・引継ぎを行うために必要な指針と根拠を整理した。配布物の作成に先立ち、対象とする活動を創案者と確認する。
+
+## Gitバージョン管理
+
+[Gitバージョン管理方法論（GVC）](../../../../../canon/dev-methodology/git-version-control/GVC.md)では、Gitを共通の固定依存として、開発対象の状態と変遷を管理する。[GVC-NAMING技法](../../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-NAMING.md)はブランチとタグの命名を、[GVC-COMMIT技法](../../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-COMMIT.md)はコミット単位と変更理由の記録を扱う。[GVC-PUSH技法](../../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-PUSH.md)は送信先・履歴・影響と反映結果の確認を扱い、AIのすべてのpushにL3を適用する。すべてのプロジェクトでGVCと配下の全技法を必ず採用する。ブランチ名・タグ名・接頭辞は英語とし、ブランチ名とコミット件名で同じ変更の種類には同じ語を使う。コミットの件名・本文の言語はプロジェクトごとに統一する。
+
+## PDIの整備状況
+
+プログラミングを行うすべてのプロジェクトで[プログラミング設計・実装方法論（PDI方法論）](../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md)を必ず採用する。共通の採用依存はない。[PDIの10技法](../../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md)もこの採用条件と採用依存を継承する。創案者は性能上の問題を予防し、将来の拡張に備えた余裕を保つために[PDI-PERFORMANCE技法](../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md)を採用した。非同期・並行処理の設計は、各プロジェクトでSERAと既存のPDI技法に基づき、実装対象に応じて決める。個々の設計原則をどう解釈するかは[PDIを考える前提](context/distribution/METHODOLOGY-REVIEW.md)に記した。
+
+創案者は[PDI-COMPATIBILITY技法](../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-COMPATIBILITY.md)を独立した技法として採用した。異なる版を組み合わせて使うための設計、変更が呼び出し側・実装側・保存済みデータに及ぼす影響の調査、旧契約の継続・移行・終了を扱う。
 
 ## 既存の方法論と適用状況
 
-[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。[ARA-COORDINATION技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)の三段階を5方法論の12か所に適用した。[ARAの五つの責務と直接の報告](context/ai-reasoning/SCOPE.md)を本文に反映した。[ARA-AUTONOMY技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)は裁量を四段階で定める。指定がなければA2を使う。A4の包括的な事前委任が及ぶ範囲では、L3の事前通達・結果報告を保ち、再承認を待たずに実行できる。
+[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。[ARA-COORDINATION技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)の三段階は、各方法論が指定する行為に適用する。[ARAの五つの責務と直接の報告](context/ai-reasoning/SCOPE.md)を本文に反映した。[ARA-AUTONOMY技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)は裁量を四段階で定める。指定がなければA2を使う。A4の包括的な事前委任が及ぶ範囲では、L3の事前通達・結果報告を保ち、再承認を待たずに実行できる。
 
 [現在の責務の分担](context/development-environment/RESPONSIBILITIES.md)では、PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
 
@@ -32,11 +42,11 @@ DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-d
 
 ここでは[AOD-SITUATION技法](../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md)を適用している。[プロジェクトの状況](../../../situations/INDEX.md)では、現在の検討事項を見比べ、必要な一件を選べる。
 
-- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、DIMのCI、保留中のWorkの公布を扱う。
+- [検討事項のラベル](../../../situations/INDEX.md#discussion)は配布、[作業対象の管理責務と操作権限](../../../situations/discussion/work-targets-and-authority/INDEX.md)、[PDIにおける拡張性・変更容易性・保守性](../../../situations/discussion/pdi-design-for-change/INDEX.md)、DIMのCI、Workの公布、[各方法論に固有の変更・移行手順](../../../situations/discussion/methodology-specific-migrations/INDEX.md)、[問題発生時の診断・復旧](../../../situations/discussion/diagnosis-and-recovery/INDEX.md)を扱う。
 - [再構成のコンテキスト](context/INDEX.md)には、これらの主題に関する設計の理由と根拠がある。
 
 ## 未決の配布範囲
 
-[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)の選定は、方法論の整備が進み、想定する活動に照らして不足を判断できる段階まで保留する。選定結果をWorkの契約に記録し、パックに含める必要がある依存先を特定する。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
+[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)の選定を再開した。選定結果をWorkの契約に記録し、パックに含める必要がある依存先を特定する。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
 
 配布パックの作成と、利用先プロジェクトの立場からの確認が残っている。パックが用意できたら、実際に渡した版と、そのパックだけでAIが何を実行できたかを記録する。
