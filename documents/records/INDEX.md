@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-19-07-06-51
+- updated_at: 2026-12-20-00-19-39
 
 This collection preserves original discussions and materials about the development philosophy, methodologies and DevArtifacts itself. Choose a thread by the sequence of events you want to trace.
 
@@ -39,6 +39,7 @@ This collection preserves original discussions and materials about the developme
 - [Common methodology rules](./dev-methodology-common-rules/INDEX.md) — Dependencies, responsibility for practical procedures, how an entry point conveys scope, the choice of the term "開発技法", the convention for naming individual techniques, the relationship between practical use and abstraction, and how methodologies depend on and implement each other’s contracts.
 - [Verifying contracts and outcomes](./dev-methodology-contract-and-outcome-verification/INDEX.md) — How to check both contract compliance and fulfillment of requirements when adopting a design principle.
 - [Development Testing and Verification](./dev-methodology-development-testing-and-verification/INDEX.md) — How DTV grew beyond software verification, the roles of its four techniques and the decisions on timing, adoption and dependencies.
+- [Programming Design and Implementation](./dev-methodology-programming-design-and-implementation/INDEX.md) — How SERA guides programming, the scope of PDI and its eight techniques, and how programmers choose implementations within a contract.
 - [Project root writes](./dev-methodology-project-root-write-boundary/INDEX.md) — Design proposal on the permitted write boundary and alternatives that fit within it.
 - [Self-Inclusive Project Management](./dev-methodology-self-inclusive-project-management/INDEX.md) — From SIPM and its Docker practices to the division of responsibilities between project structure (PSM), development infrastructure (DIM) and software verification (SV), including environment isolation, Docker, public procedures, Make and the decision to defer CI guidance.
 - [Rebuilding the Work methodology](./dev-methodology-work/INDEX.md) — Work Identity and adoption across projects, preservation and communication, shared context, worktrees, resource ownership, divergence and closure.
