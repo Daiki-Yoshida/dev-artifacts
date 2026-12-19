@@ -1,6 +1,6 @@
 # Distribution
 
-- updated_at: 2026-12-20-08-18-11
+- updated_at: 2026-12-20-08-54-22
 
 ## Install or update in a recipient project
 
@@ -40,3 +40,9 @@ A failed fetch or validation leaves the installed pack in place. If `documents/.
 ## Test delivery in DevArtifacts
 
 Run `make distribution-test` from the DevArtifacts root with Make, Bash and Git. The test uses a local Git server via the file protocol and a disposable recipient under `./tmp/`. It checks the current working pack byte for byte, ref selection, updates, rejected inputs and preservation of the recipient's files and Git index. For a delivery check against GitHub, use the published commit in a separate recipient and record the result. Evaluating how an AI applies the guidance is a separate check.
+
+## Maintain the pack in DevArtifacts
+
+1. Use the [Japanese canon](../canon/INDEX.md) and [self-application rules](./SELF-APPLICATION.md) for all editing decisions. Preserve the responsibility, rationale, adoption status, prerequisites, exceptions and actions a recipient needs. Apply AOD-NOTATION and AOD-COMPOSITION.
+2. Keep the SERA entry and four texts aligned with the philosophy. Match methodology paths to the source and maintain links within the pack. Keep coordination requirements with their actions. Update labels, references, timestamps and translations of the project documentation together.
+3. Check the changed decisions against the canon. Test the exact version to be released. Supply a recipient project with the pack alone as DevArtifacts guidance. Record the revision, scenario, instructions reached, actual outcome and limits. For example, check that a reader preserves the number of items in a saved game even when loading already succeeds.

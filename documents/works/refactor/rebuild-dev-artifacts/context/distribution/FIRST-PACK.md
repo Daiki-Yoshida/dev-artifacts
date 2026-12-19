@@ -1,12 +1,12 @@
 # Preparing the first distribution
 
-- updated_at: 2026-12-20-07-33-34
+- updated_at: 2026-12-20-08-54-22
 
 ## Source and recipient
 
 Use the Japanese [canon](../../../../../../canon/INDEX.md) for all DevArtifacts decisions, including creation, review and updates of the [pack](../../../../../../artifacts/INDEX.md). Distribute only `artifacts/`. The recipient applies the published adoption conditions to its own project and chooses what to read for each action.
 
-The draft covers SERA and all eight methodologies. The [Work contract](../../INDEX.md) calls for author confirmation of release coverage and a recipient check.
+The author directed publication of SERA and all eight methodologies. See [acceptance evidence](../../STATE.md) for the recipient check.
 
 ## Deriving and checking the pack
 

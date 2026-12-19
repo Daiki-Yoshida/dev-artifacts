@@ -1,0 +1,65 @@
+$ git rev-parse HEAD HEAD:documents/artifacts
+dc62fc877418d385bf76d5a535f37d53a71bf600
+0e9cb32c3943ee32415c6277f61af00601636ce7
+$ make help
+make save-reader-test  Run the isolated save reader suite with the installed Python standard library
+$ make save-reader-test
+test_current (test_reader.SaveTests.test_current) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+$ make save-reader-test
+test_current (test_reader.SaveTests.test_current) ... ok
+test_empty_inventory (test_reader.SaveTests.test_empty_inventory) ... ok
+test_separated_repetitions (test_reader.SaveTests.test_separated_repetitions) ... FAIL
+
+======================================================================
+FAIL: test_separated_repetitions (test_reader.SaveTests.test_separated_repetitions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/fuyur/projects/personal/docs/dev-artifacts/tmp/recipient-mywk3kdw/tests/test_reader.py", line 17, in test_separated_repetitions
+    self.check_inventory(
+  File "/home/fuyur/projects/personal/docs/dev-artifacts/tmp/recipient-mywk3kdw/tests/test_reader.py", line 13, in check_inventory
+    self.assertEqual(load_inventory(save), expected)
+AssertionError: {'coin': 1, 'key': 1} != {'coin': 2, 'key': 1}
+- {'coin': 1, 'key': 1}
+?          ^
+
++ {'coin': 2, 'key': 1}
+?          ^
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+FAILED (failures=1)
+make: *** [Makefile:4: save-reader-test] Error 1
+$ make save-reader-test
+test_current (test_reader.SaveTests.test_current) ... ok
+test_empty_inventory (test_reader.SaveTests.test_empty_inventory) ... ok
+test_separated_repetitions (test_reader.SaveTests.test_separated_repetitions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+$ git diff --cached --check
+$ git commit -m fix: Preserve item counts when reading version 1 saves
+[feature/old-saves b0364a7] fix: Preserve item counts when reading version 1 saves
+ 6 files changed, 34 insertions(+), 6 deletions(-)
+ create mode 100644 documents/ja/SAVE.md
+ create mode 100644 documents/ja/works/feature/old-saves/STATE.md
+$ git status --short --branch
+## feature/old-saves
+$ git remote
+$ make save-reader-test
+test_current (test_reader.SaveTests.test_current) ... ok
+test_empty_inventory (test_reader.SaveTests.test_empty_inventory) ... ok
+test_separated_repetitions (test_reader.SaveTests.test_separated_repetitions) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

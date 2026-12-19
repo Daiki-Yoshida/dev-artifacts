@@ -1,8 +1,8 @@
 # Methodology review for the first pack
 
-- updated_at: 2026-12-20-07-33-34
+- updated_at: 2026-12-20-08-54-22
 
-The author chose **Programming Design and Implementation (PDI)**, English directory name `programming-design-and-implementation`. PDI covers the act of programming, including product code, tests and development scripts. Design and implementation have distinct responsibilities within one methodology. The [first pack selection](../../../../../situations/discussion/first-pack-scope/SITUATION.md) remains open.
+The author chose **Programming Design and Implementation (PDI)**, English directory name `programming-design-and-implementation`. PDI covers the act of programming, including product code, tests and development scripts. Design and implementation have distinct responsibilities within one methodology. The [first distribution](../../STATE.md) includes PDI.
 
 ## Review order
 

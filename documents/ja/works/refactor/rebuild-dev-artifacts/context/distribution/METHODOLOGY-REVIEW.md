@@ -1,8 +1,8 @@
 # 初回配布に向けた開発方法論の検討
 
-- updated_at: 2026-12-20-07-33-34
+- updated_at: 2026-12-20-08-54-22
 
-創案者は**プログラミング設計・実装方法論（Programming Design and Implementation、略称PDI）**を採用し、英語のディレクトリ名を `programming-design-and-implementation` とした。PDIはプログラミングという行為を対象とし、製品コード、テスト、開発用スクリプトのプログラミングも含む。設計と実装は責務を区別し、一つの方法論で扱う。[初回配布の範囲](../../../../../situations/discussion/first-pack-scope/SITUATION.md)は未決である。
+創案者は**プログラミング設計・実装方法論（Programming Design and Implementation、略称PDI）**を採用し、英語のディレクトリ名を `programming-design-and-implementation` とした。PDIはプログラミングという行為を対象とし、製品コード、テスト、開発用スクリプトのプログラミングも含む。設計と実装は責務を区別し、一つの方法論で扱う。[初回配布](../../STATE.md)にPDIを収録した。
 
 ## 検討順序
 
