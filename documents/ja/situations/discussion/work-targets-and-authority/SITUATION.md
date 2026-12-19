@@ -1,12 +1,12 @@
 # 作業対象の管理責務と操作権限
 
-- updated_at: 2026-12-20-06-59-56
+- updated_at: 2026-12-20-08-55-09
 
 ```yaml
 importance: 3
 ```
 
-一件のWorkでも、作業文書を保守する主体、コードを管理する主体、共有先への変更を認める主体は異なり得る。[再構成のWork `refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) では、編集・検証・コミット・push・Issueへの投稿・作業場所の撤去を通じて、何を誰が管理し、どの操作をどこまで許され、実際に何へ作用するかを対応付けて維持する方法を検討している。
+一件のWorkでも、作業文書を保守する主体、コードを管理する主体、共有先への変更を認める主体は異なり得る。[再構成のWork `refactor/rebuild-dev-artifacts`](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/ja/works/refactor/rebuild-dev-artifacts/INDEX.md) では、編集・検証・コミット・push・Issueへの投稿・作業場所の撤去を通じて、何を誰が管理し、どの操作をどこまで許され、実際に何へ作用するかを対応付けて維持する方法を継続課題として記録した。
 
 ## Plaruで確認したこと
 

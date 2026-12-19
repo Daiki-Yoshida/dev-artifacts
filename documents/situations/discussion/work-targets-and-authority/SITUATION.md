@@ -1,12 +1,12 @@
 # Work targets and authority
 
-- updated_at: 2026-12-20-06-59-56
+- updated_at: 2026-12-20-08-55-09
 
 ```yaml
 importance: 3
 ```
 
-Within one Work, different parties can maintain the Work documents, own the code and authorize changes to a shared destination. The [rebuild Work `refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) is considering how to keep ownership, permission and actual effects aligned when editing, verifying, committing, pushing, posting to Issues and removing worktrees.
+Within one Work, different parties can maintain the Work documents, own the code and authorize changes to a shared destination. The [rebuild Work `refactor/rebuild-dev-artifacts`](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/works/refactor/rebuild-dev-artifacts/INDEX.md) identified the open question of how to keep ownership, permission and actual effects aligned when editing, verifying, committing, pushing, posting to Issues and removing worktrees.
 
 ## Evidence from Plaru
 

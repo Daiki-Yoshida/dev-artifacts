@@ -1,6 +1,6 @@
 # Extensibility, ease of change and maintainability in PDI
 
-- updated_at: 2026-12-20-01-31-05
+- updated_at: 2026-12-20-08-55-09
 
 ```yaml
 importance: 2
@@ -12,4 +12,4 @@ While reviewing individual SOLID principles through SERA, the author deferred de
 
 When revisiting this question, compare a game that manages physical and magical attacks together with one that promises mod authors can add attack types. When a programmer wants to make future extensions easier, which changes should each boundary accommodate? Check whether the existing techniques leave gaps in deciding when different reasons for change warrant revisiting responsibilities or when to provide an extension mechanism.
 
-The Work [`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) uses the [PDI review criteria](../../../works/refactor/rebuild-dev-artifacts/context/distribution/METHODOLOGY-REVIEW.md#how-the-author-approaches-pdi) to assess the need for additional practices. [Earlier discussion of existing design knowledge, messages 113–127](../../../records/dev-methodology-programming-design-and-implementation/2026-12-20-01-pdi-foundations-and-techniques/DIALOGUE.md)
+The Work [`refactor/rebuild-dev-artifacts`](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/works/refactor/rebuild-dev-artifacts/INDEX.md) used the [PDI review criteria](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/works/refactor/rebuild-dev-artifacts/context/distribution/METHODOLOGY-REVIEW.md#how-the-author-approaches-pdi) to assess the need for additional practices. [Earlier discussion of existing design knowledge, messages 113–127](../../../records/dev-methodology-programming-design-and-implementation/2026-12-20-01-pdi-foundations-and-techniques/DIALOGUE.md)

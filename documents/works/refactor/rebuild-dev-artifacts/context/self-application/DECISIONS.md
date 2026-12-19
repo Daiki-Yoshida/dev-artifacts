@@ -1,10 +1,10 @@
 # Decisions and their owners
 
-- updated_at: 2026-12-14-17-51-38
+- updated_at: 2026-12-20-08-55-09
 
 Use SERA as the basis for decisions in this rebuild. Use Work to manage the branch effort and AOD to maintain its documentation. A decision about which methodology to ship belongs to this Work. If applying a technique reveals a problem with its general contract, discuss the intended rule with the author and edit the corresponding Japanese canon text when agreed. [Self-application](../../../../../SELF-APPLICATION.md) · [How to edit the canon](../../../../../../canon/EDITING.md)
 
-Keep current progress and the remaining acceptance checks in [Work state](../../STATE.md). Preserve the reasoning behind decisions in the relevant context topic. Use [Project Situations](../../../../../situations/INDEX.md) for circumstances that still matter to other activities. For example, the distribution discussion describes the unresolved scope, while this Work owns recording the selection and testing the pack. The discussion adopting this Work is in its own records. Earlier discussions about the methodologies remain in their existing repository threads. [Work adoption](../../records/work-scope/INDEX.md) · [Work methodology decisions](../../../../../records/dev-methodology-work/INDEX.md) · [AOD methodology decisions](../../../../../records/dev-methodology-ai-oriented-documentation/INDEX.md)
+Keep current progress and the remaining acceptance checks in [Work state](../../STATE.md). Preserve the reasoning behind decisions in the relevant context topic. Use [Project Situations](../../../../../situations/INDEX.md) for circumstances that still matter to other activities. For example, the distribution discussion describes the unresolved scope, while this Work owns recording the selection and testing the pack. The discussion adopting this Work is in its own records. Earlier discussions about the methodologies remain in their existing repository threads. [Work adoption](../../../../../records/works/refactor/rebuild-dev-artifacts/work-scope/INDEX.md) · [Work methodology decisions](../../../../../records/dev-methodology-work/INDEX.md) · [AOD methodology decisions](../../../../../records/dev-methodology-ai-oriented-documentation/INDEX.md)
 
 ## Scope and communication
 

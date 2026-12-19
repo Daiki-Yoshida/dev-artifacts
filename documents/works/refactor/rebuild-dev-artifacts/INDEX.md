@@ -1,6 +1,6 @@
 # Rebuild DevArtifacts
 
-- updated_at: 2026-12-20-08-54-22
+- updated_at: 2026-12-20-08-55-09
 
 Work Identity and branch: `refactor/rebuild-dev-artifacts`. Rebuild DevArtifacts so an AI working in another project can apply SERA and the methodologies selected for the first distribution. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
@@ -13,4 +13,4 @@ Work Identity and branch: `refactor/rebuild-dev-artifacts`. Rebuild DevArtifacts
 
 - [State](./STATE.md) — Final scope, release revision, acceptance results, verification limits and handover.
 - [Context](./context/INDEX.md) — SERA design criteria, the pack boundary and decisions behind applying AOD and Work during the rebuild.
-- [Records](./records/INDEX.md) — Original exchanges and evidence specific to this Work.
+- [Records](../../../records/works/refactor/rebuild-dev-artifacts/INDEX.md) — Original exchanges and evidence specific to this Work.

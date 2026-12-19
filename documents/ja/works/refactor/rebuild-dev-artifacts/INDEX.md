@@ -1,6 +1,6 @@
 # DevArtifactsの再構成
 
-- updated_at: 2026-12-20-08-54-22
+- updated_at: 2026-12-20-08-55-09
 
 Work Identityとブランチは `refactor/rebuild-dev-artifacts`。他のプロジェクトで活動するAIが、SERAと初回配布に選んだ方法論を適用できるようにDevArtifactsを再構成する。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
@@ -13,4 +13,4 @@ Work Identityとブランチは `refactor/rebuild-dev-artifacts`。他のプロ�
 
 - [現状](./STATE.md) — 確定した範囲、公開版、受入確認の結果と限界、引継ぎ先。
 - [コンテキスト](./context/INDEX.md) — SERAに基づく設計の判断基準、配布範囲、再構成でAODとWorkを適用する際の判断。
-- [原記録](../../../../works/refactor/rebuild-dev-artifacts/records/INDEX.md) — このWork固有の対話の原文と根拠。
+- [原記録](../../../../records/works/refactor/rebuild-dev-artifacts/INDEX.md) — このWork固有の対話の原文と根拠。

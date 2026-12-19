@@ -1,6 +1,6 @@
 # PDIにおける拡張性・変更容易性・保守性
 
-- updated_at: 2026-12-20-01-31-05
+- updated_at: 2026-12-20-08-55-09
 
 ```yaml
 importance: 2
@@ -12,4 +12,4 @@ importance: 2
 
 再検討の際は、ゲーム側が物理攻撃と魔法攻撃の関係を一体で管理する場合と、MODの作者が攻撃属性を追加できると約束する場合を比べる。将来の拡張を容易にしたいという欲求があるとき、どの変更をどの境界で受け入れるか。変更理由の違いから責務を見直す場面や、拡張の仕組みを設ける場面について、現行の技法で判断しづらい点が残るかを確かめる。
 
-[`refactor/rebuild-dev-artifacts`](../../../works/refactor/rebuild-dev-artifacts/INDEX.md) では、[PDIの検討方針](../../../works/refactor/rebuild-dev-artifacts/context/distribution/METHODOLOGY-REVIEW.md#pdiを考える前提)に沿って、実践方法を追加する必要性を判断する。[既存の設計知識の活用に関する対話、113〜127件目](../../../../records/dev-methodology-programming-design-and-implementation/2026-12-20-01-pdi-foundations-and-techniques/DIALOGUE.md)
+[`refactor/rebuild-dev-artifacts`](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/ja/works/refactor/rebuild-dev-artifacts/INDEX.md) では、[PDIの検討方針](https://github.com/Daiki-Yoshida/dev-artifacts/blob/1096b91063b6418ec7b842e3644b70502ce2da2f/documents/ja/works/refactor/rebuild-dev-artifacts/context/distribution/METHODOLOGY-REVIEW.md#pdiを考える前提)に沿って、実践方法を追加する必要性を検討した。[既存の設計知識の活用に関する対話、113〜127件目](../../../../records/dev-methodology-programming-design-and-implementation/2026-12-20-01-pdi-foundations-and-techniques/DIALOGUE.md)
