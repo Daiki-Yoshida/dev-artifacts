@@ -1,6 +1,6 @@
 # Rebuild status
 
-- updated_at: 2026-12-19-22-34-53
+- updated_at: 2026-12-20-00-49-39
 
 ## Current position
 
@@ -10,7 +10,7 @@ The [canon](../../../../canon/INDEX.md) lives at the project root. The [record c
 
 ## Current discussion
 
-[PDI](../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md) now covers design and implementation in every project that involves programming. It has no common adoption dependencies. The [eight PDI techniques](../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md) share those adoption rules. Their examples illustrate how to apply SERA in code. The [PDI design context](context/distribution/METHODOLOGY-REVIEW.md) explains how to interpret individual design principles. The author deferred consideration of a separate methodology for change and compatibility management.
+[PDI](../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md) now covers design and implementation in every project that involves programming. It has no common adoption dependencies. The [nine PDI techniques](../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md) share those adoption rules. The author adopted [PDI-PERFORMANCE](../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md) to prevent performance problems and preserve capacity for future growth. Whether to expand the existing techniques for asynchronous and concurrent operations remains open. The [PDI design context](context/distribution/METHODOLOGY-REVIEW.md) explains how to interpret individual design principles. The author deferred consideration of a separate methodology for change and compatibility management.
 
 ## Existing methodologies and their application
 

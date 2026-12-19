@@ -1,6 +1,6 @@
 # Methodology review for the first pack
 
-- updated_at: 2026-12-20-00-12-22
+- updated_at: 2026-12-20-00-49-39
 
 The author chose **Programming Design and Implementation (PDI)**, English directory name `programming-design-and-implementation`. PDI covers the act of programming, including product code, tests and development scripts. Design and implementation have distinct responsibilities within one methodology. The placement of change and compatibility management and the [first pack selection](../../../../../situations/discussion/first-pack-scope/SITUATION.md) remain open.
 
@@ -21,6 +21,10 @@ The author developed a personal view of responsibility and boundaries through pr
 In PDI discussions and texts, name the specific idea under consideration. Avoid the umbrella term for programming with objects because people use it for conflicting claims. The author values encapsulation and sees important insights in individual SOLID principles. State the interpretation, whose responsibility it concerns and where it applies. Use SERA to judge whether and how to apply it. For example, when discussing encapsulation, explain what callers can rely on and what the implementation can decide internally.
 
 Classes, interfaces, functions, structs and modules are language mechanisms whose actual properties can inform the choice of a grouping from the outset. A programmer can define a responsibility and implement it in the same act.
+
+## Performance in PDI
+
+The author wants to prevent avoidable slowdowns, especially in foundations such as coordinate management and pathfinding. Keeping these operations lightweight for future expansion can be a present goal even when the scale and numerical targets are open. The need for a particular optimization is a separate decision under SERA’s AON principle. [PDI-PERFORMANCE](../../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md) illustrates the trade-off between scanning coordinates repeatedly and building a set once per search.
 
 ## Starting point for items 1 and 2
 

@@ -1,6 +1,6 @@
 # 再構成の現状
 
-- updated_at: 2026-12-19-22-34-53
+- updated_at: 2026-12-20-00-49-39
 
 ## 現在地
 
@@ -10,7 +10,7 @@ Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発�
 
 ## 現在の議論
 
-プログラミングを行うすべてのプロジェクトで[プログラミング設計・実装方法論（PDI方法論）](../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md)を必ず採用する。共通の採用依存はない。[PDIの8技法](../../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md)もこの採用条件と採用依存を継承する。各技法ではSERAをコードで実践する例を示した。個々の設計原則をどう解釈するかは[PDIを考える前提](context/distribution/METHODOLOGY-REVIEW.md)に記した。創案者は変更・互換性管理を独立した方法論として扱うかの検討を保留した。
+プログラミングを行うすべてのプロジェクトで[プログラミング設計・実装方法論（PDI方法論）](../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md)を必ず採用する。共通の採用依存はない。[PDIの9技法](../../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md)もこの採用条件と採用依存を継承する。創案者は性能上の問題を予防し、将来の拡張に備えた余裕を保つために[PDI-PERFORMANCE技法](../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-PERFORMANCE.md)を採用した。非同期・並行処理について既存技法を補強するかは未決である。個々の設計原則をどう解釈するかは[PDIを考える前提](context/distribution/METHODOLOGY-REVIEW.md)に記した。創案者は変更・互換性管理を独立した方法論として扱うかの検討を保留した。
 
 ## 既存の方法論と適用状況
 
