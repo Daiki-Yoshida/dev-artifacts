@@ -1,18 +1,20 @@
 # Methodology review for the first pack
 
-- updated_at: 2026-12-19-09-00-44
+- updated_at: 2026-12-20-00-12-22
 
 The author chose **Programming Design and Implementation (PDI)**, English directory name `programming-design-and-implementation`. PDI covers the act of programming, including product code, tests and development scripts. Design and implementation have distinct responsibilities within one methodology. The placement of change and compatibility management and the [first pack selection](../../../../../situations/discussion/first-pack-scope/SITUATION.md) remain open.
 
 ## Review order
 
-1. **Programming design and implementation (PDI).** The author wants to follow SERA when programming. Develop concrete practices for design and implementation from SERA. Use the earlier `documents-artifacts` examples for reference.
+1. **Programming design and implementation (PDI).** The author wants to follow SERA when programming. Extract only concrete techniques and procedures from the earlier `documents-artifacts`. Evaluate each against SERA and the responsibilities already covered by PDI.
 2. **Change and compatibility management.** The author deferred the question of a separate methodology. Identify who relies on a contract, which guarantees must survive a change and how participants and stored data can migrate. Consider how much of this work applies across domains.
 3. **Diagnosis and recovery.** Compare faults in software, data and documents with DIM's recovery of interrupted environment operations. Identify any responsibility common to those cases.
 4. **Improvements to existing methodologies.** Review candidates such as reusable contract tests in DTV, incremental migration in DIM and handling externally maintained documents in AOD.
 5. **First pack selection.** Start from the activities a recipient AI should be able to perform. Identify the instructions and dependencies each activity requires, then check that the [pack alone](./PACK-BOUNDARY.md) supports it.
 
 ## How the author approaches PDI
+
+When reviewing PDI, look for places where a programmer might misinterpret SERA, overlook a necessary guarantee or need a specific procedure. The author wants programmers to draw on their own expertise, including methods absent from PDI. A worked example can show how to meet a guarantee while leaving the choice of implementation open. [PDI application](../../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md#技法の適用)
 
 The author developed a personal view of responsibility and boundaries through programming with objects, then generalized that view into SERA for development across domains. PDI brings SERA back to programming. The author questions how readily the original concept of an object extends to the scale of a function or smaller and to an entire program.
 
