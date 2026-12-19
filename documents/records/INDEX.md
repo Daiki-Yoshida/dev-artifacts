@@ -1,6 +1,6 @@
 # DevArtifacts records
 
-- updated_at: 2026-12-20-07-03-18
+- updated_at: 2026-12-20-08-39-08
 
 This collection preserves original discussions and materials about the development philosophy, methodologies and DevArtifacts itself. Choose a thread by the sequence of events you want to trace.
 
@@ -50,6 +50,7 @@ This collection preserves original discussions and materials about the developme
 
 ## Repository knowledge management
 
+- [Artifact distribution](./artifact-distribution/INDEX.md) — Deriving a pack from the canon, installing it in other projects and checking what recipients receive.
 - [Designing DevArtifacts records](./record-model-redesign/INDEX.md) — Discussion establishing threads and capture scope, with the record model and intake procedure from that time.
 - [Establishing editing rules for the DevArtifacts canon](./subject-model-redesign/INDEX.md) — The initial rules for editing philosophy and methodology texts, their revision to reflect how the author develops those texts, and the decision to name the collection CANON.
 - [DevArtifacts repository structure](./repository-structure/INDEX.md) — Decisions about where the canon, project documents and records belong and how the repository organizes its own operating rules.
