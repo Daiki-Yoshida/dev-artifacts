@@ -1,6 +1,6 @@
 # Self-application
 
-- updated_at: 2026-12-18-04-02-11
+- updated_at: 2026-12-20-04-06-48
 
 ## Before searching or editing
 
@@ -17,6 +17,10 @@ Use the [methodology index](../canon/dev-methodology/INDEX.md) to select the rul
 To resume work, select the [Work](./works/INDEX.md) and read its contract and `STATE.md`. For current issues and open questions, see [Project Situations](./situations/INDEX.md).
 
 This document records only decisions specific to DevArtifacts. For each local rule or exception, state what it covers and why. The canon governs the rest, including methodologies with no section here.
+
+## Git Version Control (GVC)
+
+DevArtifacts uses Japanese for commit subjects and bodies under [GVC-COMMIT](../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-COMMIT.md#件名と本文に変更の意味を残す) so readers can follow discussions of the canon and the reasons for changes in the same language.
 
 ## AI-Oriented Documentation (AOD)
 

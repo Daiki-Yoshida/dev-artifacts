@@ -1,6 +1,6 @@
 # 自己適用規則
 
-- updated_at: 2026-12-18-04-02-11
+- updated_at: 2026-12-20-04-06-48
 
 ## 検索・編集の前に
 
@@ -17,6 +17,10 @@ DevArtifactsは、自身が開発する開発哲学・開発方法論・開発�
 作業を再開するときは[Work](./works/INDEX.md)を選び、契約と `STATE.md` を読む。現状の課題と未決事項は[プロジェクトの状況](./situations/INDEX.md)で確認できる。
 
 本文書にはDevArtifacts固有の取り決めだけを記す。固有の規則や例外には、それぞれ対象範囲と理由を明記する。ここに節を設けていない方法論を含め、それ以外の範囲にはCANONを適用する。
+
+## Gitバージョン管理方法論（GVC）
+
+DevArtifactsでは、CANONの議論と変更理由を同じ言語で辿れるよう、[GVC-COMMIT技法](../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-COMMIT.md#件名と本文に変更の意味を残す)で定めるコミットの件名と本文に日本語を使う。
 
 ## AI指向文書運用方法論（AOD）
 

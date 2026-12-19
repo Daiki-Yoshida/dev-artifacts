@@ -1,6 +1,6 @@
 # WORK-IDENTITY技法
 
-- updated_at: 2026-12-19-04-48-19
+- updated_at: 2026-12-20-04-06-05
 
 **Workは、主体がある欲求を満たすために引き受けた一連の活動を、開始から終了まで一つの仕事として扱う単位である。**
 
@@ -49,7 +49,7 @@ AIは自律的に実行し、結果を報告する。
 
 調査や変更に着手するときは、その活動を既に引き受けているWorkがあるかを確かめる。該当するWorkがあれば、そのWork Identityに調査結果や変更、使用する資源を結び付ける。新たに仕事を引き受ける場合は、その責務に応じてWork Identityを定める。
 
-ブランチ名や参加リポジトリの識別名は、プロジェクトの規約に従う。
+ブランチ名はGVC-NAMING技法（参照：`dev-methodology/git-version-control/TECHNIQUE-GVC-NAMING.md#ブランチに名前を付ける`）に従って定める。参加リポジトリの識別名はプロジェクトの規約に従う。
 
 推薦の例なら、実験と実装で使った各ブランチ、比較結果、検証した版を、共通のWork Identityである `feature/recommendation` から辿れるようにする。「Workを進め、終える」（参照：`dev-methodology/work/LIFECYCLE.md`）
 

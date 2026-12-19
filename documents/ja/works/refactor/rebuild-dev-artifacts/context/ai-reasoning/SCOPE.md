@@ -1,6 +1,6 @@
 # AIの判断と行動の範囲
 
-- updated_at: 2026-12-19-07-04-26
+- updated_at: 2026-12-20-06-03-54
 
 ## 創案者と合意した方針
 
@@ -21,7 +21,7 @@ Situationの新規登録と公開手順の新設・公開契約の変更・廃�
 
 正式名は[AI思考・行動方法論（AI Reasoning and Action、略称ARA）](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)とした。AIが判断に至るまでの思考と、その判断に基づく行動の両方を名称に含めた。引き受けた責務の範囲での自律性は定義に表した。[SCBの定義の一体性](../../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、5方法論が対象の行為を指定している。
+[ARA-COORDINATION](../../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)は事前通達・合意・結果報告を定め、各方法論が対象の行為を指定する。たとえば、[GVC-PUSH技法](../../../../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-PUSH.md#aiがpushするときの合意)はAIによるすべてのpushにL3を指定する。今回の指示や事前委任が送信とその影響を含む場合、AIは事前通達後に再承認を待たずに実行し、結果を報告する。
 
 ## documents-artifactsの調査から得た五つの論点
 

@@ -1,6 +1,6 @@
 # Scope of AI decisions and actions
 
-- updated_at: 2026-12-19-07-04-26
+- updated_at: 2026-12-20-06-03-54
 
 ## Direction agreed with the author
 
@@ -21,7 +21,7 @@ L3 applies to registering a Situation and to creating a public procedure, changi
 
 The author chose [AI Reasoning and Action (ARA)](../../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The name covers how an AI thinks through a decision and how it acts on that decision. Autonomy within the accepted responsibility is part of the definition. [SCB on the unity of definition](../../../../../../canon/dev-philosophy/scb/PHILOSOPHY.md#d1-2)
 
-[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Five methodologies specify the actions covered.
+[ARA-COORDINATION](../../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) defines notification, agreement and reporting. Each methodology specifies the actions covered. For example, [GVC-PUSH](../../../../../../canon/dev-methodology/git-version-control/TECHNIQUE-GVC-PUSH.md#aiがpushするときの合意) assigns L3 to every push by an AI. When the current instruction or prior delegation covers the push and its effects, the AI gives advance notice, proceeds without renewed approval and reports the result.
 
 ## Five questions from the documents-artifacts review
 
