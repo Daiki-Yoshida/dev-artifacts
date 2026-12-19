@@ -1,8 +1,8 @@
 # 設計判断と根拠となる本文
 
-- updated_at: 2026-12-16-19-21-17
+- updated_at: 2026-12-19-09-00-44
 
-創案者はDevArtifacts自体の設計・実装・レビューで、SERAを最上位の判断基準とした。オブジェクト指向の慣習やYAGNIを検討するときは、誰のどの欲求に応えるか、このWorkが何を引き受けたかを特定する。慣習と責務が衝突したらSERAに従う。たとえばWorkの配布にAODの依存先を含めるかどうかは、利用先がパックだけで約束した操作を実行できるかで判断する。[SERA](../../../../../../../canon/dev-philosophy/SERA.md)・[YAGNIの限界に関する議論](../../../../../../records/dev-methodology-yagni-and-encapsulation-horizon/INDEX.md)
+創案者はDevArtifacts自体の設計・実装・レビューで、SERAを最上位の判断基準とした。YAGNIなどの設計原則を検討するときは、誰のどの欲求に応えるか、このWorkが何を引き受けたかを特定する。原則と責務が衝突したらSERAに従う。たとえばWorkの配布にAODの依存先を含めるかどうかは、利用先がパックだけで約束した操作を実行できるかで判断する。[SERA](../../../../../../../canon/dev-philosophy/SERA.md)・[YAGNIの限界に関する議論](../../../../../../records/dev-methodology-yagni-and-encapsulation-horizon/INDEX.md)
 
 方法論や技法を起草するときは、採用する主体が実際に何をするかを起点とする。ワークスペースの配置を定めるとき、創案者は具体的なディレクトリ名と配置先を求めた。PSM-LAYOUT案で保守対象のテストやプロジェクト内の一時ファイルのパスを示したのが、求められた具体性の例である。領域固有の判断基準を示す場合の規則は、すべての方法論に適用する。[方法論の共通定義](../../../../../../../canon/dev-methodology/METHODOLOGY.md)
 

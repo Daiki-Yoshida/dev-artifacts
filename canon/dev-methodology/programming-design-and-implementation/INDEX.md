@@ -1,0 +1,25 @@
+# プログラミング設計・実装方法論
+
+- updated_at: 2026-12-19-22-34-53
+
+- [プログラミング設計・実装方法論（PDI方法論）](./PDI.md) — 採用条件と採用依存、設計と実装の関係、言語の仕組みを考慮して各粒度でSERAを実践する例を示す。
+
+## 存在と構造
+
+- [PDI-NAMING技法](./TECHNIQUE-PDI-NAMING.md) — モジュール・クラス・関数・変数などに、利用箇所で責務や値の違いを読み取れる名前を付ける。
+- [PDI-STRUCTURE技法](./TECHNIQUE-PDI-STRUCTURE.md) — 責務の分割と統合、処理の委譲、実装を伴う継承を選ぶ条件と共通の手順を固定する方法を示す。
+
+## 契約と依存関係
+
+- [PDI-CONTRACT技法](./TECHNIQUE-PDI-CONTRACT.md) — 提供側と利用側の約束を入口に示す。インターフェイスで契約を実装から独立させ、カプセル化で公開範囲を守る方法を扱う。
+- [PDI-DEPENDENCY技法](./TECHNIQUE-PDI-DEPENDENCY.md) — 利用側が頼る保証を特定し、外部の表現を変換して接続する。依存性注入で相手を渡す方法と、利用期間や解放の分担も扱う。
+
+## 状態と振る舞い
+
+- [PDI-STATE技法](./TECHNIQUE-PDI-STATE.md) — 状態を管理する責務を定め、初期化・復元・更新を通じて値の成立条件を保つ。
+- [PDI-EFFECT技法](./TECHNIQUE-PDI-EFFECT.md) — 操作が作用する対象と範囲を定め、実行中や終了後の状態と資源を制御する。
+- [PDI-FAILURE技法](./TECHNIQUE-PDI-FAILURE.md) — 操作が完了しなかったときに、原因や既に生じた作用を次の判断に使える形で伝える。
+
+## コードによる表現
+
+- [PDI-EXPRESSION技法](./TECHNIQUE-PDI-EXPRESSION.md) — 処理の意味や成立条件を、式・分岐・コメントで後から読み取れるようにする。

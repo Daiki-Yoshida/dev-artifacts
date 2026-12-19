@@ -1,18 +1,20 @@
 # Rebuild status
 
-- updated_at: 2026-12-19-07-04-26
+- updated_at: 2026-12-19-22-34-53
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV and ARA. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV, ARA and PDI. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [five ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
+[PDI](../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md) now covers design and implementation in every project that involves programming. It has no common adoption dependencies. The [eight PDI techniques](../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md) share those adoption rules. Their examples illustrate how to apply SERA in code. The [PDI design context](context/distribution/METHODOLOGY-REVIEW.md) explains how to interpret individual design principles. The author deferred consideration of a separate methodology for change and compatibility management.
 
 ## Existing methodologies and their application
+
+The author adopted the name [AI Reasoning and Action (ARA)](../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md). The canon sets out autonomous judgment grounded in SERA and distinguishes mandatory rules from optional guidance. [ARA-SECRETS](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md) covers how AI avoids reading secrets and reports accidental access to the user. The three [ARA-COORDINATION](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md) levels apply at 12 points in five methodologies. The canon now covers [five ongoing responsibilities and direct reporting](context/ai-reasoning/SCOPE.md). [ARA-AUTONOMY](../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md) defines four levels of discretion. A2 is the default. Where A4 covers an action and its effects, L3 still requires advance notice and a result report. The AI can proceed without renewed approval.
 
 Under the [current division of responsibilities](context/development-environment/RESPONSIBILITIES.md), PSM maintains ownership, placement and revision relationships. DIM brings together the environment, the operations available to developers and their automation. The author chose [Development Testing and Verification (DTV)](../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md). It covers testing and verification across development domains.
 

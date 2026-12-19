@@ -1,8 +1,8 @@
 # Design judgments and source texts
 
-- updated_at: 2026-12-16-19-21-17
+- updated_at: 2026-12-19-09-00-44
 
-The author chose SERA as the highest criterion for designing, implementing and reviewing DevArtifacts itself. When considering an object-oriented convention or YAGNI, identify whose need it serves and what this Work has undertaken. If the convention conflicts with that responsibility, follow SERA. For example, when deciding whether to ship an AOD dependency with Work, judge whether the recipient can carry out the promised operation using the pack alone. [SERA](../../../../../../canon/dev-philosophy/SERA.md) · [Discussion of the limits of YAGNI](../../../../../records/dev-methodology-yagni-and-encapsulation-horizon/INDEX.md)
+The author chose SERA as the highest criterion for designing, implementing and reviewing DevArtifacts itself. When considering a design principle such as YAGNI, identify whose need it serves and what this Work has undertaken. If the principle conflicts with that responsibility, follow SERA. For example, when deciding whether to ship an AOD dependency with Work, judge whether the recipient can carry out the promised operation using the pack alone. [SERA](../../../../../../canon/dev-philosophy/SERA.md) · [Discussion of the limits of YAGNI](../../../../../records/dev-methodology-yagni-and-encapsulation-horizon/INDEX.md)
 
 When drafting a methodology or technique, start with what someone adopting it will actually do. The author asked for concrete directory names and destinations when defining workspace layout. The paths for maintained tests and project-local scratch files in the PSM-LAYOUT draft illustrate the requested level of detail. The rule about when to give domain-specific judgment criteria applies across all methodologies. [Common methodology definition](../../../../../../canon/dev-methodology/METHODOLOGY.md)
 

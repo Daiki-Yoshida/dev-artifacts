@@ -1,18 +1,20 @@
 # 再構成の現状
 
-- updated_at: 2026-12-19-07-04-26
+- updated_at: 2026-12-19-22-34-53
 
 ## 現在地
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARAがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARA・PDIがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 [CANON](../../../../../canon/INDEX.md)はプロジェクトルートに置く。[原記録の保管場所](../../../../records/INDEX.md)では、CANONとプロジェクトの資料をthreadごとにまとめる。[自己適用規則](../../../SELF-APPLICATION.md#canon原記録配布)
 
 ## 現在の議論
 
-[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。[ARA-COORDINATION技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)の三段階を5方法論の12か所に適用した。[ARAの五つの責務と直接の報告](context/ai-reasoning/SCOPE.md)を本文に反映した。[ARA-AUTONOMY技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)は裁量を四段階で定める。指定がなければA2を使う。A4の包括的な事前委任が及ぶ範囲では、L3の事前通達・結果報告を保ち、再承認を待たずに実行できる。
+プログラミングを行うすべてのプロジェクトで[プログラミング設計・実装方法論（PDI方法論）](../../../../../canon/dev-methodology/programming-design-and-implementation/PDI.md)を必ず採用する。共通の採用依存はない。[PDIの8技法](../../../../../canon/dev-methodology/programming-design-and-implementation/INDEX.md)もこの採用条件と採用依存を継承する。各技法ではSERAをコードで実践する例を示した。個々の設計原則をどう解釈するかは[PDIを考える前提](context/distribution/METHODOLOGY-REVIEW.md)に記した。創案者は変更・互換性管理を独立した方法論として扱うかの検討を保留した。
 
 ## 既存の方法論と適用状況
+
+[AI思考・行動方法論（ARA方法論）](../../../../../canon/dev-methodology/ai-reasoning-and-action/ARA.md)の名称が決まった。SERAに基づく自律的な判断と、必須の規則と任意の指針の区別を本文に反映した。[ARA-SECRETS技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-SECRETS.md)で、秘密情報を読み込まないための行動と、誤って読み込んだ場合の自己申告を定めた。[ARA-COORDINATION技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-COORDINATION.md)の三段階を5方法論の12か所に適用した。[ARAの五つの責務と直接の報告](context/ai-reasoning/SCOPE.md)を本文に反映した。[ARA-AUTONOMY技法](../../../../../canon/dev-methodology/ai-reasoning-and-action/TECHNIQUE-ARA-AUTONOMY.md)は裁量を四段階で定める。指定がなければA2を使う。A4の包括的な事前委任が及ぶ範囲では、L3の事前通達・結果報告を保ち、再承認を待たずに実行できる。
 
 [現在の責務の分担](context/development-environment/RESPONSIBILITIES.md)では、PSMは保守元・配置・版の対応を維持する。DIMは環境と開発主体が利用する操作、その自動化をまとめて扱う。創案者は[開発テスト・検証方法論（DTV）](../../../../../canon/dev-methodology/development-testing-and-verification/INDEX.md)と命名し、分野を横断してテストと検証を一つの方法論で扱うことにした。
 
