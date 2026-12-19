@@ -1,16 +1,16 @@
 # 再構成の現状
 
-- updated_at: 2026-12-20-07-01-31
+- updated_at: 2026-12-20-07-34-03
 
 ## 現在地
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARA・PDI・GVCがある。ROOTとLAYOUTは引き続き仕様案である。このブランチの `artifacts/` には現在も `.gitkeep` だけがある。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) を進めている。[開発方法論の索引](../../../../../canon/dev-methodology/INDEX.md)にはWork・AOD・PSM・DIM（仮称）・DTV・ARA・PDI・GVCがある。ROOTとLAYOUTは引き続き仕様案である。[初回配布物](../../../../../artifacts/INDEX.md)の案を作成し、確認に進める状態にした。[Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 [CANON](../../../../../canon/INDEX.md)はプロジェクトルートに置く。[原記録の保管場所](../../../../records/INDEX.md)では、CANONとプロジェクトの資料をthreadごとにまとめる。[自己適用規則](../../../SELF-APPLICATION.md#canon原記録配布)
 
 ## 現在の議論
 
-[旧版からの取り込み調査](context/distribution/METHODOLOGY-REVIEW.md#検討結果)は一区切りとした。[初回配布の検討案](context/distribution/FIRST-PACK.md)では、既存のWorkを一件引き継ぎ、実装・検証・引継ぎを行うために必要な指針と根拠を整理した。配布物の作成に先立ち、対象とする活動を創案者と確認する。
+[旧版からの取り込み調査](context/distribution/METHODOLOGY-REVIEW.md#検討結果)は一区切りとした。[配布物の作成と確認](context/distribution/FIRST-PACK.md)では常に日本語の正本に従う。利用先は `artifacts/` だけを受け取り、自身の状況に照らして採用条件を適用し、読む範囲を選ぶ。
 
 ## Gitバージョン管理
 
@@ -47,6 +47,6 @@ DevArtifactsでは[AOD-ENTRY](../../../../../canon/dev-methodology/ai-oriented-d
 
 ## 未決の配布範囲
 
-[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)の選定を再開した。選定結果をWorkの契約に記録し、パックに含める必要がある依存先を特定する。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
+[初回配布の範囲](../../../situations/discussion/first-pack-scope/INDEX.md)は創案者の確認を待つ。初版案にはSERAと全8方法論を収めた。[配布範囲の前提](context/distribution/PACK-BOUNDARY.md)・[採用と適用](context/self-application/ADOPTION.md)
 
-配布パックの作成と、利用先プロジェクトの立場からの確認が残っている。パックが用意できたら、実際に渡した版と、そのパックだけでAIが何を実行できたかを記録する。
+索引からの到達性、内部リンク、技法の収録範囲、ARAの段階指定とMakeのhelp例の確認は通った。正本と意味・例外を照合し、利用先での確認結果を実際に渡した版とともに記録する。

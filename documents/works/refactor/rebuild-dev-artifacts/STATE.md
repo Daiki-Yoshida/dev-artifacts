@@ -1,16 +1,16 @@
 # Rebuild status
 
-- updated_at: 2026-12-20-07-01-31
+- updated_at: 2026-12-20-07-34-03
 
 ## Current position
 
-Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV, ARA, PDI and GVC. ROOT and LAYOUT remain drafts. The branch’s `artifacts/` tree still holds only `.gitkeep`. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
+Work [`refactor/rebuild-dev-artifacts`](INDEX.md) is in progress. The [methodology index](../../../../canon/dev-methodology/INDEX.md) lists Work, AOD, PSM, DIM (working name), DTV, ARA, PDI and GVC. ROOT and LAYOUT remain drafts. The [first pack](../../../../artifacts/INDEX.md) is ready for review. [Work Issue #229](https://github.com/Daiki-Yoshida/dev-artifacts/issues/229)
 
 The [canon](../../../../canon/INDEX.md) lives at the project root. The [record collection](../../../records/INDEX.md) groups source material for the canon and the project by thread. [Self-application](../../../SELF-APPLICATION.md#canon-records-and-distribution)
 
 ## Current discussion
 
-The [review of earlier practices](context/distribution/METHODOLOGY-REVIEW.md#review-outcome) is complete. The [first distribution proposal](context/distribution/FIRST-PACK.md) maps one existing Work to the guidance and evidence needed for implementation, verification and handover. Confirm the activities with the author before preparing the pack.
+The [review of earlier practices](context/distribution/METHODOLOGY-REVIEW.md#review-outcome) is complete. Use the Japanese canon throughout [pack preparation and review](context/distribution/FIRST-PACK.md). A recipient gets only `artifacts/` and uses local context to apply adoption conditions and choose what to read.
 
 ## Git version control
 
@@ -47,6 +47,6 @@ The [AOD-SITUATION technique](../../../../canon/dev-methodology/ai-oriented-docu
 
 ## Open distribution decision
 
-The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) is under discussion. Record the selection in the Work contract and identify the dependencies the pack must carry. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
+The [first distribution scope](../../../situations/discussion/first-pack-scope/INDEX.md) awaits author confirmation. The draft covers SERA and all eight methodologies. [Pack boundary](context/distribution/PACK-BOUNDARY.md) · [Adoption and application](context/self-application/ADOPTION.md)
 
-Pack preparation and the check from a recipient project's perspective are pending. When a pack is available, record the revision supplied and what an AI could do with that pack alone.
+Index traversal, internal links, technique inventory, ARA level declarations and the Make help example passed structural checks. Review meaning and exceptions against the canon and record a recipient check with the exact revision supplied.

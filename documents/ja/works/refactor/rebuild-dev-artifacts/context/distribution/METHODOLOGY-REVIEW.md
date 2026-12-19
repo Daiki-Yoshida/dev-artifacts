@@ -1,6 +1,6 @@
 # 初回配布に向けた開発方法論の検討
 
-- updated_at: 2026-12-20-07-01-03
+- updated_at: 2026-12-20-07-33-34
 
 創案者は**プログラミング設計・実装方法論（Programming Design and Implementation、略称PDI）**を採用し、英語のディレクトリ名を `programming-design-and-implementation` とした。PDIはプログラミングという行為を対象とし、製品コード、テスト、開発用スクリプトのプログラミングも含む。設計と実装は責務を区別し、一つの方法論で扱う。[初回配布の範囲](../../../../../situations/discussion/first-pack-scope/SITUATION.md)は未決である。
 
@@ -10,7 +10,7 @@
 2. **変更・互換性管理。** 創案者は、利用側と実装側が別々に更新される場合や、保存済みデータを後の版で使う場合の保証を[PDI-COMPATIBILITY技法](../../../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-COMPATIBILITY.md)で扱うことを決めた。旧形式のまま利用できるようにするか、新形式への変換で必要な意味を保てるかは、利用側との契約による。創案者は[ほかの方法論に固有の手順](../../../../../situations/discussion/methodology-specific-migrations/INDEX.md)の検討を保留した。
 3. **診断・復旧。** 創案者は[共通手順の追加](../../../../../situations/discussion/diagnosis-and-recovery/INDEX.md)を保留した。SERAに基づき、対象を扱う各方法論に具体的な対処を委ねる。記録・保全にはAOD、テスト・検証にはDTVを適用する。
 4. **既存方法論の補強。** [DTV-SOFTWARE技法](../../../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-SOFTWARE.md#同じ契約を複数の実装で確かめる)に複数の実装で共通契約を確かめる例を加えた。[AOD方法論](../../../../../../../canon/dev-methodology/ai-oriented-documentation/AOD.md#外部が保守する文書を利用する)で外部が保守する文書の更新責務を分け、[AOD-NAVIGATION技法](../../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#内容と案内を一緒に更新する)で文書や節の移動時に本文の参照も確認する。[GVC方法論](../../../../../../../canon/dev-methodology/git-version-control/GVC.md)では、Gitによる記録・分岐・共有・統合を一体として扱う。すべてのプロジェクトでGVCと命名・コミット・pushの各技法を採用する。
-5. **初回配布範囲の選定。** 利用先のAIに遂行してほしい活動を起点にする。各活動に必要な手順と依存先を特定し、[配布物だけ](./PACK-BOUNDARY.md)で遂行できるか確かめる。
+5. **初回配布。** 正本に基づいて配布物を作成する。利用先が[配布物だけ](./PACK-BOUNDARY.md)で該当する指示を選び、従えるかを確認する。
 
 ## 旧版調査を終えるまでの合意事項
 
@@ -25,7 +25,7 @@
 
 DIMの段階的導入は[既存プロジェクトの例](../../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#既存プロジェクトに段階的に導入する例)で示した。DIM-PROCEDUREで公開手順の契約を保ち、DIM-ENVIRONMENTとDIM-DOCKERで実行環境を移し、DTVで動作を確かめる。段階を分けること自体に独立した技法が担う責務は見当たらない。公開契約を変える際に以前の入口をいつまで維持するかは別の論点である。これと破壊的操作の保護は、それぞれのSituationで引き続き扱う。
 
-次に決めるのは[初回配布で支える活動の範囲](./FIRST-PACK.md)である。
+方法論の検討に続いて[配布物の作成と評価](./FIRST-PACK.md)を進める。
 
 ## PDIを考える前提
 

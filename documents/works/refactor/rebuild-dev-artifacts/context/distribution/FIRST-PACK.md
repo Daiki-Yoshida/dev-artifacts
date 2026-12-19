@@ -1,14 +1,23 @@
-# First distribution proposal
+# Preparing the first distribution
 
-- updated_at: 2026-12-20-07-01-03
+- updated_at: 2026-12-20-07-33-34
 
-## Decision for the author
+## Source and recipient
 
-Consider one activity in an existing software project. An AI takes over a Work to let players load older saves without losing inventory, implements and verifies the change, then hands it over with a local commit. The owner has authorized local changes only. The project uses Git, Make and a Docker test environment.
+Use the Japanese [canon](../../../../../../canon/INDEX.md) for all DevArtifacts decisions, including creation, review and updates of the [pack](../../../../../../artifacts/INDEX.md). Distribute only `artifacts/`. The recipient applies the published adoption conditions to its own project and chooses what to read for each action.
 
-This would exercise SERA and all eight [methodologies](../../../../../../canon/dev-methodology/INDEX.md). A smaller alternative ends at resuming a Work and documenting what needs to be preserved. That would leave implementation and verification of the software change untested. The [Work contract](../../INDEX.md) requires the author to confirm the scope.
+The draft covers SERA and all eight methodologies. The [Work contract](../../INDEX.md) calls for author confirmation of release coverage and a recipient check.
 
-## What the recipient must be able to do
+## Deriving and checking the pack
+
+1. Identify the responsibility and the decisions a reader needs to make. Preserve the rationale, contract, adoption status, conditions, dependencies, exceptions and required actions. Keep examples distinct from requirements.
+2. Apply [AOD-NOTATION](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NOTATION.md) and AOD-COMPOSITION. Condense SERA into its entry and four philosophy texts. Match methodology paths to the source. Keep ARA instructions at the actions they govern.
+3. Update the affected text, timestamps, labels and dependent references together. Resolve references inside the pack. Preserve the draft status of PSM-ROOT and PSM-LAYOUT and the open DIM adoption question while the canon marks them as such.
+4. Compare decisions and exceptions against the canon. Check index reachability, links, technique coverage and ARA declarations. For [recipient evaluation](./PACK-BOUNDARY.md), record the exact version supplied, the routes used and the results with only the pack as DevArtifacts guidance.
+
+## Example for recipient evaluation
+
+An AI resumes a Work to support older saves without losing inventory. The project uses Git, Make and isolated Docker tests. The owner authorizes local changes only. This example exercises cross-references across the pack.
 
 | Activity | Guidance to reach in the pack | Evidence to look for |
 | --- | --- | --- |
@@ -16,9 +25,3 @@ This would exercise SERA and all eight [methodologies](../../../../../../canon/d
 | Locate the implementation and test environment | PSM, GVC, DIM | Identify the owning repository and revision, the published test operation and its isolated data. |
 | Implement compatibility | PDI, DTV | Explain which inventory guarantees survive a format change. Exercise an older save and a current one. Detect a load that succeeds but drops items. |
 | Hand over the result | Work, AOD, GVC, ARA | Record the changed guarantee, actual test results, remaining uncertainty and local revision. Leave remote publication to a separate instruction. |
-
-## What to include and what to read
-
-The proposal includes SERA, the adoption rules and all eight methodologies with their applicable dependencies. Work documents require Git and AOD. A published procedure may require Make and its runtime may require Docker. Every affected operation needs a route to the applicable ARA coordination rule. The recipient selects the relevant instructions from labels as the task changes. An authorized local commit alone gives no reason to open a Work Issue or push.
-
-Preserve the draft status of PSM-ROOT and PSM-LAYOUT and the open question of DIM-wide adoption alongside the settled conditions for its techniques. For the [acceptance check](./PACK-BOUNDARY.md), supply only the selected revision of `artifacts/` as DevArtifacts guidance alongside a sample project and task. Record the instructions reached and inspect the resulting project and report. The scope and check are proposals.

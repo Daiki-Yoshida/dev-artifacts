@@ -1,12 +1,12 @@
 # Project Situations
 
-- updated_at: 2026-12-20-07-01-31
+- updated_at: 2026-12-20-07-34-03
 
 These are the situations DevArtifacts currently tracks, grouped by type. The value in brackets gives the importance of each situation. Open an entry for its scope, evidence and related Work.
 
 ## ./discussion/
 
-- [First distribution scope](./discussion/first-pack-scope/INDEX.md) — [4] Scope selection is active. Should the recipient take a Work through implementation, verification and handover?
+- [First distribution scope](./discussion/first-pack-scope/INDEX.md) — [4] Confirm coverage of SERA and eight methodologies and check what recipients can do with the pack alone.
 - [Work targets and authority](./discussion/work-targets-and-authority/INDEX.md) — [3] How should a Work spanning personal and team repositories check the actual target and authority for each operation, including destructive changes?
 - [Extensibility, ease of change and maintainability in PDI](./discussion/pdi-design-for-change/INDEX.md) — [2] The author deferred deciding how much guidance PDI needs on designing for change after reviewing SOLID principles through SERA.
 - [Continuous integration in DIM](./discussion/continuous-integration/INDEX.md) — [1] The author deferred CI guidance because their GitHub Actions setup is incomplete and they have yet to set up another CI system.

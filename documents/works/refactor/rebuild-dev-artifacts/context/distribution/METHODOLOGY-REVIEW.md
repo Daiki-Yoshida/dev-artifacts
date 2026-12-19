@@ -1,6 +1,6 @@
 # Methodology review for the first pack
 
-- updated_at: 2026-12-20-07-01-03
+- updated_at: 2026-12-20-07-33-34
 
 The author chose **Programming Design and Implementation (PDI)**, English directory name `programming-design-and-implementation`. PDI covers the act of programming, including product code, tests and development scripts. Design and implementation have distinct responsibilities within one methodology. The [first pack selection](../../../../../situations/discussion/first-pack-scope/SITUATION.md) remains open.
 
@@ -10,7 +10,7 @@ The author chose **Programming Design and Implementation (PDI)**, English direct
 2. **Change and compatibility management.** The author chose [PDI-COMPATIBILITY](../../../../../../canon/dev-methodology/programming-design-and-implementation/TECHNIQUE-PDI-COMPATIBILITY.md) to cover guarantees when callers and implementations update separately or a later version uses stored data. The contract with users determines whether they need continued access in the old format or conversion can preserve what they need. The author deferred the review of [procedures specific to other methodologies](../../../../../situations/discussion/methodology-specific-migrations/INDEX.md).
 3. **Diagnosis and recovery.** The author deferred [adding a shared procedure](../../../../../situations/discussion/diagnosis-and-recovery/INDEX.md). Each methodology defines the response within its scope under SERA. Apply AOD for recording and preservation and DTV for testing and verification.
 4. **Improvements to existing methodologies.** [DTV-SOFTWARE](../../../../../../canon/dev-methodology/development-testing-and-verification/TECHNIQUE-DTV-SOFTWARE.md#同じ契約を複数の実装で確かめる) illustrates how to test a shared contract across implementations. [AOD](../../../../../../canon/dev-methodology/ai-oriented-documentation/AOD.md#外部が保守する文書を利用する) distinguishes who maintains imported documents and who manages their use. [AOD-NAVIGATION](../../../../../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-NAVIGATION.md#内容と案内を一緒に更新する) covers references in the body when documents or sections move. [GVC](../../../../../../canon/dev-methodology/git-version-control/GVC.md) brings recording changes, branching, sharing and integration together under Git. All projects must adopt GVC and its techniques for naming, committing and pushing changes.
-5. **First pack selection.** Start from the activities a recipient AI should be able to perform. Identify the instructions and dependencies each activity requires, then check that the [pack alone](./PACK-BOUNDARY.md) supports it.
+5. **First distribution.** Derive the guidance from the canon. Check that a recipient can choose and follow applicable instructions using the [pack alone](./PACK-BOUNDARY.md).
 
 ## Agreed sequence for completing the review
 
@@ -25,7 +25,7 @@ The comparison with the [previous distribution](./PACK-BOUNDARY.md) is complete 
 
 The [existing project example](../../../../../../canon/dev-methodology/development-infrastructure-management/DIM.md#既存プロジェクトに段階的に導入する例) illustrates incremental adoption within DIM. DIM-PROCEDURE preserves the public operation, DIM-ENVIRONMENT and DIM-DOCKER change its execution environment, and DTV checks the behavior. The staged rollout adds no separate responsibility requiring a technique. A change to the public contract raises the separate question of how long to support an earlier entry point. That question and safeguards for destructive operations remain in their respective Situations.
 
-The next decision is [which activities the first pack should support](./FIRST-PACK.md).
+[Pack preparation and evaluation](./FIRST-PACK.md) follow the methodology review.
 
 ## How the author approaches PDI
 
