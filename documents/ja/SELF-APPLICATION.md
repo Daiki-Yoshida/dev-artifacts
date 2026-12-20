@@ -1,6 +1,6 @@
 # 自己適用規則
 
-- updated_at: 2026-12-20-04-06-48
+- updated_at: 2026-12-20-12-28-56
 
 ## 検索・編集の前に
 
@@ -25,6 +25,10 @@ DevArtifactsでは、CANONの議論と変更理由を同じ言語で辿れるよ
 ## AI指向文書運用方法論（AOD）
 
 DevArtifactsの開発に使う文書に[AOD方法論](../../canon/dev-methodology/ai-oriented-documentation/INDEX.md)を適用する。たとえば、AODを制定する議論自体もAOD-RECORDSで保全する。
+
+### Situation Issue
+
+DevArtifactsでは、どの開発ブランチで作業していても[GitHub Issues](https://github.com/Daiki-Yoshida/dev-artifacts/issues)から管理中のSituation全件を見つけられるように、[AOD-ISSUE技法](../../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ISSUE.md)で公布する。正本は [`main` の `documents/situations/`](https://github.com/Daiki-Yoshida/dev-artifacts/tree/main/documents/situations/) に置く。タイトルは `[SituationIssue]` に続けて日本語で記し、各Issueから該当する正本のフォルダへリンクする。
 
 ### CANON・原記録・配布
 

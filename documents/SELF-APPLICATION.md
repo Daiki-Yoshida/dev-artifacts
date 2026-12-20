@@ -1,6 +1,6 @@
 # Self-application
 
-- updated_at: 2026-12-20-04-06-48
+- updated_at: 2026-12-20-12-28-56
 
 ## Before searching or editing
 
@@ -25,6 +25,10 @@ DevArtifacts uses Japanese for commit subjects and bodies under [GVC-COMMIT](../
 ## AI-Oriented Documentation (AOD)
 
 Apply [AOD](../canon/dev-methodology/ai-oriented-documentation/INDEX.md) to the documents used to develop DevArtifacts. For example, the discussions that define AOD are themselves preserved under AOD-RECORDS.
+
+### Situation Issues
+
+DevArtifacts uses [AOD-ISSUE](../canon/dev-methodology/ai-oriented-documentation/TECHNIQUE-AOD-ISSUE.md) to make all active Situations discoverable from [GitHub Issues](https://github.com/Daiki-Yoshida/dev-artifacts/issues) across development branches. The authoritative collection is [`documents/situations/` on `main`](https://github.com/Daiki-Yoshida/dev-artifacts/tree/main/documents/situations/). Use Japanese titles after `[SituationIssue]` and link each Issue to the corresponding original folder.
 
 ### Canon, records and distribution
 

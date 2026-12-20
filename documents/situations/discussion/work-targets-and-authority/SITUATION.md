@@ -1,6 +1,6 @@
 # Work targets and authority
 
-- updated_at: 2026-12-20-08-55-09
+- updated_at: 2026-12-20-09-58-40
 
 ```yaml
 importance: 3
@@ -11,6 +11,12 @@ Within one Work, different parties can maintain the Work documents, own the code
 ## Evidence from Plaru
 
 [A personal management repository sits inside the team root](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/documents/project/management-root-design.md#L17-L36). In [one Work](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/.worktrees/feat/premium-passport/documents/INDEX.md#L22-L31), the personal repository tracks the documents while adjacent Expo and API worktrees belong to separate team repositories. Both use the same branch name. The Work creation and cleanup scripts managed Expo, while the developer managed the API worktree manually. [Personal Issue communication rules](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/documents/project/agent-comms-issues.md#L106-L133) also distinguish authority to communicate from authority to change team assets.
+
+## Git tracking and authority in Issue #216
+
+In [Issue #216](https://github.com/Daiki-Yoshida/dev-artifacts/issues/216), the management repository already tracked 32 Work documents on a pushed Work branch. The same paths appeared as untracked in a local checkout of `main`. The supervisor confused the checkout state with whether Git had preserved the documents. The owner authorized merging only the management repository’s PR. The component PR stayed open.
+
+The [follow-up report](https://github.com/Daiki-Yoshida/dev-artifacts/issues/216#issuecomment-6501917782) records a Git reproduction and the guidance merged in [PR #217](https://github.com/Daiki-Yoshida/dev-artifacts/pull/217). The independent agent evaluation remained outstanding. Given only the current pack and the scenario, would a fresh agent distinguish the saved version, its visibility on the baseline and the local checkout state, then act only on the authorized repository?
 
 ## Open question
 

@@ -1,6 +1,6 @@
 # 作業対象の管理責務と操作権限
 
-- updated_at: 2026-12-20-08-55-09
+- updated_at: 2026-12-20-09-59-18
 
 ```yaml
 importance: 3
@@ -11,6 +11,12 @@ importance: 3
 ## Plaruで確認したこと
 
 [チームの管理ルートの中に個人用の管理リポジトリがある](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/documents/project/management-root-design.md#L17-L36)。[一件のWorkの配置](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/.worktrees/feat/premium-passport/documents/INDEX.md#L22-L31)では、作業文書は個人のGitが追跡し、隣接するExpoとAPIのworktreeはそれぞれ別のチームリポジトリに属する。両方のブランチ名は同じだが、Workの作成・撤去スクリプトが扱うのはExpo側で、API側は手動管理だった。[個人用Issueでの連絡規則](https://github.com/Daiki-Yoshida/plaru_root_local/blob/c9db36294425d7b9e89d1bd4de112cf4f10a6f49/documents/project/agent-comms-issues.md#L106-L133)でも、連絡とチーム資産の変更は別々の承認範囲にある。
+
+## Issue #216でのGit追跡状態と操作権限
+
+[Issue #216](https://github.com/Daiki-Yoshida/dev-artifacts/issues/216)では、管理リポジトリのpush済みのWorkブランチで、すでに32件のWorkドキュメントを追跡していた。ローカルで `main` をチェックアウトした場所では、同じパスが未追跡と表示された。監督側は、その作業場所での状態と、Gitに文書が保存されているかを混同した。所有者がマージを認めたのは管理リポジトリのPRだけで、コンポーネント側のPRはOpenのまま残った。
+
+[後続の報告](https://github.com/Daiki-Yoshida/dev-artifacts/issues/216#issuecomment-6501917782)には、Gitによる再現結果と、[PR #217](https://github.com/Daiki-Yoshida/dev-artifacts/pull/217)で統合した指針が記録されている。独立したAIによる行動評価は未実施だった。現行の配布物と事例だけを渡された初見のAIは、保存された版、基準ブランチへの反映状況、ローカルの作業場所の状態を区別し、許可されたリポジトリだけを操作できるだろうか。
 
 ## 再検討する点
 
