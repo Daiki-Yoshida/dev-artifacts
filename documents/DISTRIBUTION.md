@@ -1,6 +1,6 @@
 # Distribution
 
-- updated_at: 2026-12-20-08-54-22
+- updated_at: 2026-12-21-05-21-17
 
 ## Install or update in a recipient project
 
@@ -12,11 +12,10 @@ The [installer](../install.sh) replaces the entire managed `documents/artifacts/
 
 ```sh
 sh /path/to/dev-artifacts/install.sh
-sh /path/to/dev-artifacts/install.sh --ref refactor/rebuild-dev-artifacts
 sh /path/to/dev-artifacts/install.sh --ref "$commit"
 ```
 
-The first command follows `main`. The second follows the published development branch. For the third, set `commit` to the full 40-character lowercase commit ID to reproduce a revision. A tag can be selected as `refs/tags/<tag>`. Use `--help` to inspect usage. Unpublished worktree changes are available only to local tests.
+The first command installs the latest pack from `main`. To reproduce a specific revision, set `commit` to its full 40-character lowercase commit ID before running the second command. The `--ref` option also accepts a published branch name or a tag written as `refs/tags/<tag>`. Use `--help` to inspect usage. Unpublished worktree changes are available only to local tests.
 
 After committing the installed files unchanged in the recipient, compare `git rev-parse HEAD:documents/artifacts` with the printed tree ID to verify the recorded contents.
 

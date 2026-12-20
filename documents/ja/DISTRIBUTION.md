@@ -1,6 +1,6 @@
 # 配布
 
-- updated_at: 2026-12-20-08-54-22
+- updated_at: 2026-12-21-05-21-17
 
 ## 利用先のプロジェクトで導入・更新する
 
@@ -12,11 +12,10 @@
 
 ```sh
 sh /path/to/dev-artifacts/install.sh
-sh /path/to/dev-artifacts/install.sh --ref refactor/rebuild-dev-artifacts
 sh /path/to/dev-artifacts/install.sh --ref "$commit"
 ```
 
-一つ目は `main`、二つ目は公開済みの開発ブランチを追う。三つ目は `commit` に小文字40桁の完全なコミットIDを設定し、特定の版を再現する。タグは `refs/tags/<tag>` で指定できる。`--help` で使い方を確認できる。未公開の作業ツリーの変更はローカルテストでのみ使用できる。
+一つ目は `main` の最新の配布物を導入する。特定の版を再現する場合は、`commit` にその版の小文字40桁の完全なコミットIDを設定してから二つ目を実行する。`--ref` には公開済みのブランチ名や、`refs/tags/<tag>` 形式のタグも指定できる。`--help` で使い方を確認できる。未公開の作業ツリーの変更はローカルテストでのみ使用できる。
 
 利用先で導入したファイルをそのままコミットした後、`git rev-parse HEAD:documents/artifacts` の結果と表示されたツリーIDを照合すると、記録された内容を確認できる。
 
