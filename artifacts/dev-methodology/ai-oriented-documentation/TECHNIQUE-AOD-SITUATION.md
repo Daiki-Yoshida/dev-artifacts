@@ -1,8 +1,16 @@
 # TECHNIQUE-AOD-SITUATION
 
-- updated_at: 2026-12-20-07-31-20
+- updated_at: 2026-12-20-12-01-17
 
 A Situation is one circumstance worth tracking over time. Its presence in Project Situations means it is under management. A specification carries the current promise, [records](./TECHNIQUE-AOD-RECORDS.md) preserve evidence and a [Work](../work/INDEX.md) carries an undertaking. A constraint can matter indefinitely without a planned fix.
+
+## Shared source
+
+Use the latest shared `main` of the management root repository, or of the project repository in a single-repository layout. [PSM-ROOT](../project-structure-management/TECHNIQUE-PSM-ROOT.md) governs the layout decision. Read the collection there even from a feature worktree. Record branch-specific scope and conditions in the item.
+
+Share changes independently of product integration through the authorized route to `main`, using a documentation PR when required. Keep pending changes distinct from shared state until verified. Follow [GVC-PUSH](../git-version-control/TECHNIQUE-GVC-PUSH.md).
+
+If the project announces Situations on GitHub, use the child technique [AOD-ISSUE](./TECHNIQUE-AOD-ISSUE.md) for every item. Before removing or moving a folder, identify the existing route and the last shared revision containing it.
 
 ## Discover and register
 

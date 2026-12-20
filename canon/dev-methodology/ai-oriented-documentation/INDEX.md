@@ -1,6 +1,6 @@
 # AI指向文書運用方法論
 
-- updated_at: 2026-12-20-03-22-08
+- updated_at: 2026-12-20-12-00-25
 
 ここでは、開発文書の記録・管理・利用を扱うAOD方法論の本文と、個々の開発技法を案内する。
 
@@ -14,5 +14,6 @@
 - [AOD-TRANSLATION技法](./TECHNIQUE-AOD-TRANSLATION.md) — AI向け正本の日本語版を作成・維持する。`records/`・`artifacts/` の除外範囲、訳文の照合とAIの参照範囲を示す。
 - [AOD-VERSIONING技法](./TECHNIQUE-AOD-VERSIONING.md) — 原記録を除く全文書に最終編集時刻を示し、判断に使った文書の版を記録する方法。
 - [AOD-HISTORY技法](./TECHNIQUE-AOD-HISTORY.md) — 現行文書を改訂し、旧版をGitで保全・参照する手順と、過去の事実を本文に残す条件。
-- [AOD-SITUATION技法](./TECHNIQUE-AOD-SITUATION.md) — 継続して把握したい状況を一件ごとに整理し、現在の状態と根拠を辿れるようにする。Situation Identityの定め方、分類・重要度・ラベルの記述、他のSituation・Work・原記録との関係、定期的な精査と再構成・管理の終了を扱う。
+- [AOD-SITUATION技法](./TECHNIQUE-AOD-SITUATION.md) — プロジェクトの状況を管理する正本の所在、Situation Identity、分類・重要度・ラベル、根拠と関連するWork、再構成と管理終了の手順。
+  - [AOD-ISSUE技法](./TECHNIQUE-AOD-ISSUE.md) — GitHub IssueでSituationを公布するプロジェクトで、全件を一件ずつ正本のフォルダへ案内し、改名・統合・分割・管理終了に合わせて案内を保つ方法。
 - [AOD-RECORDS技法](./TECHNIQUE-AOD-RECORDS.md) — 対話・資料の保全と参照、秘密情報を必ず置換する範囲と明示指定で置換する範囲、収録権限の確認方法。

@@ -1,6 +1,6 @@
 # AI-Oriented Documentation
 
-- updated_at: 2026-12-20-07-25-19
+- updated_at: 2026-12-20-12-01-32
 
 All projects adopt AOD and every technique. Git is required. GitHub is needed only for operations using its features.
 
@@ -15,4 +15,5 @@ All projects adopt AOD and every technique. Git is required. GitHub is needed on
 - [TECHNIQUE-AOD-GLOSSARY](./TECHNIQUE-AOD-GLOSSARY.md) — Shared language, contextual definitions, aliases and consistency after changes.
 - [TECHNIQUE-AOD-TRANSLATION](./TECHNIQUE-AOD-TRANSLATION.md) — Full Japanese mirror, AI access limits and exclusions at every depth.
 - [TECHNIQUE-AOD-RECORDS](./TECHNIQUE-AOD-RECORDS.md) — Preserve original dialogue or material in threads. Protect sensitive values and report intake coverage.
-- [TECHNIQUE-AOD-SITUATION](./TECHNIQUE-AOD-SITUATION.md) — Track current project circumstances, importance, relationships, regrouping and retirement.
+- [TECHNIQUE-AOD-SITUATION](./TECHNIQUE-AOD-SITUATION.md) — Locate the shared main branch and track circumstances, importance, relationships, regrouping and retirement.
+- [TECHNIQUE-AOD-ISSUE](./TECHNIQUE-AOD-ISSUE.md) — Child of SITUATION. When the project uses GitHub for Situation announcements, publish every item with a single folder link and preserve the final link at closure.

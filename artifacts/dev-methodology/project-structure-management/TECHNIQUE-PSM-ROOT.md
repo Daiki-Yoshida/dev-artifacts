@@ -1,8 +1,10 @@
 # TECHNIQUE-PSM-ROOT
 
-- updated_at: 2026-12-20-07-23-44
+- updated_at: 2026-12-20-12-01-17
 
 Draft adoption and procedure. Use this arrangement when both independent history for shared infrastructure or contracts and one entry for navigating the project are required. Even a single product can meet both. When maintained as one unit, one repository can separate locations.
+
+For example, the management root can maintain shared Situations independently of client and server releases. [AOD-SITUATION](../ai-oriented-documentation/TECHNIQUE-AOD-SITUATION.md) locates their authoritative collection in either arrangement.
 
 For AI moving an existing management root or changing a component's standard location, include effects on checkout and operation.
 
